@@ -128,3 +128,4 @@ Cyber Threat Intelligence covers strategic, operational, tactical, and technical
 19. [APT groups & operations (Google Sheets by FireEye/Mandiant)](https://docs.google.com/spreadsheets/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/edit)
 20. [CISA Known Exploited Vulnerabilities (KEV) catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 21. [CTI Academy Blogs](https://ctiacademy.io/blog/)
+22. [AdverseMonitor H1 2026 threat data study](https://adversemonitor.com/research/h1-2026-threat-data) - Aggregated observations from Telegram, Tor and the open web, with downloadable data and a discussion of missing organization metadata.

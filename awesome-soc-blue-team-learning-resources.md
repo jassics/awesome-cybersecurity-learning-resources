@@ -92,24 +92,25 @@ Security Operations Center (SOC) and blue-team work covers monitoring, triage, d
 19. [Azure Sentinel Community rules](https://github.com/Azure/Azure-Sentinel)
 20. [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) - Adversary test library; essential for detection validation.
 21. [Red Canary Mac Monitor / Canary Tokens](https://canarytokens.org/)
+22. [SIEMBench](https://siembench.com) - Free, client-side Windows Event ID reference with ready-to-use Splunk SPL, Microsoft Sentinel KQL, and PowerShell queries, plus browser-based SOC utilities.
 
 ### Network defense
-22. [Zeek](https://zeek.org/), [Suricata](https://suricata.io/), [Snort 3](https://www.snort.org/)
-23. [Security Onion](https://securityonionsolutions.com/) - Turnkey SOC distro.
-24. [Arkime (formerly Moloch)](https://arkime.com/) - Full PCAP indexing.
-25. [RITA by Active Countermeasures](https://github.com/activecm/rita) - Beacon / C2 analysis.
+23. [Zeek](https://zeek.org/), [Suricata](https://suricata.io/), [Snort 3](https://www.snort.org/)
+24. [Security Onion](https://securityonionsolutions.com/) - Turnkey SOC distro.
+25. [Arkime (formerly Moloch)](https://arkime.com/) - Full PCAP indexing.
+26. [RITA by Active Countermeasures](https://github.com/activecm/rita) - Beacon / C2 analysis.
 
 ### SOAR / automation
-26. [Shuffle](https://shuffler.io/) - Open-source SOAR.
-27. [TheHive + Cortex](https://strangebee.com/thehive/) - Case management + response.
-28. [Tines](https://www.tines.com/) / [Torq](https://torq.io/) - Commercial SOAR.
-29. [Splunk SOAR (formerly Phantom)](https://www.splunk.com/en_us/products/splunk-security-orchestration-and-automation.html)
+27. [Shuffle](https://shuffler.io/) - Open-source SOAR.
+28. [TheHive + Cortex](https://strangebee.com/thehive/) - Case management + response.
+29. [Tines](https://www.tines.com/) / [Torq](https://torq.io/) - Commercial SOAR.
+30. [Splunk SOAR (formerly Phantom)](https://www.splunk.com/en_us/products/splunk-security-orchestration-and-automation.html)
 
 ### Threat hunting
-30. [Jupyter notebooks + MSTICPy by Microsoft](https://github.com/microsoft/msticpy)
-31. [Hunting ELK (HELK)](https://github.com/Cyb3rWard0g/HELK)
-32. [Velociraptor](https://docs.velociraptor.app/) - Endpoint hunting & DFIR.
-33. [KAPE by Eric Zimmerman](https://www.kroll.com/en/services/cyber-risk/investigate-and-respond/kroll-artifact-parser-extractor-kape)
+31. [Jupyter notebooks + MSTICPy by Microsoft](https://github.com/microsoft/msticpy)
+32. [Hunting ELK (HELK)](https://github.com/Cyb3rWard0g/HELK)
+33. [Velociraptor](https://docs.velociraptor.app/) - Endpoint hunting & DFIR.
+34. [KAPE by Eric Zimmerman](https://www.kroll.com/en/services/cyber-risk/investigate-and-respond/kroll-artifact-parser-extractor-kape)
 
 ## Certifications
 1. [BTL1 / BTL2 by Security Blue Team](https://www.securityblue.team/certifications) - Very respected practical certs.

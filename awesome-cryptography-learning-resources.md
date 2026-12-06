@@ -56,6 +56,7 @@ Cryptography as a standalone domain: symmetric/asymmetric primitives, hashing, M
 6. [PicoCTF crypto challenges](https://picoctf.org/)
 7. [CTFtime crypto categories](https://ctftime.org/)
 8. [Hack The Box - Crypto challenges](https://www.hackthebox.com/)
+9. [TLSbreak](https://cryptoschola.com/tlsbreak/free) - Hands-on labs exploiting deliberately broken TLS/PKI by MITM or key recovery against live traffic; validator-checked, classic to post-quantum. Free 12-challenge sample, paid full set.
 
 ## Cryptography Tools & Libraries
 ### Libraries (use these, don't roll your own)

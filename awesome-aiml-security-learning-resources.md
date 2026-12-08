@@ -131,11 +131,12 @@ AI/ML security is a fast-moving domain. It spans classical ML security (adversar
 20. [HiddenLayer](https://hiddenlayer.com/) - Commercial ML detection/response.
 21. [Protect AI Platform](https://protectai.com/) - Overall AI security suite.
 22. [Robust Intelligence (now Cisco)](https://www.robustintelligence.com/)
+23. [shipvet](https://bradley0710.github.io/shipvet/) - Zero-dependency local-first CLI, GitHub Action, and 10-tool read-only MCP server (MIT core + optional paid Pro tier) for offline static checks on AI-generated code, invisible BiDi prompt injections, MCP configs, IaC/OpenAPI flaws, copyleft licenses, and 7-ecosystem typosquatting, plus optional online registry checks for hallucinated packages.
 
 ### Observability / evaluation
-23. [WhyLabs LangKit](https://github.com/whylabs/langkit) - LLM metrics for telemetry.
-24. [Arize AI Phoenix](https://github.com/Arize-ai/phoenix) - Observability for LLM/RAG/agents.
-25. [Langfuse](https://github.com/langfuse/langfuse) - Open-source LLM observability.
+24. [WhyLabs LangKit](https://github.com/whylabs/langkit) - LLM metrics for telemetry.
+25. [Arize AI Phoenix](https://github.com/Arize-ai/phoenix) - Observability for LLM/RAG/agents.
+26. [Langfuse](https://github.com/langfuse/langfuse) - Open-source LLM observability.
 
 ## Frameworks & Standards
 1. [OWASP Top 10 for LLMs (genai.owasp.org)](https://genai.owasp.org/)

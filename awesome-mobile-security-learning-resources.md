@@ -38,6 +38,7 @@ Mobile security is an intersection of AppSec, reverse engineering, platform-spec
 6. [INE - Mobile Application Security and Penetration Testing](https://ine.com/learning/paths/mobile-application-security-and-penetration-testing)
 7. [TCM Security - Mobile Application Penetration Testing](https://academy.tcm-sec.com/p/mobile-application-penetration-testing)
 8. [Practical DevSecOps - Certified Mobile Security Expert](https://www.practical-devsecops.com/) - (if available in their catalog).
+9. [8kSec - Mobile Security Roadmap (free)](https://www.8ksec.io/roadmaps/mobile-security/) - Android/iOS learning path, from app pentesting and Frida to kernel exploitation.
 
 ## Free/Paid Labs
 1. [OWASP MASTG Crackmes / UnCrackable apps](https://mas.owasp.org/crackmes/) - Free Android/iOS crackmes aligned to MASTG.

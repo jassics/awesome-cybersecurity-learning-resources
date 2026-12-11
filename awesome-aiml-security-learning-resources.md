@@ -39,6 +39,7 @@ AI/ML security is a fast-moving domain. It spans classical ML security (adversar
 8. [Practical DevSecOps - Certified AI/ML Security Professional (CAISP)](https://www.practical-devsecops.com/certified-ai-ml-security-professional/)
 9. [DeepLearning.AI - Red Teaming LLM Applications (short course, free)](https://www.deeplearning.ai/short-courses/red-teaming-llm-applications/)
 10. [DeepLearning.AI - Quality and Safety for LLM Applications (free)](https://www.deeplearning.ai/short-courses/quality-safety-llm-applications/)
+11. [8kSec - AI Security Roadmap (free)](https://www.8ksec.io/roadmaps/ai-security/)
 
 ## Free/Paid Labs
 1. [Gandalf by Lakera](https://gandalf.lakera.ai/) - Classic prompt-injection CTF.

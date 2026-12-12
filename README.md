@@ -75,6 +75,7 @@ We would keep adding relevant learning references when we find them informative 
 6. [Cisco Networking Academy - free cybersecurity courses](https://www.netacad.com/cybersecurity)
 7. [SecuSpark - Gamified practice for CompTIA Security+, CySA+, PenTest+, SecAI+](https://www.secuspark.com/) - 7,500+ human-written practice questions with mock exams and spaced-repetition flashcards. Free tier.
 8. [CrushCert - Adaptive practice for CompTIA Security+, CySA+, SecurityX (CASP+)](https://crushcert.com/security-plus-practice-test) - Adaptive practice questions, hands-on labs and mock exams for Security+, CySA+ and SecurityX (CASP+); free 7-day trial.
+9. [Ocsaly Academy - Car Hacking and Automotive Cybersecurity](https://ocsaly.com/) - Video courses on CAN bus hacking, UDS/ECU diagnostics, key fob RF and SDR, plus ethical hacking and digital forensics tracks.
 
 ## Free/Paid Cybersecurity Labs
 1. [hackthebox](https://referral.hackthebox.com/mzAlUIY) - Recommended

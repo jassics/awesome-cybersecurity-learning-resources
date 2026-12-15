@@ -91,6 +91,7 @@ We would keep adding relevant learning references when we find them informative 
 11. [RangeForce](https://www.rangeforce.com/) - Blue-team labs.
 13. [RansomLeak](https://ransomleak.com/learning/) - Free browser-based labs: security awareness, OWASP Web and API Top 10, cloud, Git, and AI security
 14. [Courseiva Phishing Simulator](https://courseiva.com/labs/phishing-simulator) - Free browser-based phishing-spotting exercise with realistic sample emails and explanations of each red flag. No sign-up.
+15. [Ghamura Labs](https://ghamura.com/labs) - Free browser-based Linux labs on a simulated server: find a crypto miner, trace an SSH brute-force attack in auth.log, spot SQL injection in web logs. No sign-up needed.
 
 ## Security Certifications
 **We are keeping the certifications which are popular amongst security community and what HR asks.**

@@ -97,29 +97,30 @@ OSINT is the practice of collecting and analyzing publicly-available information
 28. [Wayback Machine / Archive.today](https://web.archive.org/)
 29. [URLScan.io](https://urlscan.io/)
 30. [crt.sh](https://crt.sh/) - Certificate transparency.
+31. [NetAPI](https://netapi.com/) - Domain and reverse IP lookup, plus [daily lists](https://netapi.com/lists-all-domains/) of newly registered and deleted domains for 1,584 TLDs.
 
 ### Geolocation / imagery
-31. [Google Earth Pro (free)](https://www.google.com/earth/)
-32. [Google Maps Street View / Mapillary / KartaView](https://www.mapillary.com/)
-33. [Bing Maps (often complementary views)](https://www.bing.com/maps)
-34. [Sentinel Hub / EO Browser](https://www.sentinel-hub.com/) - Satellite imagery.
-35. [SunCalc / ShadowCalc](https://www.suncalc.org/) - Sun position for chronolocation.
-36. [ExifTool](https://exiftool.org/) - Image metadata.
-37. [InVID / WeVerify plugin](https://www.invid-project.eu/) - Video / image verification.
-38. [FotoForensics](https://fotoforensics.com/) - Image forensics.
+32. [Google Earth Pro (free)](https://www.google.com/earth/)
+33. [Google Maps Street View / Mapillary / KartaView](https://www.mapillary.com/)
+34. [Bing Maps (often complementary views)](https://www.bing.com/maps)
+35. [Sentinel Hub / EO Browser](https://www.sentinel-hub.com/) - Satellite imagery.
+36. [SunCalc / ShadowCalc](https://www.suncalc.org/) - Sun position for chronolocation.
+37. [ExifTool](https://exiftool.org/) - Image metadata.
+38. [InVID / WeVerify plugin](https://www.invid-project.eu/) - Video / image verification.
+39. [FotoForensics](https://fotoforensics.com/) - Image forensics.
 
 [Metadata Remover Viewer](https://metadataremover.ai/metadata-viewer) - Browser-local EXIF, GPS, XMP, and IPTC inspection; files stay in the browser.
 Metadata can be missing, stripped, edited, or forged; corroborate it with provenance and visual/context evidence.
 
 ### Dark-web / underground (use caution, legality varies)
-39. [Ahmia (Tor search)](https://ahmia.fi/)
-40. [Intelligence X](https://intelx.io/)
-41. [Torch / DarkSearch / OnionLand](https://darksearch.io/)
+40. [Ahmia (Tor search)](https://ahmia.fi/)
+41. [Intelligence X](https://intelx.io/)
+42. [Torch / DarkSearch / OnionLand](https://darksearch.io/)
 
 ### Automation / OPSEC
-42. [Sock-puppet management: MullvadBrowser, Whoogle, Firefox containers](https://mullvad.net/en/browser)
-43. [Tails OS, Whonix, Qubes OS](https://tails.net/)
-44. [Buscador VM (archived) - replaced by custom build per IntelTechniques](https://inteltechniques.com/osintbook10/linux.html)
+43. [Sock-puppet management: MullvadBrowser, Whoogle, Firefox containers](https://mullvad.net/en/browser)
+44. [Tails OS, Whonix, Qubes OS](https://tails.net/)
+45. [Buscador VM (archived) - replaced by custom build per IntelTechniques](https://inteltechniques.com/osintbook10/linux.html)
 
 ## Certifications
 1. [GOSI - GIAC Open Source Intelligence (SANS SEC487)](https://www.giac.org/certifications/open-source-intelligence-gosi/)

@@ -82,21 +82,22 @@ Cyber Threat Intelligence covers strategic, operational, tactical, and technical
 16. [RiskIQ PassiveTotal (now Microsoft Defender TI)](https://ti.defender.microsoft.com/)
 17. [Validin](https://www.validin.com/) / [DNSDB by Farsight](https://www.domaintools.com/products/farsight-dnsdb/) - Passive DNS.
 18. [Spamhaus / Team Cymru](https://www.spamhaus.org/)
+19. [NetAPI compromised feeds](https://netapi.com/compromised-ips/) - Free CC BY 4.0 lists of IPs seen attacking honeypot sensors in the last 48 hours and of live malware and phishing domains.
 
 ### Adversary TTP frameworks / tracking
-19. [MITRE ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/)
-20. [Diamond Model references](https://www.threatintel.academy/diamond/)
-21. [F3EAD cycle](https://publicintelligence.net/f3ead/)
-22. [Caldera by MITRE](https://github.com/mitre/caldera) - Adversary emulation.
-23. [Atomic Red Team by Red Canary](https://atomicredteam.io/)
-24. [VECTR by SRA](https://vectr.io/) - Purple-team campaign tracking.
+20. [MITRE ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/)
+21. [Diamond Model references](https://www.threatintel.academy/diamond/)
+22. [F3EAD cycle](https://publicintelligence.net/f3ead/)
+23. [Caldera by MITRE](https://github.com/mitre/caldera) - Adversary emulation.
+24. [Atomic Red Team by Red Canary](https://atomicredteam.io/)
+25. [VECTR by SRA](https://vectr.io/) - Purple-team campaign tracking.
 
 ### Format / standards
-25. [STIX 2.1 spec](https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html)
-26. [TAXII 2.1 spec](https://docs.oasis-open.org/cti/taxii/v2.1/taxii-v2.1.html)
-27. [YARA](https://virustotal.github.io/yara/) - Pattern-matching language.
-28. [Sigma](https://github.com/SigmaHQ/sigma) - Detection rule format.
-29. [CACAO](https://www.oasis-open.org/committees/cacao/) - Playbook standard.
+26. [STIX 2.1 spec](https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html)
+27. [TAXII 2.1 spec](https://docs.oasis-open.org/cti/taxii/v2.1/taxii-v2.1.html)
+28. [YARA](https://virustotal.github.io/yara/) - Pattern-matching language.
+29. [Sigma](https://github.com/SigmaHQ/sigma) - Detection rule format.
+30. [CACAO](https://www.oasis-open.org/committees/cacao/) - Playbook standard.
 
 ## Certifications
 1. [GCTI - GIAC Cyber Threat Intelligence (SANS FOR578)](https://www.giac.org/certifications/cyber-threat-intelligence-gcti/) - The industry benchmark.

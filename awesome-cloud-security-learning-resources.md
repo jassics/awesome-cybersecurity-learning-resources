@@ -145,3 +145,4 @@ Cloud security spans IAM, network security, workload security, data security, po
 15. [AWS Customer Playbook Framework (IR)](https://github.com/aws-samples/aws-customer-playbook-framework)
 16. [Azure Security Benchmark](https://learn.microsoft.com/en-us/security/benchmark/azure/)
 17. [Google Cloud Security Foundations Blueprint](https://cloud.google.com/architecture/security-foundations)
+18. [Tangible Academy](https://tangibleacademy.com/errors/s3-getobject-access-denied) - S3 GetObject AccessDenied walkthrough with a recorded AWS CLI error and an interactive IAM policy exercise. Free in early access.

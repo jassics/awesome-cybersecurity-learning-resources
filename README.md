@@ -91,6 +91,7 @@ We would keep adding relevant learning references when we find them informative 
 11. [RangeForce](https://www.rangeforce.com/) - Blue-team labs.
 13. [RansomLeak](https://ransomleak.com/learning/) - Free browser-based labs: security awareness, OWASP Web and API Top 10, cloud, Git, and AI security
 14. [Courseiva Phishing Simulator](https://courseiva.com/labs/phishing-simulator) - Free browser-based phishing-spotting exercise with realistic sample emails and explanations of each red flag. No sign-up.
+15. [Ratchet Station](https://ratchetstation.dev/) - Free, open-source vulnerable web app with a live target covering OWASP Top 10 (2025) categories; each captured flag is patched and the next version ships harder. Also runs locally with Docker.
 
 ## Security Certifications
 **We are keeping the certifications which are popular amongst security community and what HR asks.**

@@ -83,3 +83,4 @@ API security is one of the fastest-growing domains inside AppSec. Modern applica
 10. [JWT best current practices (RFC 8725)](https://datatracker.ietf.org/doc/html/rfc8725)
 11. [BOLA – why it is the #1 API vulnerability](https://apisecurity.io/issue-176-how-to-find-and-fix-bola-vulnerabilities/)
 12. [Bug bounty API write-ups – Pentester Land list](https://pentester.land/writeups/)
+13. [REST API security checklist, with a free-scanner test on VAmPI – Hack It Easy](https://hackiteasy.com/2026/12/rest-api-security-best-practices.html) — What ZAP, Nuclei and Schemathesis reported against VAmPI's flaws (one small app, default settings), plus a two-user BOLA check script.

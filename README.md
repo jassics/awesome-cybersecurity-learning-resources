@@ -91,6 +91,7 @@ We would keep adding relevant learning references when we find them informative 
 11. [RangeForce](https://www.rangeforce.com/) - Blue-team labs.
 13. [RansomLeak](https://ransomleak.com/learning/) - Free browser-based labs: security awareness, OWASP Web and API Top 10, cloud, Git, and AI security
 14. [Courseiva Phishing Simulator](https://courseiva.com/labs/phishing-simulator) - Free browser-based phishing-spotting exercise with realistic sample emails and explanations of each red flag. No sign-up.
+15. [VibeHacking](https://github.com/lsszz2100/VibeHacking) - Free AI-era security curriculum (75 sections, 526 chapters) with a browser terminal wargame of 4,375 challenges.
 
 ## Security Certifications
 **We are keeping the certifications which are popular amongst security community and what HR asks.**

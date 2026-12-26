@@ -75,6 +75,7 @@ We would keep adding relevant learning references when we find them informative 
 6. [Cisco Networking Academy - free cybersecurity courses](https://www.netacad.com/cybersecurity)
 7. [SecuSpark - Gamified practice for CompTIA Security+, CySA+, PenTest+, SecAI+](https://www.secuspark.com/) - 7,500+ human-written practice questions with mock exams and spaced-repetition flashcards. Free tier.
 8. [CrushCert - Adaptive practice for CompTIA Security+, CySA+, SecurityX (CASP+)](https://crushcert.com/security-plus-practice-test) - Adaptive practice questions, hands-on labs and mock exams for Security+, CySA+ and SecurityX (CASP+); free 7-day trial.
+9. [CISA GRC Study Portal](https://cisa-grc-study-portal.nealfrazier.tech) - Free, no-signup browser-based CISA exam simulator using official ISACA 5-domain weights with flashcards, evidence mapper, GRC crosswalk, and risk register.
 
 ## Free/Paid Cybersecurity Labs
 1. [hackthebox](https://referral.hackthebox.com/mzAlUIY) - Recommended
@@ -91,6 +92,7 @@ We would keep adding relevant learning references when we find them informative 
 11. [RangeForce](https://www.rangeforce.com/) - Blue-team labs.
 13. [RansomLeak](https://ransomleak.com/learning/) - Free browser-based labs: security awareness, OWASP Web and API Top 10, cloud, Git, and AI security
 14. [Courseiva Phishing Simulator](https://courseiva.com/labs/phishing-simulator) - Free browser-based phishing-spotting exercise with realistic sample emails and explanations of each red flag. No sign-up.
+15. [HackLab Trainer](https://github.com/NullAITech/hacklab-trainer) - Open-source (MIT) local Python & pentest-scripting workbench with 32 modules, 95 checks, 37 live examples, and a built-in loopback practice lab (zero external CDNs).
 
 ## Security Certifications
 **We are keeping the certifications which are popular amongst security community and what HR asks.**

@@ -34,26 +34,25 @@ Cloud security spans IAM, network security, workload security, data security, po
 
 ## Free/Paid Courses
 ### AWS
-1. [AWS Skill Builder - Security Learning Plan (Free)](https://explore.skillbuilder.aws/learn/public/learning_plan/view/83/security-learning-plan)
-2. [AWS Security Fundamentals (Free, self-paced)](https://aws.amazon.com/training/classroom/aws-security-fundamentals/)
-3. [SANS SEC488: Cloud Security Essentials](https://www.sans.org/cyber-security-courses/cloud-security-essentials/)
-4. [SANS SEC510: Public Cloud Security: AWS, Azure, and GCP](https://www.sans.org/cyber-security-courses/public-cloud-security-aws-azure-gcp/)
-5. [SANS SEC540: Cloud Security and DevSecOps Automation](https://www.sans.org/cyber-security-courses/cloud-security-devsecops-automation/)
-6. [AttackIQ Academy - Cloud security courses (Free)](https://www.academy.attackiq.com/)
+1. [AWS Skill Builder (Free tier)](https://skillbuilder.aws/) - Search for "security" to find the current security learning plan.
+2. [SANS SEC488: Cloud Security Essentials](https://www.sans.org/cyber-security-courses/cloud-security-essentials/)
+3. [SANS SEC510: Public Cloud Security: AWS, Azure, and GCP](https://www.sans.org/cyber-security-courses/public-cloud-security-aws-azure-gcp/)
+4. [SANS SEC540: Cloud Native Security and DevSecOps Automation](https://www.sans.org/cyber-security-courses/cloud-native-security-devsecops-automation)
+5. [AttackIQ Academy - Cloud security courses (Free)](https://www.academy.attackiq.com/)
 
 ### Azure
-7. [Microsoft Learn - AZ-500 learning path (Free)](https://learn.microsoft.com/en-us/training/courses/az-500t00)
-8. [Microsoft Learn - SC-100 Cybersecurity Architect](https://learn.microsoft.com/en-us/training/courses/sc-100t00)
+6. [Microsoft Learn - SC-500 study guide (Free)](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500) - Replaces the retired AZ-500 path.
+7. [Microsoft Learn - SC-100 Cybersecurity Architect](https://learn.microsoft.com/en-us/training/courses/sc-100t00)
 
 ### GCP
-9. [Google Cloud Skills Boost - Security Engineer Learning Path](https://www.cloudskillsboost.google/paths/12)
-10. [Coursera - Google Cloud Security Professional Certificate](https://www.coursera.org/professional-certificates/google-cloud-security)
+8. [Google Cloud Skills Boost - Security Engineer Learning Path](https://www.cloudskillsboost.google/paths/12)
+9. [Coursera - Google Cloud Security Professional Certificate](https://www.coursera.org/professional-certificates/google-cloud-security)
 
 ### Multi-cloud / Vendor-neutral
-11. [Cloud Security Alliance - CCSK training](https://cloudsecurityalliance.org/education/ccsk/)
-12. [Practical DevSecOps - Certified Cloud Security Engineer (CCSE)](https://www.practical-devsecops.com/certified-cloud-security-engineer/)
-13. [Antisyphon - Breaching the Cloud (Beau Bullock)](https://www.antisyphontraining.com/course/breaching-the-cloud-with-beau-bullock/)
-14. [HackTheBox Academy - Cloud Security paths](https://academy.hackthebox.com/)
+10. [Cloud Security Alliance - CCSK training](https://cloudsecurityalliance.org/education/ccsk/)
+11. [Practical DevSecOps - Certified Cloud-Native Security Expert (CCNSE)](https://www.practical-devsecops.com/certified-cloud-native-security-expert/)
+12. [Antisyphon - Breaching the Cloud (Beau Bullock)](https://www.antisyphontraining.com/course/breaching-the-cloud-with-beau-bullock/)
+13. [HackTheBox Academy - Cloud Security paths](https://academy.hackthebox.com/)
 
 ## Free/Paid Labs
 ### AWS
@@ -64,21 +63,23 @@ Cloud security spans IAM, network security, workload security, data security, po
 5. [Sadcloud](https://github.com/nccgroup/sadcloud) - Terraform to spin up misconfigured AWS resources.
 6. [AWS Jam](https://jam.awsevents.com/) - gamified official AWS challenges.
 7. [IAM Vulnerable](https://github.com/BishopFox/iam-vulnerable) by Bishop Fox - AWS IAM privilege escalation lab.
+8. [The Big IAM Challenge by Wiz](https://bigiamchallenge.com/) - Free browser CTF on AWS IAM misconfigurations.
 
 ### Azure
-8. [AzureGoat by INE Labs](https://github.com/ine-labs/AzureGoat) - vulnerable Azure environment.
-9. [PurpleCloud by Jason Ostrom](https://github.com/iknowjason/PurpleCloud) - Azure AD / hybrid attack lab.
-10. [XMGoat](https://github.com/XMCyber/XMGoat) - Azure misconfiguration CTF.
-11. [BadZure](https://github.com/mvelazc0/BadZure) - PowerShell script to spin up a misconfigured Entra ID tenant.
+9. [AzureGoat by INE Labs](https://github.com/ine-labs/AzureGoat) - vulnerable Azure environment.
+10. [PurpleCloud by Jason Ostrom](https://github.com/iknowjason/PurpleCloud) - Azure AD / hybrid attack lab.
+11. [XMGoat](https://github.com/XMCyber/XMGoat) - Azure misconfiguration CTF.
+12. [BadZure](https://github.com/mvelazc0/BadZure) - PowerShell script to spin up a misconfigured Entra ID tenant.
 
 ### GCP
-12. [GCPGoat by INE Labs](https://github.com/ine-labs/GCPGoat)
-13. [ThunderCTF](https://thunder-ctf.cloud/) - GCP CTF by Michael Ikemann.
+13. [GCPGoat by INE Labs](https://github.com/ine-labs/GCPGoat)
+14. [ThunderCTF](https://thunder-ctf.cloud/) - GCP CTF by Michael Ikemann.
 
 ### Multi-cloud
-14. [HackTricks Cloud - AWS, Azure, GCP, K8s cheatsheet](https://cloud.hacktricks.xyz/)
-15. [Pentester Academy - AttackDefense cloud labs](https://attackdefense.com/)
-16. [TryHackMe - Cloud Security path](https://tryhackme.com/path/outline/cloud)
+15. [HackTricks Cloud - AWS, Azure, GCP, K8s cheatsheet](https://cloud.hacktricks.wiki/)
+16. [Pwned Labs](https://pwnedlabs.io/) - Hands-on AWS, Azure, GCP and Kubernetes scenarios; free and paid.
+17. [TryHackMe - Cloud Security path](https://tryhackme.com/path/outline/cloud)
+18. [Cloud Security Championship by Wiz](https://cloudsecuritychampionship.com/) - Free cloud CTF challenges.
 
 ## Security Tools
 ### Multi-cloud CSPM / CNAPP (OSS)
@@ -91,7 +92,7 @@ Cloud security spans IAM, network security, workload security, data security, po
 
 ### AWS-specific
 7. [Pacu by Rhino Security](https://github.com/RhinoSecurityLabs/pacu) - offensive AWS exploitation framework.
-8. [aws-nuke](https://github.com/rebuy-de/aws-nuke) - clean up AWS accounts (use with care).
+8. [aws-nuke](https://github.com/ekristen/aws-nuke) - Clean up AWS accounts (use with care); maintained fork of the archived rebuy-de project.
 9. [Parliament](https://github.com/duo-labs/parliament) - IAM policy linter by Duo Labs.
 10. [Policy Sentry by Salesforce](https://github.com/salesforce/policy_sentry) - IAM least-privilege generator.
 11. [CloudMapper](https://github.com/duo-labs/cloudmapper) - visualize AWS environments.
@@ -100,7 +101,7 @@ Cloud security spans IAM, network security, workload security, data security, po
 
 ### Azure-specific
 14. [ROADtools by Dirk-jan Mollema](https://github.com/dirkjanm/ROADtools) - Entra ID / Azure AD enumeration.
-15. [AzureHound (BloodHound)](https://github.com/BloodHoundAD/AzureHound) - Azure AD attack paths.
+15. [AzureHound (BloodHound)](https://github.com/SpecterOps/AzureHound) - Azure AD attack paths.
 16. [MicroBurst by NetSPI](https://github.com/NetSPI/MicroBurst) - PowerShell toolkit for Azure attacks.
 17. [Stormspotter by Microsoft](https://github.com/Azure/Stormspotter) - Azure red-team graph (archived but still useful).
 
@@ -116,15 +117,15 @@ Cloud security spans IAM, network security, workload security, data security, po
 22. Wiz (acquired by Google, $32B, 2025), Orca Security, Cortex Cloud by Palo Alto Networks (formerly Prisma Cloud, rebranded Feb 2025), CrowdStrike Falcon Cloud Security, Lacework (Fortinet), Microsoft Defender for Cloud, AWS Security Hub + GuardDuty + Inspector, Sysdig Secure, Aqua Security, Snyk Cloud, Tenable Cloud Security.
 
 ## Certifications
-1. [AWS Certified Security - Specialty (SCS-C02)](https://aws.amazon.com/certification/certified-security-specialty/)
-2. [Microsoft AZ-500 - Azure Security Engineer Associate](https://learn.microsoft.com/en-us/certifications/azure-security-engineer/)
+1. [AWS Certified Security - Specialty (SCS-C03)](https://aws.amazon.com/certification/certified-security-specialty/) - SCS-C03 replaced SCS-C02 in December 2025.
+2. [Microsoft SC-500 - Cloud and AI Security Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/) - Successor to AZ-500, which retired on August 31, 2026.
 3. [Microsoft SC-100 - Cybersecurity Architect Expert](https://learn.microsoft.com/en-us/certifications/cybersecurity-architect-expert/)
 4. [Google Professional Cloud Security Engineer](https://cloud.google.com/learn/certification/cloud-security-engineer)
 5. [CCSK by Cloud Security Alliance](https://cloudsecurityalliance.org/education/ccsk/)
 6. [CCSP by ISC2](https://www.isc2.org/certifications/ccsp)
 7. [CCAK - Certificate of Cloud Auditing Knowledge (CSA + ISACA)](https://cloudsecurityalliance.org/education/ccak/)
 8. [GCSA / GCLD / GPCS by SANS GIAC](https://www.giac.org/certifications/?focus-areas=cloud-security)
-9. [CCSE - Certified Cloud Security Engineer (Practical DevSecOps)](https://www.practical-devsecops.com/certified-cloud-security-engineer/)
+9. [CCNSE - Certified Cloud-Native Security Expert (Practical DevSecOps)](https://www.practical-devsecops.com/certified-cloud-native-security-expert/)
 10. [CARTP / CARTE / AWS Red Team by Altered Security](https://www.alteredsecurity.com/) - offensive Azure / Entra ID / hybrid AD and AWS.
 
 ## Blogs/Articles
@@ -134,7 +135,7 @@ Cloud security spans IAM, network security, workload security, data security, po
 4. [Cloud Security Alliance Blog](https://cloudsecurityalliance.org/blog/)
 5. [Summit Route by Scott Piper](https://summitroute.com/blog/) - deep AWS security research.
 6. [Rhino Security Labs blog](https://rhinosecuritylabs.com/blog/)
-7. [NCC Group research - cloud](https://research.nccgroup.com/category/cloud/)
+7. [NCC Group research - cloud](https://www.nccgroup.com/research/)
 8. [Wiz Research blog](https://www.wiz.io/blog/tag/research)
 9. [Orca Security research](https://orca.security/resources/blog/)
 10. [Chris Farris - AWS threat research](https://www.chrisfarris.com/)

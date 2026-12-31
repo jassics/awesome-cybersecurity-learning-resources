@@ -25,7 +25,7 @@ IoT / hardware / embedded security covers firmware analysis, hardware interfaces
 1. [Flashback Team (Pedro Ribeiro) talks](https://www.youtube.com/results?search_query=pedro+ribeiro+flashback)
 2. [DEF CON IoT Village](https://www.iotvillage.org/) and [Car Hacking Village](https://www.carhackingvillage.com/)
 3. [Hardwear.io talks](https://www.youtube.com/@HardwearIO)
-4. [Joe Grand (Kingpin) - hardware hacking talks](https://www.youtube.com/@JoeGrandofficial)
+4. [Joe Grand (Kingpin) - hardware hacking talks](https://www.youtube.com/@joegrand)
 5. [stacksmashing - Flipper Zero, embedded RE](https://www.youtube.com/@stacksmashing)
 6. [LiveOverflow - embedded and binary](https://www.youtube.com/@LiveOverflow)
 7. [Great Scott Gadgets (Michael Ossmann, HackRF)](https://www.youtube.com/@GreatScottGadgets)
@@ -35,23 +35,22 @@ IoT / hardware / embedded security covers firmware analysis, hardware interfaces
 ### Free
 1. [OWASP IoT Security Verification Standard (ISVS) + IoT Top 10](https://owasp.org/www-project-iot-security-verification-standard/)
 2. [Azeria Labs ARM Assembly and exploitation (free)](https://azeria-labs.com/writing-arm-assembly-part-1/)
-3. [Nicolas Oberli - BLE workshop materials](https://github.com/kmkz/IoT-SecurityTools)
-4. [TryHackMe - IoT / Hardware rooms](https://tryhackme.com/)
-5. [Embedded Security CTF by Microcorruption (free)](https://microcorruption.com/login) - Highly recommended; MSP430 firmware exploitation.
-6. [MITRE EMB3D threat model (free)](https://emb3d.mitre.org/) - Embedded-device threat model released 2024.
+3. [TryHackMe - IoT / Hardware rooms](https://tryhackme.com/)
+4. [Embedded Security CTF by Microcorruption (free)](https://microcorruption.com/login) - Highly recommended; MSP430 firmware exploitation.
+5. [MITRE EMB3D threat model (free)](https://emb3d.mitre.org/) - Embedded-device threat model released 2024.
 
 ### Paid
-7. [SANS SEC556: IoT Penetration Testing (GIAC GICSP also adjacent)](https://www.sans.org/cyber-security-courses/iot-penetration-testing/)
-8. [Attify - Offensive IoT Exploitation](https://www.attify.com/offensive-iot-exploitation)
-9. [8kSec - Embedded / IoT training](https://academy.8ksec.io/)
-10. [Hardwear.io trainings](https://hardwear.io/)
-11. [Nccgroup / ToolsWatch trainings](https://research.nccgroup.com/)
-12. [OffSec EXP-301 / EXP-401 (OSED/OSEE)](https://www.offsec.com/) - Useful for native firmware exploitation.
+6. [SANS SEC556: IoT Penetration Testing (GIAC GICSP also adjacent)](https://www.sans.org/cyber-security-courses/iot-penetration-testing/)
+7. [Attify - Offensive IoT Exploitation](https://www.attify.com/offensive-iot-exploitation)
+8. [8kSec - Embedded / IoT training](https://academy.8ksec.io/)
+9. [Hardwear.io trainings](https://hardwear.io/)
+10. [Nccgroup / ToolsWatch trainings](https://research.nccgroup.com/)
+11. [OffSec EXP-301 / EXP-401 (OSED/OSEE)](https://www.offsec.com/) - Useful for native firmware exploitation.
 
 ## Free/Paid Labs
 1. [Microcorruption CTF](https://microcorruption.com/login) - Essential for embedded exploitation basics.
 2. [IoTGoat by OWASP](https://github.com/OWASP/IoTGoat) - Deliberately vulnerable firmware (OpenWrt-based).
-3. [Damn Vulnerable Router Firmware (DVRF)](https://github.com/praetorian-inc/DVRF)
+3. [Damn Vulnerable Router Firmware (DVRF)](https://github.com/praetorian-inc/DVRF) (archived)
 4. [emulation via QEMU + firmadyne / FirmAE for router firmware](https://github.com/pr0v3rbs/FirmAE)
 5. [HackTheBox Hardware challenges](https://www.hackthebox.com/)
 6. [Embedded Security CTF archives (CSAW, HITB)](https://ctftime.org/ctf-wtf/)
@@ -88,20 +87,19 @@ IoT / hardware / embedded security covers firmware analysis, hardware interfaces
 21. [BladeRF / LimeSDR](https://www.nuand.com/)
 22. [GNU Radio](https://www.gnuradio.org/)
 23. [GQRX / SDR#](https://gqrx.dk/)
-24. [Universal Radio Hacker (URH)](https://github.com/jopohl/urh)
+24. [Universal Radio Hacker (URH)](https://github.com/jopohl/urh) (archived)
 25. [Bettercap BLE modules](https://www.bettercap.org/)
 26. [Bluefruit LE / nRF Connect / Ellisys Bluetooth Explorer](https://www.nordicsemi.com/Products/Development-tools/nRF-Connect-for-mobile)
 27. [KillerBee (Zigbee)](https://github.com/riverloopsec/killerbee)
-28. [Z-Stick + Z-Wave sniffing tools](https://github.com/jhdscript/zwave-js-tools)
-29. [Flipper Zero](https://flipperzero.one/) - Multi-protocol hacking handheld.
-30. [Proxmark3 (RFID/NFC)](https://proxmark.com/)
-31. [Chameleon Mini / Tiny](https://shop.kasper.it/) - NFC emulation.
+28. [Flipper Zero](https://flipperzero.one/) - Multi-protocol hacking handheld.
+29. [Proxmark3 (RFID/NFC)](https://proxmark.com/)
+30. [Chameleon Mini / Tiny](https://shop.kasper.it/) - NFC emulation.
 
 ### Network / IoT-specific
-32. [MQTT explorer / MQTT.fx](https://mqtt-explorer.com/)
-33. [CoAP client / libcoap](https://libcoap.net/)
-34. [Modbus-CLI / Modscan (also relevant to ICS)](https://github.com/tallakt/modbus-cli)
-35. [Attify IoT Exploitation Framework (AIEF)](https://github.com/attify)
+31. [MQTT explorer / MQTT.fx](https://mqtt-explorer.com/)
+32. [CoAP client / libcoap](https://libcoap.net/)
+33. [Modbus-CLI / Modscan (also relevant to ICS)](https://github.com/tallakt/modbus-cli)
+34. [Attify IoT Exploitation Framework (AIEF)](https://github.com/attify)
 
 ## Certifications
 1. [GIAC GICSP (ICS/IoT overlap)](https://www.giac.org/certifications/global-industrial-cyber-security-professional-gicsp/)
@@ -116,14 +114,13 @@ IoT / hardware / embedded security covers firmware analysis, hardware interfaces
 3. [OWASP IoT Security Verification Standard (ISVS)](https://owasp.org/www-project-iot-security-verification-standard/)
 4. [MITRE EMB3D threat model for embedded devices](https://emb3d.mitre.org/)
 5. [IoT Village blog](https://www.iotvillage.org/resources.html)
-6. [Attify IoT blog](https://www.attify.com/blog)
-7. [NCC Group research - hardware / embedded](https://research.nccgroup.com/category/hardware-research/)
+6. [Attify IoT blog](https://blog.attify.com/)
+7. [NCC Group research - hardware / embedded](https://www.nccgroup.com/research/)
 8. [Pen Test Partners blog - IoT & Automotive](https://www.pentestpartners.com/security-blog/)
 9. [Quarkslab blog](https://blog.quarkslab.com/)
 10. [IoT Inspector / Andrew Tierney blog](https://www.pentestpartners.com/)
 11. [Azeria Labs ARM tutorials](https://azeria-labs.com/)
 12. [Hardware Hacking resources by Joe Grand](https://www.grandideastudio.com/)
 13. [Awesome Embedded and IoT Security GitHub](https://github.com/fkie-cad/awesome-embedded-and-iot-security)
-14. [Awesome Hardware Hacking GitHub](https://github.com/abhijithvijayan/awesome-hardware-hacking)
-15. [ENISA IoT / Good Practices for Security of IoT](https://www.enisa.europa.eu/publications)
-16. [NISTIR 8259 / 8228 - IoT device cybersecurity guidance](https://csrc.nist.gov/publications)
+14. [ENISA IoT / Good Practices for Security of IoT](https://www.enisa.europa.eu/publications)
+15. [NISTIR 8259 / 8228 - IoT device cybersecurity guidance](https://csrc.nist.gov/publications)

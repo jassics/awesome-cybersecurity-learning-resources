@@ -15,16 +15,16 @@ GRC (Governance, Risk and Compliance) is the policy/process/control-oriented sid
 ## Books
 1. [Measuring and Managing Information Risk: A FAIR Approach by Jack Freund and Jack Jones](https://www.sciencedirect.com/book/9780124202313/measuring-and-managing-information-risk) - The foundational text on quantitative risk with FAIR.
 2. [How to Measure Anything in Cybersecurity Risk by Douglas Hubbard, Richard Seiersen](https://www.wiley.com/en-us/How+to+Measure+Anything+in+Cybersecurity+Risk%2C+2nd+Edition-p-9781119892304) - Essential critique of qualitative risk and how to replace it.
-3. [ISO 27001 Handbook - A Step-by-Step Guide by Cees van der Wens](https://www.amazon.com/ISO-27001-Handbook-Implementing-Companies/dp/1712622404)
+3. [CISA Cybersecurity Performance Goals](https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0) (free) - A short, prioritized baseline; easier first read than a full control catalog.
 4. [IT Auditing Using Controls to Protect Information Assets by Chris Davis, Mike Schiller](https://www.mhprofessional.com/9781260453225-usa-it-auditing-using-controls-to-protect-information-assets-third-edition)
-5. [The Security Risk Assessment Handbook by Douglas Landoll](https://www.routledge.com/The-Security-Risk-Assessment-Handbook-A-Complete-Guide-for-Performing-Security-Risk-Assessments/Landoll/p/book/9781032041254)
-6. [CISA Review Manual (ISACA)](https://www.isaca.org/credentialing/cisa/cisa-review-manual) - For auditors.
-7. [CISSP Official Study Guide (Sybex)](https://www.wiley.com/en-us/CISSP+Official+Study+Guide) - Covers domain 1 (Security & Risk Management) in depth.
+5. [The Security Risk Assessment Handbook by Douglas Landoll](https://www.routledge.com/The-Security-Risk-Assessment-Handbook-A-Complete-Guide-for-Performing-Security-Risk-Assessments/Landoll/p/book/9781032041650)
+6. [CISA Review Manual (ISACA)](https://www.isaca.org/credentialing/cisa) - For auditors.
+7. [CISSP Official Study Guide and self-study resources (ISC2)](https://www.isc2.org/certifications/cissp/cissp-self-study-resources) - Domain 1 (Security & Risk Management) is the relevant part.
 8. [PCI DSS v4.0.1 Standard (free)](https://www.pcisecuritystandards.org/document_library/) - Read it cover to cover if you work with card data.
 
 ## Videos
 1. [ISACA - GRC webinars and channel](https://www.youtube.com/@ISACAHQ)
-2. [Cybrary - GRC fundamentals](https://www.youtube.com/@cybrary)
+2. [Cybrary - GRC fundamentals](https://www.youtube.com/@cybraryIT)
 3. [NIST CSF 2.0 overview (NIST official)](https://www.nist.gov/cyberframework)
 4. [Open FAIR Body of Knowledge videos](https://www.youtube.com/@fairinstitute)
 5. [Simply Cyber - GRC content by Gerald Auger](https://www.youtube.com/@simplycyber)
@@ -40,8 +40,8 @@ GRC (Governance, Risk and Compliance) is the policy/process/control-oriented sid
 7. [Udemy - ISO 27001 / SOC 2 / GDPR courses](https://www.udemy.com/topic/grc/) - Many reasonable paid options.
 8. [The GRC Academy - NIST-focused paid courses](https://grcacademy.io/)
 9. [LinkedIn Learning - GRC paths](https://www.linkedin.com/learning/topics/governance-risk-and-compliance)
-10. [SANS MGT415: Practical Introduction to Cyber Security Risk Management](https://www.sans.org/cyber-security-courses/practical-introduction-cyber-security-risk-management/)
-11. [SANS MGT514: Security Strategic Planning, Policy, and Leadership](https://www.sans.org/cyber-security-courses/security-strategic-planning-policy-leadership/)
+10. [SANS LDR519: Cybersecurity Governance, Risk, and Compliance](https://www.sans.org/cyber-security-courses/cybersecurity-governance-risk-compliance)
+11. [SANS LDR514: Security Strategic Planning, Policy, and Leadership](https://www.sans.org/cyber-security-courses/strategic-security-planning-policy-leadership)
 
 ## Free/Paid Labs
 GRC is less hands-on than pentesting, but you can still practice.
@@ -60,21 +60,20 @@ GRC is less hands-on than pentesting, but you can still practice.
 3. [OneTrust](https://www.onetrust.com/) - Privacy-heavy.
 4. [LogicGate Risk Cloud](https://www.logicgate.com/)
 5. [Drata](https://drata.com/), [Vanta](https://www.vanta.com/), [Secureframe](https://secureframe.com/), [Sprinto](https://sprinto.com/) - Startup-oriented continuous compliance.
-6. [AuditBoard](https://www.auditboard.com/)
+6. [Optro (formerly AuditBoard)](https://optro.ai/)
 7. [MetricStream](https://www.metricstream.com/)
 
 ### Risk quantification
-8. [RiskLens](https://www.risklens.com/) - Commercial FAIR platform.
-9. [Open FAIR tooling (spreadsheets and the FAIR-U portal)](https://www.fairinstitute.org/fair-u)
+8. [FAIR model overview (FAIR Institute)](https://www.fairinstitute.org/what-is-fair)
 
 ### Policy / control automation (open source)
-10. [Compliance-as-code: Open Policy Agent (OPA)](https://www.openpolicyagent.org/)
-11. [Chef InSpec](https://www.inspec.io/)
-12. [OpenSCAP](https://www.open-scap.org/) - Compliance benchmarks.
-13. [CIS-CAT Pro Assessor](https://www.cisecurity.org/cybersecurity-tools/cis-cat-pro)
-14. [eramba](https://www.eramba.org/) - Open-source GRC.
-15. [SimpleRisk](https://www.simplerisk.com/) - Open-source risk management.
-16. [OSCAL (NIST)](https://pages.nist.gov/OSCAL/) - Machine-readable controls format.
+9. [Compliance-as-code: Open Policy Agent (OPA)](https://www.openpolicyagent.org/)
+10. [Chef InSpec](https://www.inspec.io/)
+11. [OpenSCAP](https://www.open-scap.org/) - Compliance benchmarks.
+12. [CIS-CAT Pro Assessor](https://www.cisecurity.org/cybersecurity-tools/cis-cat-pro)
+13. [eramba](https://www.eramba.org/) - Open-source GRC.
+14. [SimpleRisk](https://www.simplerisk.com/) - Open-source risk management.
+15. [OSCAL (NIST)](https://pages.nist.gov/OSCAL/) - Machine-readable controls format.
 
 ## Certifications
 1. [CISSP by ISC2](https://www.isc2.org/certifications/cissp) - Broad, includes risk/governance.
@@ -107,5 +106,7 @@ GRC is less hands-on than pentesting, but you can still practice.
 14. [ISACA Journal](https://www.isaca.org/resources/isaca-journal)
 15. [MITRE ATT&CK to CSF 2.0 mapping](https://attack.mitre.org/resources/enterprise-introduction/)
 16. [Cloud Security Alliance - Cloud Controls Matrix (CCM)](https://cloudsecurityalliance.org/research/cloud-controls-matrix/)
-17. [EU GDPR official text](https://gdpr-info.eu/) and [India DPDP Act 2023](https://www.meity.gov.in/writereaddata/files/Digital%20Personal%20Data%20Protection%20Act%202023.pdf)
-18. [CISA Cybersecurity Performance Goals 2.0 (CPG 2.0, Dec 2025)](https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0) - Updated goals aligned to CSF 2.0 Govern function; covers IT, OT, and IoT in one unified structure.
+17. [EU GDPR official text](https://gdpr-info.eu/) and [India DPDP Act 2023](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf)
+18. EU cyber regulation: [NIS2 Directive](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive) and [Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act)
+19. [SANS security policy templates (free)](https://www.sans.org/information-security-policy/)
+20. [CISA Cybersecurity Performance Goals 2.0 (CPG 2.0, Dec 2025)](https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0) - Updated goals aligned to CSF 2.0 Govern function; covers IT, OT, and IoT in one unified structure.

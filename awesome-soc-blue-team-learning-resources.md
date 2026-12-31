@@ -24,7 +24,7 @@ Security Operations Center (SOC) and blue-team work covers monitoring, triage, d
 
 ## Videos
 1. [13Cubed - DFIR & Windows internals](https://www.youtube.com/@13Cubed) - High-quality, long-running channel.
-2. [The Taggart Institute](https://www.youtube.com/@TaggartInstitute) - SOC/blue-team fundamentals.
+2. [The Taggart Institute](https://www.youtube.com/@TheTaggartInstitute) - SOC/blue-team fundamentals.
 3. [SANS Blue Team Summit archives](https://www.youtube.com/@SANSInstitute/search?query=blue%20team%20summit)
 4. [BSides / DEF CON Blue Team Village](https://www.youtube.com/@BlueTeamVillage)
 5. [Microsoft Security community channel](https://www.youtube.com/@MicrosoftSecurity)
@@ -46,11 +46,11 @@ Security Operations Center (SOC) and blue-team work covers monitoring, triage, d
 
 ### Paid
 10. [SANS SEC450: Blue Team Fundamentals](https://www.sans.org/cyber-security-courses/blue-team-fundamentals-security-operations-analysis/) by John Hubbard - the canonical SOC course.
-11. [SANS SEC555: SIEM with Tactical Analytics](https://www.sans.org/cyber-security-courses/siem-with-tactical-analytics/)
-12. [SANS SEC511: Continuous Monitoring and Security Operations](https://www.sans.org/cyber-security-courses/continuous-monitoring-security-operations/)
+11. [SANS SEC555: Detection Engineering and SIEM Analytics](https://www.sans.org/cyber-security-courses/detection-engineering-siem-analytics)
+12. [SANS SEC511: Cybersecurity Engineering: Advanced Threat Detection and Monitoring](https://www.sans.org/cyber-security-courses/cybersecurity-engineering-advanced-threat-detection-monitoring)
 13. [BTL1 / BTL2 by Security Blue Team](https://www.securityblue.team/certifications) - Very practical certs.
 14. [Zero Point Security - Sentinel / DFIR Fundamentals](https://training.zeropointsecurity.co.uk/)
-15. [CyberDefenders Bootcamp](https://cyberdefenders.org/bootcamp/)
+15. [CyberDefenders - Certified CyberDefender (CCD) training](https://cyberdefenders.org/)
 
 ## Free/Paid Labs
 1. [CyberDefenders - Blue Team CTFs](https://cyberdefenders.org/) - Dozens of free DFIR / SOC challenges.
@@ -58,12 +58,13 @@ Security Operations Center (SOC) and blue-team work covers monitoring, triage, d
 3. [TryHackMe SOC paths / Red-vs-Blue rooms](https://tryhackme.com/)
 4. [Blue Team Labs Online](https://blueteamlabs.online/)
 5. [RangeForce](https://www.rangeforce.com/) - Enterprise-grade blue-team labs.
-6. [DetectionLab by Chris Long](https://github.com/clong/DetectionLab) - Full AD + ELK + Velociraptor lab stack (note: archived 2023; see forks).
+6. [DetectionLab by Chris Long](https://github.com/clong/DetectionLab) - Full AD + ELK + Velociraptor lab stack (no longer actively maintained).
 7. [SOC Simulator by SecurityBlueTeam](https://www.securityblue.team/)
 8. [HELK - Hunting ELK by Cyb3rWard0g](https://github.com/Cyb3rWard0g/HELK)
 9. [Security Datasets project (Mordor)](https://github.com/OTRF/Security-Datasets) - Pre-recorded attack logs for practice.
 10. [Splunk BOTS (Boss of the SOC) v1-v3 datasets](https://github.com/splunk/botsv3)
 11. [APT Simulator](https://github.com/NextronSystems/APTSimulator) - Quick IoC generation for detection testing.
+12. [KC7](https://kc7cyber.com/) - Free, story-driven threat hunting with KQL.
 
 ## SOC / Blue Team Tools
 ### SIEM / log platforms
@@ -91,36 +92,38 @@ Security Operations Center (SOC) and blue-team work covers monitoring, triage, d
 18. [Splunk Security Content](https://github.com/splunk/security_content)
 19. [Azure Sentinel Community rules](https://github.com/Azure/Azure-Sentinel)
 20. [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) - Adversary test library; essential for detection validation.
-21. [Red Canary Mac Monitor / Canary Tokens](https://canarytokens.org/)
-22. [SIEMBench](https://siembench.com) - Free, client-side Windows Event ID reference with ready-to-use Splunk SPL, Microsoft Sentinel KQL, and PowerShell queries, plus browser-based SOC utilities.
+21. [Detection.FYI](https://detection.fyi/) - Searchable index of public Sigma rules.
+22. [LOLDrivers](https://www.loldrivers.io/) - Known vulnerable and malicious Windows drivers.
+23. [Red Canary Mac Monitor / Canary Tokens](https://canarytokens.org/)
+24. [SIEMBench](https://siembench.com) - Free, client-side Windows Event ID reference with ready-to-use Splunk SPL, Microsoft Sentinel KQL, and PowerShell queries, plus browser-based SOC utilities.
 
 ### Network defense
-23. [Zeek](https://zeek.org/), [Suricata](https://suricata.io/), [Snort 3](https://www.snort.org/)
-24. [Security Onion](https://securityonionsolutions.com/) - Turnkey SOC distro.
-25. [Arkime (formerly Moloch)](https://arkime.com/) - Full PCAP indexing.
-26. [RITA by Active Countermeasures](https://github.com/activecm/rita) - Beacon / C2 analysis.
+25. [Zeek](https://zeek.org/), [Suricata](https://suricata.io/), [Snort 3](https://www.snort.org/)
+26. [Security Onion](https://securityonionsolutions.com/) - Turnkey SOC distro.
+27. [Arkime (formerly Moloch)](https://arkime.com/) - Full PCAP indexing.
+28. [RITA by Active Countermeasures](https://github.com/activecm/rita) - Beacon / C2 analysis.
 
 ### SOAR / automation
-27. [Shuffle](https://shuffler.io/) - Open-source SOAR.
-28. [TheHive + Cortex](https://strangebee.com/thehive/) - Case management + response.
-29. [Tines](https://www.tines.com/) / [Torq](https://torq.io/) - Commercial SOAR.
-30. [Splunk SOAR (formerly Phantom)](https://www.splunk.com/en_us/products/splunk-security-orchestration-and-automation.html)
+29. [Shuffle](https://shuffler.io/) - Open-source SOAR.
+30. [TheHive + Cortex](https://strangebee.com/thehive/) - Case management + response.
+31. [Tines](https://www.tines.com/) / [Torq](https://torq.io/) - Commercial SOAR.
+32. [Splunk SOAR (formerly Phantom)](https://www.splunk.com/en_us/products/splunk-security-orchestration-and-automation.html)
 
 ### Threat hunting
-31. [Jupyter notebooks + MSTICPy by Microsoft](https://github.com/microsoft/msticpy)
-32. [Hunting ELK (HELK)](https://github.com/Cyb3rWard0g/HELK)
-33. [Velociraptor](https://docs.velociraptor.app/) - Endpoint hunting & DFIR.
-34. [KAPE by Eric Zimmerman](https://www.kroll.com/en/services/cyber-risk/investigate-and-respond/kroll-artifact-parser-extractor-kape)
+33. [Jupyter notebooks + MSTICPy by Microsoft](https://github.com/microsoft/msticpy)
+34. [Hunting ELK (HELK)](https://github.com/Cyb3rWard0g/HELK)
+35. [Velociraptor](https://docs.velociraptor.app/) - Endpoint hunting & DFIR.
+36. [KAPE by Eric Zimmerman](https://www.kroll.com/en/services/cyber-risk/investigate-and-respond/kroll-artifact-parser-extractor-kape)
 
 ## Certifications
 1. [BTL1 / BTL2 by Security Blue Team](https://www.securityblue.team/certifications) - Very respected practical certs.
 2. [GCIA - GIAC Certified Intrusion Analyst (SANS)](https://www.giac.org/certifications/certified-intrusion-analyst-gcia/)
 3. [GCIH - GIAC Certified Incident Handler](https://www.giac.org/certifications/certified-incident-handler-gcih/)
-4. [GMON - GIAC Continuous Monitoring Certification](https://www.giac.org/certifications/continuous-monitoring-gmon/)
+4. [GMON - GIAC Continuous Monitoring Certification](https://www.giac.org/certifications/continuous-monitoring-certification-gmon/)
 5. [GCDA - GIAC Certified Detection Analyst](https://www.giac.org/certifications/certified-detection-analyst-gcda/)
 6. [CompTIA CySA+](https://www.comptia.org/certifications/cybersecurity-analyst)
 7. [Microsoft SC-200 Security Operations Analyst](https://learn.microsoft.com/en-us/certifications/security-operations-analyst/)
-8. [Cisco CyberOps Associate / Professional](https://learningnetwork.cisco.com/s/cyberops-associate)
+8. [Cisco CCNA Cybersecurity / CCNP Cybersecurity](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/exams-and-training.html) - Renamed from CyberOps Associate / Professional in 2026.
 9. [Splunk Core / Splunk Enterprise Security certifications](https://www.splunk.com/en_us/training/certification-track/splunk-core-certified-user.html)
 10. [EC-Council CSA / CTIA](https://www.eccouncil.org/programs/certified-soc-analyst-csa/)
 11. [HTB CDSA - Certified Defensive Security Analyst](https://academy.hackthebox.com/preview/certifications/htb-certified-defensive-security-analyst)

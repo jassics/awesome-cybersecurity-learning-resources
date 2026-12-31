@@ -219,7 +219,8 @@ Pick two or three. You will not read them all.
 2. [Quora: How do I start a career in cybersecurity](https://www.quora.com/How-do-I-start-a-cybersecurity-career-from-scratch-with-zero-knowledge)
 3. [SANS posters and cheat sheets (free)](https://www.sans.org/posters/)
 4. [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) - Broad collection of tools and cheat sheets.
-5. [Awesome Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) - Index of other security lists.
+5. [Minimum Cybersecurity Stack for Small MSP Clients](https://izikipizi.github.io/nizlo-msp-operations-resources/minimum-cybersecurity-stack-small-msp.html) - Outcome-focused guide covering identity, endpoint, email, backup, logging, and incident-response baselines without prescribing specific vendors.
+6. [Awesome Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) - Index of other security lists.
 
 ## Events and conferences
 Attend, volunteer or present. Look for local chapters near you, such as BSides Bangalore, Null Hyderabad or Nullcon Goa.

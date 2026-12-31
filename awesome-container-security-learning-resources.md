@@ -31,20 +31,20 @@ Container security covers the full lifecycle: image build (base image, Dockerfil
 6. [eBPF for Security - Falco & Tetragon talks](https://www.youtube.com/results?search_query=ebpf+security+falco+tetragon)
 
 ## Free/Paid Courses
-1. [KodeKloud - Kubernetes Security (CKS path)](https://kodekloud.com/courses/kubernetes-security-cks)
+1. [KodeKloud - Kubernetes Security (CKS path)](https://kodekloud.com/courses/certified-kubernetes-security-specialist-cks)
 2. [Killer.sh CKS simulator](https://killer.sh/) - Practice exam for the CKS.
 3. [Linux Foundation - Kubernetes Security Essentials (LFS260)](https://training.linuxfoundation.org/training/kubernetes-security-essentials-lfs260/) - Official prep for CKS.
 4. [Practical DevSecOps - Certified Container Security Expert (CCSE)](https://www.practical-devsecops.com/certified-container-security-expert/)
 5. [Katacoda-style Kubernetes labs on KillerCoda](https://killercoda.com/) - free browser labs.
-6. [SANS SEC584: Cloud Native Security](https://www.sans.org/cyber-security-courses/cloud-native-security-defending-containers-kubernetes/)
+6. [SANS SEC540: Cloud Native Security and DevSecOps Automation](https://www.sans.org/cyber-security-courses/cloud-native-security-devsecops-automation)
 7. [Snyk - Container Security Fundamentals (free)](https://learn.snyk.io/)
-8. [HackTricks Pentesting Kubernetes](https://cloud.hacktricks.xyz/pentesting-cloud/kubernetes-security)
+8. [HackTricks Pentesting Kubernetes](https://cloud.hacktricks.wiki/)
 
 ## Free/Paid Labs
-1. [Bust-a-Kube](https://github.com/controlplaneio/simulator) / [ControlPlane Simulator](https://github.com/controlplaneio/simulator) - Attack/defense K8s simulator.
+1. [ControlPlane Simulator](https://github.com/controlplaneio/simulator) - Attack/defense K8s simulator.
 2. [kube-goat by MadhuAkula](https://madhuakula.com/kubernetes-goat/) - Vulnerable-by-design Kubernetes cluster; hugely popular.
 3. [Bust-a-Kube by Jay Beale](https://www.bustakube.com/) - Intentionally vulnerable K8s cluster.
-4. [CNCF Capture the Flag - KubeCon archives](https://github.com/cncf/k8s-ctf)
+4. [Kubernetes LAN Party by Wiz](https://k8slanparty.com/) - Free browser-based Kubernetes network CTF.
 5. [KillerCoda - Kubernetes playgrounds](https://killercoda.com/playgrounds)
 6. [Docker vulnerable images list on Docker Hub](https://hub.docker.com/search?q=vulnerables) - useful for scanner testing.
 7. [TryHackMe - Container / K8s rooms](https://tryhackme.com/)
@@ -74,7 +74,7 @@ Container security covers the full lifecycle: image build (base image, Dockerfil
 ### Kubernetes posture & audit
 16. [kube-bench](https://github.com/aquasecurity/kube-bench) - CIS Kubernetes Benchmark scanner.
 17. [kube-hunter](https://github.com/aquasecurity/kube-hunter) - External / internal K8s penetration scanner.
-18. [kubeaudit by Shopify](https://github.com/Shopify/kubeaudit)
+18. [kubeaudit by Shopify](https://github.com/Shopify/kubeaudit) (archived)
 19. [kubescape by ARMO (CNCF incubating)](https://github.com/kubescape/kubescape) - Scans for NSA/MITRE/CIS frameworks.
 20. [Starboard (now part of Trivy Operator)](https://github.com/aquasecurity/trivy-operator)
 21. [Peirates](https://github.com/inguardians/peirates) - K8s penetration testing framework.
@@ -108,7 +108,7 @@ Container security covers the full lifecycle: image build (base image, Dockerfil
 3. [KCNA - Kubernetes and Cloud Native Associate](https://www.cncf.io/training/certification/kcna/) - Foundational K8s knowledge.
 4. [CKA - Certified Kubernetes Administrator](https://www.cncf.io/training/certification/cka/) - Not security-specific but prerequisite knowledge for CKS.
 5. [CCSE - Certified Container Security Expert (Practical DevSecOps)](https://www.practical-devsecops.com/certified-container-security-expert/)
-6. [Red Hat Certified Specialist in Containers and Kubernetes](https://www.redhat.com/en/services/certification/rhcs-containers-kubernetes)
+6. [Red Hat certifications](https://www.redhat.com/en/services/certifications) - Look for the containers and OpenShift specialist exams.
 
 ## Blogs/Articles
 1. [NSA/CISA Kubernetes Hardening Guide](https://media.defense.gov/2022/Aug/29/2003066362/-1/-1/0/CTR_KUBERNETES_HARDENING_GUIDANCE_1.2_20220829.PDF)
@@ -124,6 +124,6 @@ Container security covers the full lifecycle: image build (base image, Dockerfil
 11. [Liz Rice - blog and talks](https://www.lizrice.com/)
 12. [Raesene (Rory McCune) - Container/K8s security research](https://raesene.github.io/)
 13. [ControlPlane research blog](https://control-plane.io/posts/)
-14. [CNCF TAG-Security whitepapers](https://github.com/cncf/tag-security)
+14. [CNCF TAG-Security whitepapers](https://github.com/cncf/tag-security) (archived, still useful)
 15. [Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/) - Replaces deprecated PodSecurityPolicy.
 16. [4Cs of cloud native security](https://kubernetes.io/docs/concepts/security/overview/) - Cloud, Cluster, Container, Code.

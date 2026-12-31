@@ -12,56 +12,51 @@ ICS (Industrial Control Systems) and OT (Operational Technology) security covers
 7. [Blogs/Articles](#blogsarticles)
 
 ## Books
-1. [Industrial Network Security, 2nd Ed by Eric Knapp, Joel Langill (Syngress)](https://www.elsevier.com/books/industrial-network-security/knapp/978-0-12-420114-9)
+1. [Industrial Network Security, 3rd Ed by Eric Knapp, Joel Langill (Syngress)](https://shop.elsevier.com/books/industrial-network-security/knapp/978-0-443-13737-2)
 2. [Countdown to Zero Day by Kim Zetter](https://www.amazon.com/Countdown-Zero-Day-Stuxnet-Digital/dp/0770436196) - Stuxnet story; required reading.
-3. [Hacking Exposed: Industrial Control Systems by Clint Bodungen, Bryan Singer et al.](https://www.mhprofessional.com/hacking-exposed-industrial-control-systems-ics-scada-security-secrets-solutions-9781259589713-usa)
-4. [Pentesting Industrial Control Systems by Paul Smith (Packt)](https://www.packtpub.com/product/pentesting-industrial-control-systems/9781800202382)
-5. [Practical Industrial Cybersecurity by Charles J. Brooks, Philip A. Craig Jr.](https://www.wiley.com/en-us/Practical+Industrial+Cybersecurity)
-6. [NIST SP 800-82 Rev 3 - Guide to OT Security (free)](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
-7. [ICS Cybersecurity Field Manual Vol 1-3 by Pascal Ackerman (free from Dragos)](https://hub.dragos.com/)
-8. [Cybersecurity for Industrial Automation by Pascal Ackerman (Packt)](https://www.packtpub.com/product/industrial-cybersecurity-second-edition/9781800202092)
+3. [Pentesting Industrial Control Systems by Paul Smith (Packt)](https://www.packtpub.com/product/pentesting-industrial-control-systems/9781800202382)
+4. [Practical Industrial Cybersecurity by Charles J. Brooks, Philip A. Craig Jr.](https://www.wiley.com/en-us/Practical+Industrial+Cybersecurity%3A+ICS%2C+Industry+4.0%2C+and+IIoT-p-9781119883029)
+5. [NIST SP 800-82 Rev 3 - Guide to OT Security (free)](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
+6. [Industrial Cybersecurity, 2nd Ed by Pascal Ackerman (Packt)](https://www.packtpub.com/product/industrial-cybersecurity-second-edition/9781800202092)
 
 ## Videos
 1. [S4 Conference talks](https://www.youtube.com/@S4Events)
 2. [Dragos webinars and year-in-review](https://www.youtube.com/@DragosInc)
 3. [SANS ICS Summit archives](https://www.sans.org/cyber-security-summit/archives/ics/)
 4. [DEF CON ICS Village](https://www.youtube.com/@icsvillage)
-5. [Claroty research talks](https://www.youtube.com/@ClarotyLtd)
-6. [Langner Communications (Ralph Langner - Stuxnet)](https://www.langner.com/category/videos/)
-7. [Robert M. Lee talks on ICS adversaries](https://www.youtube.com/results?search_query=robert+m+lee+ics)
+5. [Robert M. Lee talks on ICS adversaries](https://www.youtube.com/results?search_query=robert+m+lee+ics)
 
 ## Free/Paid Courses
 ### Free
 1. [CISA ICS Training (free, ICS-CERT Virtual Learning Portal)](https://www.cisa.gov/ics-training-available-through-cisa)
-2. [Dragos Academy free content](https://www.dragos.com/learning/)
-3. [ENISA ICS training materials (free)](https://www.enisa.europa.eu/topics/critical-information-infrastructures-and-services/scada)
-4. [TryHackMe - ICS / SCADA rooms](https://tryhackme.com/)
-5. [OT Cybersecurity Essentials by Nozomi Networks (free webinars)](https://www.nozominetworks.com/)
+2. [Dragos Academy](https://www.dragos.com/dragos-academy/) - On-demand OT security training.
+3. [TryHackMe - ICS / SCADA rooms](https://tryhackme.com/)
+4. [OT Cybersecurity Essentials by Nozomi Networks (free webinars)](https://www.nozominetworks.com/)
 
 ### Paid
-6. [SANS ICS410: ICS/SCADA Security Essentials (GICSP)](https://www.sans.org/cyber-security-courses/ics-scada-security-essentials/)
-7. [SANS ICS515: ICS Active Defense and Incident Response (GRID)](https://www.sans.org/cyber-security-courses/ics-active-defense-and-incident-response/)
-8. [SANS ICS612: ICS Cybersecurity In-Depth](https://www.sans.org/cyber-security-courses/ics-cybersecurity-in-depth/)
-9. [SANS ICS456: Essentials for NERC Critical Infrastructure Protection](https://www.sans.org/cyber-security-courses/essentials-for-nerc-critical-infrastructure-protection/)
-10. [ISA/IEC 62443 Cybersecurity training series](https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program)
-11. [Dragos Threat Intelligence & WorldView subscription training](https://www.dragos.com/)
-12. [Claroty Academy training](https://academy.claroty.com/)
+5. [SANS ICS410: ICS/SCADA Security Essentials (GICSP)](https://www.sans.org/cyber-security-courses/ics-scada-security-essentials/)
+6. [SANS ICS515: ICS Visibility, Detection, and Response (GRID)](https://www.sans.org/cyber-security-courses/ics-visibility-detection-response/)
+7. [SANS ICS612: ICS Cybersecurity In-Depth](https://www.sans.org/cyber-security-courses/ics-cybersecurity-in-depth/)
+8. [SANS ICS456: Essentials for NERC Critical Infrastructure Protection](https://www.sans.org/cyber-security-courses/essentials-for-nerc-critical-infrastructure-protection/)
+9. [ISA/IEC 62443 Cybersecurity training series](https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program)
+10. [Dragos Threat Intelligence & WorldView subscription training](https://www.dragos.com/)
+11. [Claroty Academy training](https://academy.claroty.com/)
 
 ## Free/Paid Labs
-1. [GRFICSv2 - Graphical Realism Framework for Industrial Control Simulation](https://github.com/djformby/GRFICSv2) - Free, full plant simulation.
-2. [OpenPLC project](https://openplcproject.com/) - Open-source PLC to build your own lab.
-3. [ICSsim / Virtuaplant / PLCSim](https://github.com/thatericsmith/ICSsim)
+1. [GRFICSv3 - Graphical Realism Framework for Industrial Control Simulation](https://github.com/Fortiphyd/GRFICSv3) - Free OT lab with a simulated plant; successor to [GRFICSv2](https://github.com/Fortiphyd/GRFICSv2).
+2. [OpenPLC project](https://autonomylogic.com/) - Open-source PLC to build your own lab.
+3. [ICSSIM](https://github.com/AlirezaDehlaghi/ICSSIM) - Framework for building simulated ICS security testbeds.
 4. [SANS ICS CyberCity (course labs, paid)](https://www.sans.org/cyber-security-courses/ics-scada-security-essentials/)
 5. [Dragos Neighborhood Keeper community data](https://www.dragos.com/neighborhood-keeper/)
 6. [Awesome ICS Honeypots (Conpot, GasPot, S7comm-trace)](https://github.com/mushorg/conpot)
-7. [CISA Cyber Storm / tabletop exercises](https://www.cisa.gov/cyber-storm-exercises)
+7. [CISA Cyber Storm / tabletop exercises](https://www.cisa.gov/resources-tools/programs/cyber-storm)
 
 ## ICS / OT Tools
 ### Protocol / assessment
 1. [Wireshark with ICS dissectors (Modbus, DNP3, IEC 61850, Profinet, S7)](https://www.wireshark.org/)
 2. [Scapy + ICS plugins](https://scapy.net/)
-3. [Modbus-CLI / modbus-tk / pymodbus](https://github.com/riptideio/pymodbus)
-4. [opendnp3 / dnp3-scanner](https://github.com/dnp3/opendnp3)
+3. [Modbus-CLI / modbus-tk / pymodbus](https://github.com/pymodbus-dev/pymodbus)
+4. [dnp3 by Step Function](https://github.com/stepfunc/dnp3) - Maintained DNP3 library; the older opendnp3 is archived.
 5. [iec104-python / libiec61850](https://github.com/mz-automation/libiec61850)
 6. [PLCScan](https://github.com/meeas/plcscan) / [S7scan](https://github.com/klsecservices/s7scan)
 7. [ISF - Industrial Security Framework](https://github.com/w3h/isf)
@@ -90,8 +85,7 @@ ICS (Industrial Control Systems) and OT (Operational Technology) security covers
 2. [GRID - GIAC Response and Industrial Defense (SANS ICS515)](https://www.giac.org/certifications/response-industrial-defense-grid/)
 3. [GCIP - GIAC Critical Infrastructure Protection (SANS ICS456)](https://www.giac.org/certifications/critical-infrastructure-protection-gcip/)
 4. [ISA/IEC 62443 Cybersecurity Certificate Program (Fundamentals / Risk / Design / Maintenance / Expert)](https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program)
-5. [EC-Council CSA-ICS](https://www.eccouncil.org/) (newer offering)
-6. [ISACA CISA / CRISC (adjacent, for audit/risk)](https://www.isaca.org/)
+5. [ISACA CISA / CRISC (adjacent, for audit/risk)](https://www.isaca.org/)
 
 ## Blogs/Articles
 1. [Dragos blog and annual "Year in Review" report](https://www.dragos.com/blog/)

@@ -13,29 +13,28 @@
 ## Books
 Here are some DevSecOps learning resources to help you become a skilled DevSecOps engineer. They will boost your confidence in this domain, and you will be ready to explore further.
 
-1. [The Phoenix Project by Gene Kim](https://amzn.to/4gJRYqr) — A novel that illustrates how DevOps principles can transform IT operations and business performance. I would highly recommend this book to every IT professional specially Developers, QA, Infra engineers, DevOps, and security folks. 
-2. [Learning DevSecOps](https://amzn.to/4eq4dHs) — A practical guide to integrating security into DevOps pipelines to deliver secure software faster. Quite a new release (published in May 2024)
-3. [Securing DevOps: Securing in the cloud](https://amzn.to/3Y0IIqN) - It explores modern DevOps security techniques and tools to secure cloud environments. It is one of the books that I have read in the past. 
-4. [Security in DevOps by PackT](https://amzn.to/4ehvc7Q) — Comprehensive strategies for embedding security into DevOps workflows. 
-5. [Agile Application Security](https://amzn.to/3ZLzRui) — A guide to building secure applications with agile methodologies. Being a DevSecOps engineer, you should have a fair idea of AppSec.
+1. [The Phoenix Project by Gene Kim](https://www.amazon.in/Phoenix-Project-Helping-Business-Grayscale/dp/9355428588) — A novel that illustrates how DevOps principles can transform IT operations and business performance. I would highly recommend this book to every IT professional specially Developers, QA, Infra engineers, DevOps, and security folks.
+2. [Learning DevSecOps](https://www.amazon.in/Learning-DevSecOps-Practical-Processes-Grayscale/dp/9355428383) — A practical guide to integrating security into DevOps pipelines to deliver secure software faster. Quite a new release (published in May 2024)
+3. [Securing DevOps: Securing in the cloud](https://www.amazon.in/Securing-DevOps-Safe-services-Julien-Vehent/dp/1617294136) - It explores modern DevOps security techniques and tools to secure cloud environments. It is one of the books that I have read in the past.
+4. [Security in DevOps by PackT](https://www.amazon.in/Hands-Security-DevOps-continuous-deployment/dp/1788995503) — Comprehensive strategies for embedding security into DevOps workflows.
+5. [Agile Application Security](https://www.amazon.in/Agile-Application-Security-Enabling-Continuous/dp/9352136292) — A guide to building secure applications with agile methodologies. Being a DevSecOps engineer, you should have a fair idea of AppSec.
 
 ## Videos
-1. [DevSecOps Explained in 5 Minutes](https://www.youtube.com/watch?v=nrhxNNH5lt0)
+1. [What is DevSecOps? Explained in 8 minutes - TechWorld with Nana](https://www.youtube.com/watch?v=nrhxNNH5lt0)
 2. [DevSecOps - What, Why and How by Anant Shrivastava (Null)](https://www.youtube.com/results?search_query=devsecops+anant+shrivastava)
-3. [DevSecCon talks (official channel)](https://www.youtube.com/@DevSeconHQ)
-4. [All Day DevOps - Security track archives](https://www.alldaydevops.com/ondemand)
-5. [Shifting left on security - OWASP AppSec talks](https://www.youtube.com/@owasp)
-6. [DevSecOps at scale - Netflix / Shopify / GitHub engineering talks](https://www.youtube.com/results?search_query=devsecops+engineering+scale)
+3. [DevSecCon community (by Snyk)](http://devseccon.com/)
+4. [Shifting left on security - OWASP AppSec talks](https://www.youtube.com/@OWASPGLOBAL)
+5. [DevSecOps at scale - Netflix / Shopify / GitHub engineering talks](https://www.youtube.com/results?search_query=devsecops+engineering+scale)
 
 ## Free/Paid Courses
-1. [DevSecOps Fundamentals on Udemy](https://www.udemy.com/course/devsecops-fundamentals/) -  A beginner’s course on understanding and implementing DevSecOps practices in software development. 
-2. [DevSecOps for Absolute Beginners](https://www.udemy.com/course/devsecops-essentials-beginner-to-advanced-hands-on-demos/) - An introductory course for those new to DevSecOps, covering key concepts and tools. 
-3. [DevSecOps by KodeCloud](https://kodekloud.com/courses/devsecops) - A practical course on mastering DevSecOps tools and methodologies with hands-on labs. You should try it.
+1. [DevSecOps Fundamentals on Udemy](https://www.udemy.com/course/devsecops-fundamentals/) -  A beginner’s course on understanding and implementing DevSecOps practices in software development.
+2. [DevSecOps for Absolute Beginners](https://www.udemy.com/course/devsecops-essentials-beginner-to-advanced-hands-on-demos/) - An introductory course for those new to DevSecOps, covering key concepts and tools.
+3. [DevSecOps by KodeKloud](https://kodekloud.com/courses/devsecops) - A practical course on mastering DevSecOps tools and methodologies with hands-on labs. You should try it.
 
 ## Free/Paid DevSecOps Labs
-1. [DevSecOps Integra project](https://github.com/teacheraio/DevSecOps-Integra)
-2. [DevSec Hardening project](https://github.com/dev-sec/linux-hardening) - Ansible/Chef/Puppet baselines for Linux/Windows hardening.
-3. [DevSecOps Playbook](https://github.com/6mile/DevSecOps-Playbook) - Widely-shared playbook (note: Vermava fork may be outdated).
+1. [DevSecOps Integra project](https://github.com/hysnsec/DevSecOps-Integra)
+2. [DevSec Hardening Framework](https://github.com/dev-sec/ansible-collection-hardening) - Ansible hardening for Linux, SSH, nginx and MySQL.
+3. [DevSecOps Playbook](https://github.com/6mile/DevSecOps-Playbook) - Widely-shared playbook.
 4. [DevSecOps Bootcamp](https://github.com/devsecops/bootcamp)
 5. [Practical DevSecOps - free labs (require signup)](https://www.practical-devsecops.com/)
 6. [Vulnerable Pipeline / AWSGoat / IaCGoat](https://github.com/ine-labs) - INE Labs' intentionally vulnerable CI/CD and IaC.
@@ -59,7 +58,7 @@ Blog, articles, and other relevant learning resources
 9. [NSA/CISA - Securing the Software Supply Chain series](https://www.cisa.gov/resources-tools/resources/securing-software-supply-chain-recommended-practices-developers)
 10. [Sigstore - keyless signing](https://www.sigstore.dev/)
 11. [Shifting left vs shifting everywhere (Maya Kaczorowski)](https://www.mayakaczorowski.com/)
-12. [Boring AppSec newsletter](https://boringappsec.substack.com/)
+12. [Boring AppSec newsletter](https://www.boringappsec.com/)
 13. [SolarWinds, Codecov, 3CX - supply-chain attack post-mortems (read all of them)](https://www.cisa.gov/topics/cyber-threats-and-advisories)
 
 ## DevSecOps Tools
@@ -77,7 +76,7 @@ These categories include:
 7. [Coverity (Black Duck)](https://www.blackduck.com/static-analysis-tools-sast/coverity.html): Comprehensive commercial SAST.
 8. [Checkmarx One](https://checkmarx.com/) / [Veracode](https://www.veracode.com/) / [Snyk Code](https://snyk.io/product/snyk-code/): Commercial SAST options.
 9. [gosec](https://github.com/securego/gosec): Go security checker.
-10. [njsscan](https://github.com/ajinabraham/njsscan) / [nodejsscan](https://github.com/ajinabraham/nodejsscan): Node.js SAST.
+10. [njsscan](https://github.com/ajinabraham/njsscan): Node.js SAST.
 
 ### Secrets Scanning Tools
 1. [git-secrets](https://github.com/awslabs/git-secrets): Detects secrets in git commits and prevents them from being included.
@@ -85,16 +84,15 @@ These categories include:
 3. [gitleaks](https://github.com/gitleaks/gitleaks): Fast SAST secrets scanner.
 4. [detect-secrets by Yelp](https://github.com/Yelp/detect-secrets): Baseline-driven secrets detection.
 5. [Talisman](https://github.com/thoughtworks/talisman): Pre-commit hook for secrets.
-6. [Whispers](https://github.com/Skyscanner/whispers): Structured-config secrets scanner.
-7. [GitGuardian](https://www.gitguardian.com/): Commercial secrets scanning at scale.
+6. [GitGuardian](https://www.gitguardian.com/): Commercial secrets scanning at scale.
 
 ### Secrets Management Tools
 1. [HashiCorp Vault](https://www.vaultproject.io/)
-2. [CyberArk Conjur](https://www.conjur.org/)
+2. [CyberArk Conjur](https://github.com/cyberark/conjur)
 3. [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/) / [AWS SSM Parameter Store](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html)
 4. [Azure Key Vault](https://azure.microsoft.com/en-us/products/key-vault)
 5. [Google Cloud Secret Manager](https://cloud.google.com/secret-manager)
-6. [Doppler](https://www.doppler.com/), [Infisical](https://infisical.com/), [1Password Secrets Automation](https://1password.com/developers/secrets-automation/)
+6. [Doppler](https://www.doppler.com/), [Infisical](https://infisical.com/), [1Password Secrets Automation](https://www.1password.dev/secrets-automation)
 7. [External Secrets Operator (Kubernetes)](https://external-secrets.io/)
 8. [SOPS by Mozilla](https://github.com/getsops/sops): Encrypted files for GitOps.
 
@@ -108,11 +106,12 @@ These categories include:
 7. [Akto](https://github.com/akto-api-security/akto), [Levo.ai](https://www.levo.ai/), [42Crunch](https://42crunch.com/): API-centric DAST.
 
 ### Software Composition Analysis (SCA) Tools
-1. Snyk: Security platform that scans open-source dependencies for known vulnerabilities.
-2. OWASP Dependency-Check: Open-source tool to identify publicly disclosed vulnerabilities in dependencies.
-3. Dependabot: Automatically checks dependencies for vulnerabilities and sends pull requests to update them.
-4. Retire.js: Scanner that helps identify known vulnerabilities in JavaScript libraries.
-5. npm audit: Security audit tool for Node.js applications, focusing on package vulnerabilities.
+1. [Snyk Open Source](https://snyk.io/product/open-source-security-management/): Scans open-source dependencies for known vulnerabilities.
+2. [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/): Open-source tool to identify publicly disclosed vulnerabilities in dependencies.
+3. [Dependabot](https://docs.github.com/en/code-security/dependabot): Checks dependencies for vulnerabilities and opens pull requests to update them.
+4. [Retire.js](https://retirejs.github.io/retire.js/): Identifies known vulnerabilities in JavaScript libraries.
+5. [npm audit](https://docs.npmjs.com/cli/commands/npm-audit): Built-in audit for Node.js package vulnerabilities.
+6. [OSV-Scanner by Google](https://github.com/google/osv-scanner): Scans lockfiles and SBOMs against the OSV database.
 
 ### Container Security Tools
 See also the dedicated [Container Security learning resources](awesome-container-security-learning-resources.md).
@@ -132,12 +131,11 @@ See also the dedicated [Container Security learning resources](awesome-container
 1. [Checkov by Bridgecrew/Prisma](https://www.checkov.io/): Terraform, CloudFormation, Kubernetes, Dockerfile, ARM, Bicep, Serverless.
 2. [KICS by Checkmarx](https://github.com/Checkmarx/kics): Open-source IaC scanner.
 3. [tfsec (now part of Trivy)](https://github.com/aquasecurity/tfsec): Terraform-specific.
-4. [Terrascan by Tenable](https://github.com/tenable/terrascan): Multi-IaC static analyzer.
-5. [TFLint](https://github.com/terraform-linters/tflint): Terraform linter with security rules via plugins.
-6. [Prowler](https://github.com/prowler-cloud/prowler): AWS/Azure/GCP/K8s posture scanner.
-7. [ScoutSuite](https://github.com/nccgroup/ScoutSuite): Multi-cloud security auditing.
-8. [cfn-nag](https://github.com/stelligent/cfn_nag): AWS CloudFormation linter.
-9. [OPA Conftest](https://www.conftest.dev/): Policy-as-code for any config format.
+4. [TFLint](https://github.com/terraform-linters/tflint): Terraform linter with security rules via plugins.
+5. [Prowler](https://github.com/prowler-cloud/prowler): AWS/Azure/GCP/K8s posture scanner.
+6. [ScoutSuite](https://github.com/nccgroup/ScoutSuite): Multi-cloud security auditing.
+7. [cfn-nag](https://github.com/stelligent/cfn_nag): AWS CloudFormation linter.
+8. [OPA Conftest](https://www.conftest.dev/): Policy-as-code for any config format.
 
 ### Compliance and Governance Tools
 Think of policy as code and compliance as code from a DevOps and DevSecOps perspective.

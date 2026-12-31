@@ -24,11 +24,10 @@ Blockchain security covers Web3 / smart-contract auditing (mostly Ethereum EVM a
 1. [Smart Contract Programmer](https://www.youtube.com/@smartcontractprogrammer)
 2. [Patrick Collins - Full Foundry / Solidity course (free, 30+ hours)](https://www.youtube.com/@PatrickAlphaC)
 3. [Owen (officer_cia) / Web3 security streams](https://www.youtube.com/results?search_query=owen+web3+security)
-4. [Secureum Bootcamp videos](https://www.youtube.com/@TheSecureum)
+4. [Secureum Bootcamp videos](https://www.youtube.com/@SecureumVideos)
 5. [DeFi Security Summit talks](https://defisecuritysummit.org/)
-6. [ETH Security Community calls](https://www.youtube.com/@ETHSecurityCommunity)
-7. [Trail of Bits YouTube](https://www.youtube.com/@trailofbits)
-8. [Immunefi Whitehat Interviews](https://www.youtube.com/@Immunefi)
+6. [Trail of Bits YouTube](https://www.youtube.com/@trailofbits)
+7. [Immunefi Whitehat Interviews](https://www.youtube.com/@Immunefi)
 
 ## Free/Paid Courses
 ### Free
@@ -56,23 +55,22 @@ Blockchain security covers Web3 / smart-contract auditing (mostly Ethereum EVM a
 3. [Capture The Ether (archived but still available)](https://capturetheether.com/)
 4. [Paradigm CTF archives](https://github.com/paradigmxyz/paradigm-ctf-2023)
 5. [Secureum RACE and A-MAZE-X archives](https://github.com/secureum)
-6. [QuillCTF by QuillAudits](https://www.quillctf.com/)
-7. [Cipher School / Cipher Shastra](https://ciphershastra.com/)
-8. [Node Guardians](https://nodeguardians.io/)
-9. [Solana CTF by Neodyme](https://github.com/neodyme-labs/solana-poc-framework)
-10. [ZK CTFs (ZK Hack Puzzles, 0xPARC)](https://zkhack.dev/puzzles/)
-11. [More Damn Vulnerable Protocols (Bridges, AMMs) - search by community](https://github.com/topics/solidity-ctf)
+6. [Cipher School / Cipher Shastra](https://ciphershastra.com/)
+7. [Node Guardians](https://nodeguardians.io/)
+8. [Solana CTF by Neodyme](https://github.com/neodyme-labs/solana-poc-framework)
+9. [ZK CTFs (ZK Hack Puzzles, 0xPARC)](https://zkhack.dev/puzzles/)
+10. [More Damn Vulnerable Protocols (Bridges, AMMs) - search by community](https://github.com/topics/solidity-ctf)
 
 ## Blockchain Security Tools
 ### Static / dynamic analysis (Solidity / EVM)
 1. [Slither by Trail of Bits](https://github.com/crytic/slither) - The de-facto Solidity static analyzer.
-2. [Mythril by ConsenSys](https://github.com/ConsenSys/mythril) - Symbolic execution for EVM.
+2. [Mythril by ConsenSys](https://github.com/ConsenSysDiligence/mythril) - Symbolic execution for EVM.
 3. [Echidna by Trail of Bits](https://github.com/crytic/echidna) - Property-based fuzzer.
 4. [Medusa by Trail of Bits](https://github.com/crytic/medusa) - Go-based smart-contract fuzzer.
-5. [Manticore by Trail of Bits](https://github.com/trailofbits/manticore) - Binary / smart-contract symbolic execution.
+5. [Manticore by Trail of Bits](https://github.com/trailofbits/manticore) - Binary / smart-contract symbolic execution (archived).
 6. [Foundry (forge test + invariant testing)](https://book.getfoundry.sh/forge/invariant-testing)
 7. [Hardhat + smock + hardhat-chai-matchers](https://hardhat.org/)
-8. [Scribble by ConsenSys](https://github.com/ConsenSys/scribble) - Spec annotation + runtime checks.
+8. [Scribble by ConsenSys](https://github.com/ConsenSysDiligence/scribble) - Spec annotation + runtime checks.
 9. [solhint / solium](https://github.com/protofire/solhint) - Linting.
 10. [Halmos by a16z](https://github.com/a16z/halmos) - Symbolic testing for Foundry.
 
@@ -83,7 +81,7 @@ Blockchain security covers Web3 / smart-contract auditing (mostly Ethereum EVM a
 14. [SMTChecker (built into Solidity compiler)](https://docs.soliditylang.org/en/latest/smtchecker.html)
 
 ### Monitoring / defense
-15. [OpenZeppelin Defender](https://www.openzeppelin.com/defender) - Secure operations platform.
+15. [OpenZeppelin Monitor](https://github.com/OpenZeppelin/openzeppelin-monitor) - Open-source, self-hosted on-chain monitoring; the successor to the hosted Defender service.
 16. [Forta Network](https://forta.org/) - Decentralized monitoring and detection bots.
 17. [Tenderly](https://tenderly.co/) - Transaction simulation + monitoring.
 18. [Blockaid / GoPlus Security](https://www.blockaid.io/) - Wallet-layer threat detection.
@@ -92,7 +90,7 @@ Blockchain security covers Web3 / smart-contract auditing (mostly Ethereum EVM a
 
 ### Wallet / key security
 21. [Safe (Gnosis Safe)](https://safe.global/) - Multi-sig standard.
-22. [Fireblocks](https://www.fireblocks.com/) / [Qredo](https://www.qredo.com/) - MPC wallets.
+22. [Fireblocks](https://www.fireblocks.com/) - MPC wallets.
 23. [Ledger / Trezor hardware wallets](https://www.ledger.com/)
 24. [Web3-signer, Frame, Rabby](https://rabby.io/)
 
@@ -104,7 +102,7 @@ Blockchain security covers Web3 / smart-contract auditing (mostly Ethereum EVM a
 
 ### Non-EVM chains
 29. [Cargo-audit, Sealevel / Solana security tools by Neodyme, OtterSec](https://github.com/otter-sec)
-30. [Move Prover (Aptos/Sui)](https://aptos.dev/move/prover/move-prover)
+30. [Move Prover (Aptos/Sui)](https://aptos.dev/build/smart-contracts/prover)
 
 ## Certifications
 1. [Blockchain Council - Certified Smart Contract Auditor (CSCA)](https://www.blockchain-council.org/certifications/certified-smart-contract-auditor/)
@@ -125,7 +123,7 @@ Note: The industry largely values bug-bounty track record, published audit repor
 6. [DeFiLlama - Hacks page](https://defillama.com/hacks)
 7. [samczsun blog](https://samczsun.com/)
 8. [paradigm.xyz research](https://www.paradigm.xyz/writing)
-9. [a16z crypto research](https://a16zcrypto.com/posts/)
+9. [a16z crypto research](https://a16zfrontier.com/posts/)
 10. [Immunefi Medium / whitehat reports](https://medium.com/immunefi)
 11. [Code4rena reports and findings](https://code4rena.com/reports)
 12. [Sherlock audits / protocols](https://www.sherlock.xyz/)

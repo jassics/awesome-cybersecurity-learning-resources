@@ -1,256 +1,259 @@
-# Awesome Cybersecurity Learning resources
-A single place to get every possible learning resources for cybersecurity that includes YouTube videos, GitHub repositories, books, videos, courses, labs, certifications, articles, newsletters etc. 
-We would keep adding relevant learning references when we find them informative for our community.
+# Awesome Cybersecurity Learning Resources
+One place to find cybersecurity learning material: books, videos, courses, labs, tools, certifications, newsletters and reference standards. It is for people starting out and for working professionals who need a good source quickly.
 
 ![cybersecurity learning resources](images/awesome-cybersecurity-learning-resources.png)
 
-> [!NOTE]
-> **You can also star or fork our other important repositories listed below:**
-1. [Security Study Plan](https://github.com/jassics/security-study-plan)
-2. [Security Interview Questions](https://github.com/jassics/security-interview-questions)
-3. [Awesome AWS Security](https://github.com/jassics/awesome-aws-security)
-4. [Cybersecurity career roadmap](https://github.com/jassics/cybersecurity-roadmap)
-5. [Cybersecurity FAQs](https://github.com/jassics/cybersecurity-career-faq)
-6. [Cybersecurity Slides](https://github.com/jassics/cybersecurity-slides)
-7. [Python for Cybersecurity](https://github.com/jassics/python-for-cybersecurity)
-
-> [!TIP]
-> **We have categorised the learning resources based on the below domains (subject to change):**
-1. [Common Learning Resources](README.md)
-2. [Penetration Testing learning resources](awesome-pentest-learning-resources.md)
-3. [Network security learning resources](awesome-network-security-learning-resources.md)
-4. [API security learning resources](awesome-api-security-learning-resources.md)
-5. [Application security learning resources](awesome-appsec-learning-resources.md)
-6. [DevSecOps learning resources](awesome-devsecops-learning-resources.md)
-7. [AI/ML security learning resources](awesome-aiml-security-learning-resources.md)
-8. [Cloud security learning resources](awesome-cloud-security-learning-resources.md)
-9. [GRC learning resources](awesome-grc-learning-resources.md)
-10. [Mobile Application Security resources](awesome-mobile-security-learning-resources.md)
-11. [Container Security learning resources](awesome-container-security-learning-resources.md)
-12. [SOC / Blue Team learning resources](awesome-soc-blue-team-learning-resources.md)
-13. [DFIR (Digital Forensics & Incident Response) learning resources](awesome-dfir-learning-resources.md)
-14. [Threat Intelligence (CTI) learning resources](awesome-threat-intel-learning-resources.md)
-15. [Malware Analysis & Reverse Engineering learning resources](awesome-malware-reversing-learning-resources.md)
-16. [Red Team & Active Directory learning resources](awesome-red-team-ad-learning-resources.md)
-17. [OSINT learning resources](awesome-osint-learning-resources.md)
-18. [IoT & Hardware Security learning resources](awesome-iot-hardware-security-learning-resources.md)
-19. [ICS / OT Security learning resources](awesome-ics-ot-security-learning-resources.md)
-20. [Cryptography learning resources](awesome-cryptography-learning-resources.md)
-21. [IAM & Identity Security learning resources](awesome-iam-identity-security-learning-resources.md)
-22. [Blockchain / Smart Contract Security learning resources](awesome-blockchain-security-learning-resources.md)
-23. [Binary Exploitation & Low-Level Security learning resources](awesome-binary-exploitation-learning-resources.md)
-
 ## ToC
-1. [Books](#must-read---security-books)
-2. [Cybersecurity Videos](#cybersecurity-videos)
-3. [Free/Paid Cybersecurity Courses](#freepaid-cybersecurity-courses)
-4. [Free/Paid Cybersecurity Labs](#freepaid-cybersecurity-labs)
-6. [Certifications](#certifications)
-7. [Newsletters](#newsletters)
-8. [Blogs/Articles](#blogsarticles)
-9. [Security Events/Conferences](#security-eventsconferences)
+1. [Start here](#start-here)
+2. [Domain guides](#domain-guides)
+3. [Quick reference for professionals](#quick-reference-for-professionals)
+4. [What changed recently](#what-changed-recently)
+5. [Books](#books)
+6. [Videos](#videos)
+7. [Free/Paid Courses](#freepaid-courses)
+8. [Free/Paid Labs](#freepaid-labs)
+9. [Certifications](#certifications)
+10. [Newsletters and podcasts](#newsletters-and-podcasts)
+11. [Articles and communities](#articles-and-communities)
+12. [Events and conferences](#events-and-conferences)
+13. [Related repositories](#related-repositories)
+14. [Contributing](#contributing)
 
-## Must Read - Security Books
-**Books that you must read in your cybersecurity journey**
+## Start here
+| You are | Read first | Then |
+|---------|------------|------|
+| New to IT and security | [Foundations](awesome-foundations-learning-resources.md) | One beginner lab path, then pick a domain |
+| A developer | [Application security](awesome-appsec-learning-resources.md) | [API security](awesome-api-security-learning-resources.md), [DevSecOps](awesome-devsecops-learning-resources.md) |
+| A sysadmin, cloud or DevOps engineer | [Cloud security](awesome-cloud-security-learning-resources.md) | [IAM](awesome-iam-identity-security-learning-resources.md), [Containers](awesome-container-security-learning-resources.md) |
+| Aiming for a SOC or defender role | [SOC / blue team](awesome-soc-blue-team-learning-resources.md) | [DFIR](awesome-dfir-learning-resources.md), [Threat intelligence](awesome-threat-intel-learning-resources.md) |
+| Aiming for an offensive role | [Penetration testing](awesome-pentest-learning-resources.md) | [Red team and AD](awesome-red-team-ad-learning-resources.md), [Bug bounty](awesome-vulnerability-management-learning-resources.md#bug-bounty-learning) |
+| Coming from audit, legal or project work | [GRC](awesome-grc-learning-resources.md) | [Security leadership](awesome-security-leadership-learning-resources.md) |
+| Building or securing AI systems | [AI/ML security](awesome-aiml-security-learning-resources.md) | [Security architecture](awesome-security-architecture-learning-resources.md) |
+| A senior engineer, lead or CISO | [Security leadership](awesome-security-leadership-learning-resources.md) | [Security architecture](awesome-security-architecture-learning-resources.md), [Quick reference](#quick-reference-for-professionals) |
 
-1. [Secure By Design](https://amzn.to/47Ow952) - Highly Recommended
-2. [Security Engineering 3rd Edition](https://amzn.to/3ZRHnUv)
-3. [The Web Application Hacker's Handbook](https://www.amazon.in/Web-Application-Hackers-Handbook-Exploiting) - This was my first book when I started working as a Penetration Tester in 2014
-4. [Thinking Security](https://amzn.to/3BCptLg)
-5. [Schneier on Security](https://amzn.to/4eOuKxS) - Little old now, but still very much useful to give you an idea of overall security notion. I enjoyed reading it!
-6. [The Phoenix Project](https://amzn.to/3zJPmZ6)
+## Domain guides
+**Foundations**
+- [Cybersecurity foundations](awesome-foundations-learning-resources.md)
+- [Network security](awesome-network-security-learning-resources.md)
+- [Cryptography](awesome-cryptography-learning-resources.md)
 
-## Cybersecurity Videos
+**Build and secure**
+- [Application security](awesome-appsec-learning-resources.md)
+- [API security](awesome-api-security-learning-resources.md)
+- [DevSecOps](awesome-devsecops-learning-resources.md)
+- [Cloud security](awesome-cloud-security-learning-resources.md)
+- [Container and Kubernetes security](awesome-container-security-learning-resources.md)
+- [IAM and identity security](awesome-iam-identity-security-learning-resources.md)
+- [AI/ML security](awesome-aiml-security-learning-resources.md)
+- [Security architecture and threat modeling](awesome-security-architecture-learning-resources.md)
+
+**Attack and test**
+- [Penetration testing (web)](awesome-pentest-learning-resources.md)
+- [Red team and Active Directory](awesome-red-team-ad-learning-resources.md)
+- [Mobile security](awesome-mobile-security-learning-resources.md)
+- [Binary exploitation](awesome-binary-exploitation-learning-resources.md)
+- [OSINT](awesome-osint-learning-resources.md)
+
+**Detect and respond**
+- [SOC / blue team](awesome-soc-blue-team-learning-resources.md)
+- [Digital forensics and incident response](awesome-dfir-learning-resources.md)
+- [Threat intelligence](awesome-threat-intel-learning-resources.md)
+- [Malware analysis and reverse engineering](awesome-malware-reversing-learning-resources.md)
+- [Vulnerability management and bug bounty](awesome-vulnerability-management-learning-resources.md)
+
+**Specialized environments**
+- [ICS / OT security](awesome-ics-ot-security-learning-resources.md)
+- [IoT and hardware security](awesome-iot-hardware-security-learning-resources.md)
+- [Blockchain and smart contract security](awesome-blockchain-security-learning-resources.md)
+
+**Govern and lead**
+- [Governance, risk and compliance](awesome-grc-learning-resources.md)
+- [Security leadership](awesome-security-leadership-learning-resources.md)
+
+## Quick reference for professionals
+Bookmark these. They are primary sources, not commentary.
+
+| Need | Go to |
+|------|-------|
+| Is this CVE being exploited? | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), [EPSS](https://www.first.org/epss/) |
+| Look up a vulnerability | [CVE](https://www.cve.org/), [NVD](https://nvd.nist.gov/), [OSV](https://osv.dev/), [GitHub Advisories](https://github.com/advisories), [EUVD](https://euvd.enisa.europa.eu/) |
+| Score severity | [CVSS v4.0 calculator](https://www.first.org/cvss/calculator/4.0) |
+| Attacker and defender techniques | [MITRE ATT&CK](https://attack.mitre.org/), [D3FEND](https://d3fend.mitre.org/), [ATLAS (AI)](https://atlas.mitre.org/) |
+| Weakness types | [CWE](https://cwe.mitre.org/), [CWE Top 25](https://cwe.mitre.org/top25/) |
+| OWASP Top 10 lists | [Web](https://top10.owasp.org/2025/), [API](https://api-security.owasp.org/editions/2023/en/0x00-header/), [LLM](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), [Agentic](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/), [Mobile](https://owasp.org/www-project-mobile-top-10/), [CI/CD](https://owasp.org/www-project-top-10-ci-cd-security-risks/) |
+| How to build it securely | [OWASP Cheat Sheets](https://cheatsheetseries.owasp.org/), [ASVS](https://asvs.owasp.org/) |
+| How to test it | [OWASP WSTG](https://owasp.org/www-project-web-security-testing-guide/stable/), [MASTG (mobile)](https://mas.owasp.org/MASTG/) |
+| Hardening baselines | [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks) |
+| Control frameworks | [NIST CSF 2.0](https://www.nist.gov/cyberframework), [NIST SP 800-53](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), [CIS Controls](https://www.cisecurity.org/controls) |
+| Detection rules | [Sigma](https://github.com/SigmaHQ/sigma), [Elastic](https://github.com/elastic/detection-rules), [Splunk](https://github.com/splunk/security_content) |
+| Living-off-the-land binaries | [GTFOBins](https://gtfobins.org/), [LOLBAS](https://lolbas-project.github.io/), [LOLDrivers](https://www.loldrivers.io/) |
+| Decode or transform data | [CyberChef](https://gchq.github.io/CyberChef/) |
+| Incident response guidance | [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final), [CISA playbooks](https://www.cisa.gov/resources-tools/resources/federal-government-cybersecurity-incident-and-vulnerability-response-playbooks) |
+| Define a term | [NIST glossary](https://csrc.nist.gov/glossary) |
+
+## What changed recently
+Older courses and blog posts may not reflect these. Checked in December 2026.
+
+| Change | Why it matters |
+|--------|----------------|
+| [CompTIA Security+ V8 (SY0-801)](https://www.comptia.org/en/certifications/security/v8/) launched in November 2026 | The English SY0-701 exam is [reported to retire on June 11, 2027](https://www.decryptiondigest.com/blog/security-plus-sy0-701-retirement-june-11-2027-what-holders-need-to-know). Match your study material to the version you book. |
+| Microsoft [AZ-500 retired](https://www.pearsonvue.com/us/en/microsoft/updates.html) on August 31, 2026 | [SC-500](https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/) covers cloud and AI security instead. |
+| [ISC2's free CC exam program](https://www.isc2.org/insights/2026/04/one-million-certified-cyber-conclusion) closed to new participants on May 20, 2026 | CC is now a paid exam for new candidates. |
+| AWS Security Specialty moved to [SCS-C03](https://aws.amazon.com/certification/certified-security-specialty/) in December 2025 | SCS-C02 material is out of date. |
+| Cisco CyberOps became [CCNA / CCNP Cybersecurity](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/exams-and-training.html) in 2026 | Same track, new name in job adverts. |
+| [OWASP GenAI LLM Top 10 (2026)](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) was published | Replaces the 2025 list. |
+| [OWASP MASTG v2](https://mas.owasp.org/MASTG/) and [MASWE v1](https://mas.owasp.org/MASWE/) were released in 2026 | Mobile test cases were reorganized. |
+| [NVD limits full enrichment](https://www.nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth) to prioritized CVEs since April 15, 2026 | A missing NVD score does not mean low risk. |
+
+## Books
+Books that are useful whatever domain you choose.
+
+1. [Secure By Design](https://www.amazon.in/Secure-Design_p1-Dan-Bergh-Johnsson/dp/1617294357) - Highly recommended.
+2. [Security Engineering 3rd Edition](https://www.amazon.in/Security-Engineering-Building-Dependable-Distributed/dp/1119642787)
+3. [The Web Application Hacker's Handbook](https://www.amazon.in/Web-Application-Hackers-Handbook-Exploiting-ebook/dp/B005LVQA9S) - This was my first book when I started working as a penetration tester in 2014.
+4. [Thinking Security](https://www.amazon.in/Thinking-Security-Addison-Wesley-Professional-Computing-ebook/dp/B018WFEESS)
+5. [Schneier on Security](https://www.amazon.in/Schneier-Security-Bruce/dp/0470395354) - A little old now, but still useful for an overall idea of security. I enjoyed reading it!
+6. [The Phoenix Project](https://www.amazon.in/Phoenix-Project-Helping-Business-Grayscale/dp/9355428588)
+
+## Videos
 1. [How to build a career in Cybersecurity](https://www.youtube.com/watch?v=TPoI1vwcdxo)
 2. [Cybersecurity Roadmap for Beginners](https://www.youtube.com/watch?v=-qklv1WXdmo)
 3. [Most underrated skills in Cybersecurity](https://www.youtube.com/watch?v=bUn_4b-Bkms)
-4. [Top 3 skills for success career in Cybersecurity](https://www.youtube.com/watch?v=j2IyXcZ2VTY)
+4. [Top 3 skills for a successful career in Cybersecurity](https://www.youtube.com/watch?v=j2IyXcZ2VTY)
+5. [Professor Messer](https://www.youtube.com/@professormesser) - Free CompTIA courses.
+6. [Simply Cyber by Gerald Auger](https://www.youtube.com/@SimplyCyber) - Daily threat briefing and career advice.
+7. [DEF CON conference archive](https://www.youtube.com/@DEFCONConference)
 
-## Free/Paid Cybersecurity Courses
-1. [Foundation of Cybersecurity by Google](https://www.coursera.org/learn/foundations-of-cybersecurity)
+## Free/Paid Courses
+1. [Foundations of Cybersecurity by Google](https://www.coursera.org/learn/foundations-of-cybersecurity)
 2. [Google Cybersecurity Professional Certificate](https://www.coursera.org/professional-certificates/google-cybersecurity)
 3. [Certified in Cybersecurity Specialization by ISC2](https://www.coursera.org/specializations/certified-in-cybersecurity)
-4. [ISC2 CC - Free entry-level cybersecurity certification](https://www.isc2.org/certifications/cc) - Exam voucher is free under the "One Million Certified in Cybersecurity" program in some regions.
+4. [CS50's Introduction to Cybersecurity (Harvard, free)](https://cs50.harvard.edu/cybersecurity/)
 5. [Microsoft SC-900 Fundamentals](https://learn.microsoft.com/en-us/certifications/security-compliance-and-identity-fundamentals/)
 6. [Cisco Networking Academy - free cybersecurity courses](https://www.netacad.com/cybersecurity)
-7. [SecuSpark - Gamified practice for CompTIA Security+, CySA+, PenTest+, SecAI+](https://www.secuspark.com/) - 7,500+ human-written practice questions with mock exams and spaced-repetition flashcards. Free tier.
-8. [CrushCert - Adaptive practice for CompTIA Security+, CySA+, SecurityX (CASP+)](https://crushcert.com/security-plus-practice-test) - Adaptive practice questions, hands-on labs and mock exams for Security+, CySA+ and SecurityX (CASP+); free 7-day trial.
 
-## Free/Paid Cybersecurity Labs
-1. [hackthebox](https://referral.hackthebox.com/mzAlUIY) - Recommended
-2. [tryhackme](https://tryhackme.com/)
-3. [vulnhub](https://www.vulnhub.com/)
-4. [portswigger web security academy](https://portswigger.net/web-security/all-labs) - Must go through
-5. [Parrot CTF](https://parrot-ctfs.com/)
-6. [Pico CTF](https://picoctf.org/)
-7. [Lets Defend for Blue Teamers](https://www.letsdefend.io/)
-8. [CTF Time](https://ctftime.org/) 
-9. [Hacker101 by HackerOne](https://www.hacker101.com/)
-10. [CyberDefenders](https://cyberdefenders.org/) - Blue-team challenges, DFIR.
-12. [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) - open source (GPL-3.0) autonomous AI pentest platform, self-hosted, to train safely on legal labs (OWASP Juice Shop, DVWA, kubernetes-goat, Hack The Box); covers web, API, Active Directory and Kubernetes.
-11. [RangeForce](https://www.rangeforce.com/) - Blue-team labs.
-13. [RansomLeak](https://ransomleak.com/learning/) - Free browser-based labs: security awareness, OWASP Web and API Top 10, cloud, Git, and AI security
-14. [Courseiva Phishing Simulator](https://courseiva.com/labs/phishing-simulator) - Free browser-based phishing-spotting exercise with realistic sample emails and explanations of each red flag. No sign-up.
+## Free/Paid Labs
+Practice only on systems you own or are explicitly allowed to test.
+
+**General and offensive**
+1. [Hack The Box](https://www.hackthebox.com/) - Recommended.
+2. [TryHackMe](https://tryhackme.com/) - Guided; the easiest start.
+3. [PortSwigger Web Security Academy](https://portswigger.net/web-security/all-labs) - Free. Must go through.
+4. [VulnHub](https://www.vulnhub.com/) - Downloadable vulnerable VMs.
+5. [OverTheWire (free)](https://overthewire.org/wargames/) - Linux and security wargames.
+6. [picoCTF](https://picoctf.org/) - Beginner-friendly CTF.
+7. [Hacker101 by HackerOne](https://www.hacker101.com/)
+8. [Parrot CTF](https://parrot-ctfs.com/)
+9. [CTFtime](https://ctftime.org/) - Calendar of CTF events.
+10. [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) - Open-source (AGPL-3.0), self-hosted AI penetration testing tool. Run it only against labs or systems you may test.
+
+**Defensive**
+
+11. [LetsDefend](https://www.letsdefend.io/) - Guided SOC incidents.
+12. [CyberDefenders](https://cyberdefenders.org/) - Blue-team and DFIR challenges.
+13. [KC7 (free)](https://kc7cyber.com/) - Story-driven threat hunting with KQL.
+14. [RangeForce](https://www.rangeforce.com/) - Blue-team labs.
 15. [SOC Home Lab](https://github.com/szzxli/soc-home-lab) - Browser-based SOC home lab with CISA KEV hunt packs and detection demos, no install.
 
-## Security Certifications
-**We are keeping the certifications which are popular amongst security community and what HR asks.**
-1. CC from ISC2
-2. CompTIA Security+
-3. CISSP from ISC2
-4. CompTIA SecurityX (formerly CASP+, rebranded Dec 2024)
+## Certifications
+Certifications help with HR filters and structure your study. Skills, write-ups and references get you hired. Each domain guide lists its own; use the [Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/) to compare them all.
+
+| Stage | Commonly requested |
+|-------|--------------------|
+| Entry | ISC2 CC, CompTIA Security+, Microsoft SC-900 |
+| Defender | CompTIA CySA+, BTL1, HTB CDSA, Microsoft SC-200, GCIH |
+| Offensive | eJPT, PNPT, HTB CPTS, OSCP |
+| Cloud | AWS Security Specialty, Microsoft SC-500, CCSK, CCSP |
+| AppSec / DevSecOps | CSSLP, OSWE, CDP, CKS |
+| AI security | CompTIA SecAI+, CAISP, OSAI, GAIPT |
+| Audit and risk | CISA, CRISC, CGRC, ISO 27001 Lead Auditor |
+| Senior and leadership | CISSP, CISM, ISSAP |
 
 <details>
-<summary> <b>1. ISC<sup>2</sup></b> </summary>
+<summary><b>Certifications by provider</b></summary>
 
-1. CC - Entry-level Cybersecurity
-2. CISSP - Leadership and Operations
-3. CSSLP - Secure Software Development
-4. SSCP - Security Administrator
-5. CCSP - Cloud Security
-6. CGRC - Governance, Risk and Compliance
+| Provider | Certifications |
+|----------|----------------|
+| ISC2 | CC, SSCP, CISSP, CCSP, CSSLP, CGRC, ISSAP |
+| ISACA | CISA, CISM, CRISC, CGEIT, CDPSE, AAISM |
+| CompTIA | Security+, CySA+, PenTest+, SecurityX (formerly CASP+), SecAI+ |
+| OffSec | OSCP, OSEP, OSWA, OSWE, OSED, OSEE, OSMR, OSWP, OSAI |
+| GIAC (SANS) | GSEC, GCIH, GCIA, GCFA, GREM, GPEN, GWAPT, GCSA, GCLD, GCPN, GWEB, GSLC, GAIPS, GAIPT |
+| Hack The Box | CPTS, CWES, CWEE, CDSA |
+| INE Security | eJPT, eCPPT, eWPT, eWPTX, eMAPT |
+| Altered Security / Zero-Point Security | CRTP, CRTE, CARTP / CRTO |
+| Microsoft | SC-900, SC-200, SC-300, SC-500, SC-100 |
+| AWS / Google Cloud | Security Specialty (SCS-C03) / Professional Cloud Security Engineer |
+| CNCF | KCNA, KCSA, CKA, CKS |
+| Cloud Security Alliance | CCSK, CCAK |
+| EC-Council | CEH, CHFI, CPENT, CSA, ECIH, ECDE, CASE, CCISO |
+| Practical DevSecOps | CDP, CDE, CCSE, CCNSE, CTMP, CASP, CSSE, CAISP |
+| APIsec University | CASA, ACP |
+
 </details>
 
-<details>
-<summary> <b>2. EC-Council</b></summary>
+## Newsletters and podcasts
+Pick two or three. You will not read them all.
 
-1. C|EH - Ethical Hacker
-2. E|CSA
-3. C|HFI
-4. C|CISO
-5. C|Pent - Penetration Testing
-6. C|SA - SOC Analyst
-7. E|CIH - Incident Handler
-8. E|CDE - DevSecOps
-9. CASE.Net - Application Security
-10. CASE.Java - Application Security
-</details>
+1. [tl;dr sec by Clint Gibler](https://tldrsec.com/) - Weekly AppSec, cloud and AI security digest (recommended).
+2. [Risky Business](https://risky.biz/) - Podcast and newsletter.
+3. [Dark Reading](https://www.darkreading.com/newsletter-signup/) - Recommended.
+4. [Krebs on Security](https://krebsonsecurity.com/subscribe/)
+5. [Schneier's Crypto-Gram](https://www.schneier.com/crypto-gram/) - Very interesting one.
+6. [The Hacker News](https://thehackernews.com/#email-outer)
+7. [SANS newsletters](https://www.sans.org/newsletters/)
+8. [Detection Engineering Weekly](https://www.detectionengineering.net/)
+9. [CloudSecList](https://cloudseclist.com/) - Cloud security.
+10. [AWS Security Digest](https://awssecuritydigest.com/)
+11. [Cloud Security Newsletter](https://www.cloudsecuritynewsletter.com/)
+12. [APIsecurity.io](https://apisecurity.io/) - API security.
+13. [Zero Day by Kim Zetter](https://www.zetter-zeroday.com/)
+14. [CSO Online](https://www.csoonline.com/newsletters/signup/)
+15. [OpenSSF blog](https://openssf.org/blog/) - Open-source supply chain.
+16. [Security Magazine](https://www.securitymagazine.com/)
+17. [Cyber Magazine](https://cybermagazine.com/)
+18. [Darknet Diaries](https://darknetdiaries.com/) - Podcast; true stories, good for beginners.
+19. [CyberWire Daily](https://thecyberwire.com/podcasts/daily-podcast) - Short daily news podcast.
 
-<details>
-<summary><b>3. CompTIA</b></summary>
-
-1. Security+
-2. CySA+
-3. Pentest+
-4. SecurityX (formerly CASP+, rebranded Dec 2024)
-</details>
-
-<details>
-<summary> <b>4. eLearn Security</b></summary>
-
-   1. eJPT
-   2. eWPT
-   3. eWPTX 
-   4. eCPPT
-</details>
-
-<details>
-<summary> <b>5. Offensive Security</b> </summary>
-
-   1. OSCP 
-   2. OSEP 
-   3. OSWP 
-   4. OSWA 
-   5. OSWE
-</details>
-
-<details>
-<summary> <b>6. Cloud Security Alliance</b></summary>
-
-   1. CCSK 
-   2. CCAK
-</details>
-
-<details>
-<summary><b>7. CNCF Certs</b></summary>
-
-   1. KCNA - Kubernetes and Cloud Native Associate
-   2. CKA 
-   3. CKS
-</details>
-
-<details>
-<summary> <b>8. SANS Certs</b> </summary>
-
-1. GCSA
-2. GCLD
-3. GCPN
-4. GWEB
-5. GCSA
-6. GSEC
-7. GWAPT
-8. GSLC - GIAC Security Leadership
-</details>
-
-<details>
-<summary> <b>9. Practical DevSecOps Certs</b></summary>
-
-1. CDP
-2. CDE
-3. CCSE
-4. CCNSE
-5. CTMP
-6. CASP
-7. CSSE
-8. CSC
-9. CAISP
-</details>
-
-<details>
-<summary> <b>10. APISec Certs</b> </summary>
-
-1. CASA - Certified API Security Analyst
-2. ASCP - API Security Certified Professional
-</details>
-
-
-## Security Newsletters
-Instead of keeping it various locations in this repo, I kept it here for quick look and you can subscribe to the newsletter that is important for you and your career.
-1. [The Hacker News](https://thehackernews.com/#email-outer)
-2. [TLDR Sec](https://tldrsec.com/)
-3. [CSO Online](https://www.csoonline.com/newsletters/signup/)
-4. [Cyber Magazine](https://cybermagazine.com/)
-5. [Dark Reading](https://www.darkreading.com/newsletter-signup/) Recommended :thumbsup:
-6. [API Security](https://apisecurity.io/)
-7. [AWS Security](https://awssecuritydigest.com/)
-8. [Cloud Security](https://cloudseclist.com/)
-9. [One more for cloud security](https://www.cloudsecuritynewsletter.com/)
-10. [SANS Newsletter](https://www.sans.org/newsletters/)
-11. [Schneier on Security](https://www.schneier.com/crypto-gram/) -> Very interesting one :ok_hand:
-12. [Zero Day issues newsletter](https://www.zetter-zeroday.com/)
-13. [Krebs on Security](https://krebsonsecurity.com/subscribe/)
-14. [Security Magazine](https://www.securitymagazine.com/)
-15. [tl;dr sec by Clint Gibler](https://tldrsec.com/) - Weekly AppSec/DevSecOps digest (recommended).
-16. [Risky Business podcast + newsletter](https://risky.biz/)
-17. [OpenSSF Feed / Open Source Security Digest](https://openssf.org/blog/)
-18. [defend.network](https://defend.network) - Free daily cyber threat briefings and weekly vulnerability reports, with every CVE verified against NVD and the CISA KEV catalog (RSS at defend.network/feed.xml).
-
-## Security: Blogs/Articles
+## Articles and communities
 1. [Reddit: How to get started in Cybersecurity](https://www.reddit.com/r/cybersecurity/comments/ti6a1n/how_to_get_started_into_cybersecurity/)
-2. [Quora: How do I start career in cybersecurity](https://www.quora.com/How-do-I-start-a-cybersecurity-career-from-scratch-with-zero-knowledge)
-3. [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
-4. [MITRE ATT&CK knowledge base](https://attack.mitre.org/)
-5. [OWASP Top 10 (Web, API, LLM, Mobile, K8s) - central OWASP site](https://owasp.org/projects/)
-6. [CISA Known Exploited Vulnerabilities (KEV) catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+2. [Quora: How do I start a career in cybersecurity](https://www.quora.com/How-do-I-start-a-cybersecurity-career-from-scratch-with-zero-knowledge)
+3. [SANS posters and cheat sheets (free)](https://www.sans.org/posters/)
+4. [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) - Broad collection of tools and cheat sheets.
+5. [Awesome Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) - Index of other security lists.
 
-## Security Events/Conferences
-You can try to present, attend and meet like-minded people in these security chapters or conferences.
-Look for the local chapters near you like Bsides bangalore, Null Hyderabad, Nullcon Goa etc.
+## Events and conferences
+Attend, volunteer or present. Look for local chapters near you, such as BSides Bangalore, Null Hyderabad or Nullcon Goa.
 
-| Meetup/Conferences                                       | Type          |
-|----------------------------------------------------------|---------------|
-| [Null](https://null.community/)                          | Chapters      |
-| [Nullcon](https://nullcon.net/)                          | International |
-| [Defcon](https://defcon.org/)                            | International |
-| [Blackhat](https://www.blackhat.com/)                    | International |
-| [OWASP](https://owasp.org/chapters/)                     | Chapters      |
-| Bsides                                                   | Chapters      |
-| [CXO Cywayz](https://cxocywayz.com/)                     | Chapters      |
-| [The Hacker's Meetup](https://thehackersmeetup.org/)     | Chapters      |
-| [Bi0s](https://bi0s.in/)                                 | Chapters      |
-| [ISC2](https://www.isc2.org/chapters)                    | Chapters      |
-| [ISACA](https://www.isaca.org/membership/local-chapters) | Chapters      |
-| [DevSecCon by Snyk](http://devseccon.com/)               | International|
+| Meetup/Conference | Type |
+|-------------------|------|
+| [Null](https://null.community/) | Chapters |
+| [Nullcon](https://nullcon.net/) | International |
+| [DEF CON](https://defcon.org/) | International |
+| [Black Hat](https://www.blackhat.com/) | International |
+| [OWASP](https://owasp.org/chapters/) | Chapters |
+| [BSides](https://bsides.org/) | Chapters |
+| [CXO Cywayz](https://cxocywayz.com/) | Chapters |
+| [The Hackers Meetup](https://thehackersmeetup.org/) | Chapters |
+| [bi0s](https://bi0s.in/) | Chapters |
+| [ISC2](https://www.isc2.org/chapters) | Chapters |
+| [ISACA](https://www.isaca.org/membership/local-chapters) | Chapters |
+| [DevSecCon by Snyk](http://devseccon.com/) | International |
+
+## Related repositories
+1. [Security Study Plan](https://github.com/jassics/security-study-plan)
+2. [Security Interview Questions](https://github.com/jassics/security-interview-questions)
+3. [Awesome AWS Security](https://github.com/jassics/awesome-aws-security)
+4. [Awesome GenAI Security](https://github.com/jassics/awesome-genai-security)
+5. [Awesome Claude Security](https://github.com/jassics/awesome-claude-security)
+6. [Cybersecurity career roadmap](https://github.com/jassics/cybersecurity-roadmap)
+7. [Cybersecurity FAQs](https://github.com/jassics/cybersecurity-career-faq)
+8. [Cybersecurity Slides](https://github.com/jassics/cybersecurity-slides)
+9. [Python for Cybersecurity](https://github.com/jassics/python-for-cybersecurity)
+10. [Learn Linux Commands](https://github.com/jassics/learn-linux-commands)
+
+## Contributing
+Corrections and additions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first, then open a pull request or contact **Sanjeev** on [LinkedIn](https://www.linkedin.com/in/jassics/).
 
 > [!NOTE]
-> This list is not holistic, but we can make it more comprehensive together. So, if you want to add any learning resources, fork the repository and send PR or contact **Sanjeev** on [Linkedin](https://www.linkedin.com/in/jassics/)
+> This list does not accept affiliate, referral or sponsored links; please report any you find. A listing is not an endorsement, and prices, exam versions and free tiers change, so check the provider's page before you pay.

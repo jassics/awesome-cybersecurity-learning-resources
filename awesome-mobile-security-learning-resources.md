@@ -13,17 +13,18 @@ Mobile security is an intersection of AppSec, reverse engineering, platform-spec
 7. [Blogs/Articles](#blogsarticles)
 
 ## Books
-1. [OWASP MASTG - Mobile Application Security Testing Guide (free)](https://mas.owasp.org/MASTG/) - The de-facto reference, replaces MSTG.
+1. [OWASP MASTG - Mobile Application Security Testing Guide (free)](https://mas.owasp.org/MASTG/) - The de-facto reference; v2.0.0 was released in June 2026.
 2. [OWASP MASVS - Mobile AppSec Verification Standard (free)](https://mas.owasp.org/MASVS/) - Requirement standard paired with MASTG.
-3. [The Mobile Application Hacker's Handbook by Dominic Chell et al.](https://www.wiley.com/en-us/The+Mobile+Application+Hacker%27s+Handbook-p-9781118958506) - Classic, slightly dated but concepts are evergreen.
-4. [Android Security Internals by Nikolay Elenkov (No Starch)](https://nostarch.com/androidsecurity) - Deep internals, still highly regarded.
-5. [iOS Application Security by David Thiel (No Starch)](https://nostarch.com/iossecurity) - Focused on iOS AppSec.
-6. [Android Hacker's Handbook by Joshua J. Drake et al.](https://www.wiley.com/en-us/Android+Hacker%27s+Handbook-p-9781118608647) - Lower-level Android exploitation.
-7. [Hacking iOS Applications by Corellium / contributors](https://www.corellium.com/) - Vendor-led but good technical content.
+3. [OWASP MASWE - Mobile Application Security Weakness Enumeration (free)](https://mas.owasp.org/MASWE/) - v1.0.0 (August 2026) links MASVS requirements to MASTG tests.
+4. [The Mobile Application Hacker's Handbook by Dominic Chell et al.](https://www.wiley.com/en-us/The+Mobile+Application+Hacker%27s+Handbook-p-9781118958506) - Classic, slightly dated but concepts are evergreen.
+5. [Android Security Internals by Nikolay Elenkov (No Starch)](https://nostarch.com/androidsecurity) - Deep internals, still highly regarded.
+6. [iOS Application Security by David Thiel (No Starch)](https://nostarch.com/iossecurity) - Focused on iOS AppSec.
+7. [Android Hacker's Handbook by Joshua J. Drake et al.](https://www.wiley.com/en-us/Android+Hacker%27s+Handbook-p-9781118608647) - Lower-level Android exploitation.
+8. [Hacking iOS Applications by Corellium / contributors](https://www.corellium.com/) - Vendor-led but good technical content.
 
 ## Videos
-1. [OWASP MAS Project videos](https://www.youtube.com/@owasp/search?query=mobile)
-2. [Android App Reverse Engineering 101 by Maddie Stone](https://maddiestone.github.io/AndroidAppRE/)
+1. [OWASP MAS Project videos](https://www.youtube.com/@OWASPGLOBAL/search?query=mobile)
+2. [Android App Reverse Engineering 101 by Maddie Stone](https://www.ragingrock.com/AndroidAppRE/)
 3. [iOS pentesting with Frida - playlist](https://www.youtube.com/results?search_query=frida+ios+pentesting)
 4. [Mobile Hacking - Hextree.io by LiveOverflow / Fabian Faessler](https://hextree.io/) - Excellent modern Android RE content.
 5. [DEF CON / Black Hat mobile security archives](https://www.youtube.com/results?search_query=defcon+android+ios+security)
@@ -31,21 +32,20 @@ Mobile security is an intersection of AppSec, reverse engineering, platform-spec
 
 ## Free/Paid Courses
 1. [OWASP MAS training materials (free)](https://mas.owasp.org/)
-2. [Android App Reverse Engineering 101 (free) by Maddie Stone](https://maddiestone.github.io/AndroidAppRE/)
+2. [Android App Reverse Engineering 101 (free) by Maddie Stone](https://www.ragingrock.com/AndroidAppRE/)
 3. [Hextree.io - Android Hacking courses](https://hextree.io/courses) - High-quality, recently refreshed.
 4. [8ksec - Mobile Security Bootcamps](https://academy.8ksec.io/) - Paid, practical Android/iOS.
 5. [SANS SEC575: iOS and Android Application Security](https://www.sans.org/cyber-security-courses/ios-android-application-security-analysis-penetration-testing/) - Paid, industry standard.
-6. [INE - Mobile Application Security and Penetration Testing](https://ine.com/learning/paths/mobile-application-security-and-penetration-testing)
+6. [INE - eMAPT mobile penetration testing](https://ine.com/security/certifications/emapt-certification)
 7. [TCM Security - Mobile Application Penetration Testing](https://academy.tcm-sec.com/p/mobile-application-penetration-testing)
-8. [Practical DevSecOps - Certified Mobile Security Expert](https://www.practical-devsecops.com/) - (if available in their catalog).
-9. [8kSec - Mobile Security Roadmap (free)](https://www.8ksec.io/roadmaps/mobile-security/) - Android/iOS learning path, from app pentesting and Frida to kernel exploitation.
+8. [8kSec - Mobile Security Roadmap (free)](https://www.8ksec.io/roadmaps/mobile-security/) - Android/iOS learning path, from app pentesting and Frida to kernel exploitation.
 
 ## Free/Paid Labs
 1. [OWASP MASTG Crackmes / UnCrackable apps](https://mas.owasp.org/crackmes/) - Free Android/iOS crackmes aligned to MASTG.
 2. [InsecureShop (vulnerable Android app)](https://github.com/hax0rgb/InsecureShop)
 3. [DIVA (Damn Insecure and Vulnerable App)](https://github.com/payatu/diva-android) - Classic Android training app.
-4. [InjuredAndroid by B3nac](https://github.com/B3nac/InjuredAndroid)
-5. [Allsafe by t0thkr1s](https://github.com/t0thkr1s/allsafe) - Modern intentionally vulnerable Android app.
+4. [InjuredAndroid by B3nac](https://github.com/B3nac/InjuredAndroid) (archived)
+5. [Allsafe by t0thkr1s](https://github.com/t0thkr1s/allsafe-android) - Modern intentionally vulnerable Android app.
 6. [DVIA-v2 (Damn Vulnerable iOS App)](https://github.com/prateek147/DVIA-v2) - Primary iOS training target.
 7. [iGoat-Swift](https://github.com/OWASP/iGoat-Swift) - OWASP iOS goat project.
 8. [HackTheBox - Mobile challenges](https://www.hackthebox.com/)
@@ -66,14 +66,14 @@ Mobile security is an intersection of AppSec, reverse engineering, platform-spec
 ### Dynamic / instrumentation
 9. [Frida](https://frida.re/) - Dynamic instrumentation for Android/iOS/macOS/Linux/Windows. Essential.
 10. [Objection](https://github.com/sensepost/objection) - Runtime mobile exploration built on Frida.
-11. [Drozer by WithSecure](https://github.com/WithSecureLabs/drozer) - Android attack surface analysis.
+11. [Drozer by Reversec](https://github.com/ReversecLabs/drozer) - Android attack surface analysis.
 12. [Medusa](https://github.com/Ch0pin/medusa) - Framework of modular Frida scripts.
 13. [RMS - Runtime Mobile Security](https://github.com/m0bilesecurity/RMS-Runtime-Mobile-Security)
 
 ### Network interception
 14. [Burp Suite / mitmproxy / Charles Proxy](https://portswigger.net/burp)
 15. [HTTP Toolkit](https://httptoolkit.com/) - Easy mobile HTTPS interception.
-16. [Proxyman](https://proxyman.io/)
+16. [Proxyman](https://proxyman.com/)
 
 ### Device / emulation
 17. [Android Studio AVD + rooted emulator](https://developer.android.com/studio)
@@ -88,23 +88,21 @@ Mobile security is an intersection of AppSec, reverse engineering, platform-spec
 
 ## Certifications
 1. [SANS GMOB - GIAC Mobile Device Security Analyst](https://www.giac.org/certifications/mobile-device-security-analyst-gmob/) - Industry standard.
-2. [eMAPT by INE/eLearnSecurity](https://ine.com/learning/certifications/internal/elearnsecurity-mobile-application-penetration-tester-emapt) - Practical, affordable.
+2. [eMAPT by INE/eLearnSecurity](https://ine.com/security/certifications/emapt-certification) - Practical, affordable.
 3. [OSMR by Offensive Security](https://www.offsec.com/courses/exp-312/) - Advanced macOS/iOS exploitation (not pure mobile but relevant).
-4. [OSDA / Offensive Mobile certifications (various)](https://www.offsec.com/)
-5. [8kSec's Certified Mobile Security Testing Professional](https://academy.8ksec.io/)
+4. [8kSec's Certified Mobile Security Testing Professional](https://academy.8ksec.io/)
 
 ## Blogs/Articles
 1. [OWASP MAS project home](https://mas.owasp.org/)
 2. [OWASP Mobile Top 10 (2024)](https://owasp.org/www-project-mobile-top-10/)
 3. [Google Project Zero research (Android, iOS)](https://googleprojectzero.blogspot.com/)
 4. [Maddie Stone - in-the-wild 0-days tracker](https://googleprojectzero.github.io/0days-in-the-wild/rca.html)
-5. [NCC Group research - mobile](https://research.nccgroup.com/category/mobile/)
+5. [NCC Group research - mobile](https://www.nccgroup.com/research/)
 6. [8kSec blog](https://8ksec.io/blog/)
 7. [Frida CodeShare](https://codeshare.frida.re/) - Shared Frida scripts.
-8. [HackTricks - Android/iOS pentesting](https://book.hacktricks.xyz/mobile-pentesting)
-9. [Dana Wang / HexRays blog - iOS internals](https://blog.hexrays.com/)
-10. [Android Security Bulletins](https://source.android.com/docs/security/bulletin)
-11. [Apple Security Releases](https://support.apple.com/en-us/HT201222)
-12. [NVISO labs blog - mobile RE](https://blog.nviso.eu/)
-13. [r2frida](https://github.com/nowsecure/r2frida) - radare2 + Frida integration.
-14. [NowSecure research](https://www.nowsecure.com/blog/)
+8. [HackTricks - Android/iOS pentesting](https://hacktricks.wiki/en/mobile-pentesting/android-app-pentesting/index.html)
+9. [Android Security Bulletins](https://source.android.com/docs/security/bulletin)
+10. [Apple Security Releases](https://support.apple.com/en-us/HT201222)
+11. [NVISO labs blog - mobile RE](https://blog.nviso.eu/)
+12. [r2frida](https://github.com/nowsecure/r2frida) - radare2 + Frida integration.
+13. [NowSecure research](https://www.nowsecure.com/blog/)

@@ -11,8 +11,8 @@
 7. [Blogs/Articles](#blogsarticles)
 
 ## Books
-1. [Cryptography and Network Security by Forouzan](https://amzn.to/3Y999KS)
-2. [Real World Cryptography by David Wong (Manning)](https://amzn.to/3TStBNO)
+1. [Cryptography and Network Security by Forouzan](https://www.amazon.in/Cryptography-Network-Security-Behrouz-Forouzan/dp/B09VDNRC5L)
+2. [Real World Cryptography by David Wong (Manning)](https://www.amazon.in/Real-World-Cryptography-David-Wong/dp/1617296716)
 3. [Network Security Assessment by Chris McNab (O'Reilly, 3rd ed)](https://www.oreilly.com/library/view/network-security-assessment/9781491910955/)
 4. [TCP/IP Illustrated, Vol 1 by W. Richard Stevens](https://www.informit.com/store/tcp-ip-illustrated-volume-1-the-protocols-9780321336316)
 5. [Practical Packet Analysis by Chris Sanders (No Starch)](https://nostarch.com/packetanalysis3)
@@ -32,22 +32,21 @@
 This course covers core principles of network security, network vulnerabilities, and countermeasures. 
 2. [Cybrary: Network Security Fundamentals](https://www.cybrary.it/course/cyber-network-security) - 
 Free video-based training on network security basics, threat modeling, and various network attack methods.
-3. [Udemy: The Complete Cyber Security Course - Network Security (Paid)](https://www.udemy.com/course/network-security-course/?couponCode=LEARNNOWPLANS) - 
+3. [Udemy: The Complete Cyber Security Course - Network Security (Paid)](https://www.udemy.com/course/network-security-course/)
 Comprehensive course on network security, including encryption, VPNs, firewalls, and malware protection.
 4. [edX: Network Security (Paid)](https://www.edx.org/learn/network-security/rochester-institute-of-technology-network-security) - 
 A full course that covers network security principles, including firewalls, intrusion detection, and more.
 
 ## Free/Paid Labs
-1. TryHackMe
-2. HackTheBox
+1. [TryHackMe](https://tryhackme.com/)
+2. [HackTheBox](https://www.hackthebox.com/)
 3. [Cisco Networking Academy Labs (Free)](https://www.netacad.com/) - Free labs covering network security principles, firewall configurations, and intrusion prevention systems.
-4. [Pentester Academy (Paid)](https://www.pentesteracademy.com/) - A paid service offering network labs focused on penetration testing, network security analysis, and malware forensics.
 
 ## Network Security Tools
 ### Discovery / scanning
 1. [nmap](https://nmap.org/) - De-facto network scanner.
 2. [masscan](https://github.com/robertdavidgraham/masscan) - Internet-scale scanner.
-3. [rustscan](https://github.com/RustScan/RustScan) - Fast wrapper around nmap.
+3. [rustscan](https://github.com/bee-san/RustScan) - Fast wrapper around nmap.
 4. [Naabu by ProjectDiscovery](https://github.com/projectdiscovery/naabu)
 
 ### Packet capture / analysis
@@ -95,8 +94,8 @@ A full course that covers network security principles, including firewalls, intr
 2. [CompTIA Security+](https://www.comptia.org/certifications/security)
 3. [SSCP by ISC2](https://www.isc2.org/certifications/sscp)
 4. [EC-Council Certified Network Defender (CND)](https://www.eccouncil.org/programs/certified-network-defender-cnd/)
-5. [Cisco CCNA / CCNP Security](https://learningnetwork.cisco.com/s/security)
-6. [Cisco Certified CyberOps Associate / Professional](https://learningnetwork.cisco.com/s/cyberops-associate)
+5. [Cisco CCNA / CCNP Security](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/index.html)
+6. [Cisco CCNA Cybersecurity / CCNP Cybersecurity](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/exams-and-training.html) - Renamed from CyberOps Associate / Professional in 2026.
 7. [GCIA / GCIH / GNFA by SANS GIAC](https://www.giac.org/) - Network-focused blue-team certs.
 8. [Juniper JNCIS-SEC / JNCIP-SEC](https://www.juniper.net/us/en/training/certification.html)
 9. [OSCP / OSEP by OffSec](https://www.offsec.com/) - Offensive-side, includes significant network work.
@@ -109,6 +108,5 @@ A full course that covers network security principles, including firewalls, intr
 5. [RFCs worth reading: 9110 (HTTP Semantics), 9293 (TCP), 8446 (TLS 1.3), 9000 (QUIC)](https://www.rfc-editor.org/)
 6. [MITRE ATT&CK - Enterprise: Network tactics](https://attack.mitre.org/tactics/enterprise/)
 7. [Chris Sanders - packet analysis blog/courses](https://chrissanders.org/)
-8. [The Packetlife cheatsheets](https://packetlife.net/library/cheat-sheets/)
-9. [NSA/CISA - Network Infrastructure Security Guidance (2022)](https://media.defense.gov/2022/Jun/15/2003018261/-1/-1/0/CTR_NSA_NETWORK_INFRASTRUCTURE_SECURITY_GUIDE_20220615.PDF)
-10. [Zero Trust Architecture - NIST SP 800-207](https://csrc.nist.gov/publications/detail/sp/800-207/final)
+8. [NSA/CISA - Network Infrastructure Security Guidance (2022)](https://media.defense.gov/2022/Jun/15/2003018261/-1/-1/0/CTR_NSA_NETWORK_INFRASTRUCTURE_SECURITY_GUIDE_20220615.PDF)
+9. [Zero Trust Architecture - NIST SP 800-207](https://csrc.nist.gov/publications/detail/sp/800-207/final)

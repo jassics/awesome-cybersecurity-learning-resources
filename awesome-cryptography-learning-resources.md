@@ -14,7 +14,7 @@ Cryptography as a standalone domain: symmetric/asymmetric primitives, hashing, M
 ## Books
 1. [Serious Cryptography, 2nd Ed by Jean-Philippe Aumasson (No Starch, 2024)](https://nostarch.com/serious-cryptography-2nd-edition) - Best modern introduction.
 2. [Real-World Cryptography by David Wong (Manning, 2021)](https://www.manning.com/books/real-world-cryptography) - Practitioner-focused; pairs well with Serious Cryptography.
-3. [Cryptography Engineering by Niels Ferguson, Bruce Schneier, Tadayoshi Kohno](https://www.wiley.com/en-us/Cryptography+Engineering) - Design-oriented.
+3. [Cryptography Engineering by Niels Ferguson, Bruce Schneier, Tadayoshi Kohno](https://www.wiley.com/en-us/Cryptography+Engineering%3A+Design+Principles+and+Practical+Applications-p-9780470474242) - Design-oriented.
 4. [Introduction to Modern Cryptography by Jonathan Katz, Yehuda Lindell (3rd Ed)](https://www.cs.umd.edu/~jkatz/imc.html) - Rigorous textbook.
 5. [Handbook of Applied Cryptography by Menezes, van Oorschot, Vanstone (free)](https://cacr.uwaterloo.ca/hac/) - Classic reference; download full chapters free.
 6. [Applied Cryptography by Bruce Schneier](https://www.schneier.com/books/applied-cryptography/) - Older but still widely cited.
@@ -25,12 +25,11 @@ Cryptography as a standalone domain: symmetric/asymmetric primitives, hashing, M
 
 ## Videos
 1. [Dan Boneh - Cryptography I (Stanford on Coursera, free audit)](https://www.coursera.org/learn/crypto)
-2. [Dan Boneh - Cryptography II (Coursera, free audit)](https://www.coursera.org/learn/crypto2)
-3. [Computerphile Cryptography playlist](https://www.youtube.com/@Computerphile)
-4. [Christof Paar - Introduction to Cryptography (24-lecture YouTube series)](https://www.youtube.com/playlist?list=PL2LPNS7VT3ZQeOgvFdHtXxH_2JRZlNB7Z)
-5. [Real World Crypto symposium archives](https://rwc.iacr.org/)
-6. [Cryptography research talks at USENIX / CRYPTO / CHES](https://www.iacr.org/)
-7. [JP Aumasson talks](https://www.youtube.com/results?search_query=jp+aumasson)
+2. [Computerphile Cryptography playlist](https://www.youtube.com/@Computerphile)
+3. [Christof Paar - Introduction to Cryptography (YouTube lecture series)](https://www.youtube.com/@introductiontocryptography4223)
+4. [Real World Crypto symposium archives](https://rwc.iacr.org/)
+5. [Cryptography research talks at USENIX / CRYPTO / CHES](https://www.iacr.org/)
+6. [JP Aumasson talks](https://www.youtube.com/results?search_query=jp+aumasson)
 
 ## Free/Paid Courses
 ### Free
@@ -38,19 +37,18 @@ Cryptography as a standalone domain: symmetric/asymmetric primitives, hashing, M
 2. [Dan Boneh - Cryptography I (Coursera, free audit)](https://www.coursera.org/learn/crypto)
 3. [Crypto 101 online textbook + exercises](https://www.crypto101.io/)
 4. [MIT 6.875 - Foundations of Cryptography (OCW materials)](https://ocw.mit.edu/)
-5. [Paul Rosler / TU Berlin - Applied Cryptography lectures (YouTube)](https://www.youtube.com/)
-6. [CryptoHack (free gamified challenges)](https://cryptohack.org/) - Highly recommended after Cryptopals.
-7. [Cryptozombies (blockchain-flavored Solidity crypto learning, free)](https://cryptozombies.io/)
+5. [CryptoHack (free gamified challenges)](https://cryptohack.org/) - Highly recommended after Cryptopals.
+6. [Cryptozombies (blockchain-flavored Solidity crypto learning, free)](https://cryptozombies.io/)
 
 ### Paid
-8. [Stanford Cryptography I & II on Coursera (certificate path)](https://www.coursera.org/learn/crypto)
-9. [SANS SEC401 (Cryptography module)](https://www.sans.org/cyber-security-courses/security-essentials-network-endpoint-cloud/)
-10. [(ISC)2 SSCP / CISSP cryptography domain review courses](https://www.isc2.org/)
+7. [Stanford Cryptography I on Coursera (certificate path)](https://www.coursera.org/learn/crypto)
+8. [SANS SEC401 (Cryptography module)](https://www.sans.org/cyber-security-courses/security-essentials-network-endpoint-cloud/)
+9. [(ISC)2 SSCP / CISSP cryptography domain review courses](https://www.isc2.org/)
 
 ## Free/Paid Labs
 1. [Cryptopals](https://cryptopals.com/) - 66+ challenges, free.
 2. [CryptoHack](https://cryptohack.org/) - Modern CTF-style crypto; active community.
-3. [MysteryTwister C3 (MTC3)](https://www.mysterytwisterc3.org/) - Historical to modern crypto challenges.
+3. [MysteryTwister C3 (MTC3)](https://mysterytwister.org/) - Historical to modern crypto challenges.
 4. [id0-rsa](https://id0-rsa.pub/) - Classic RSA / number theory puzzles.
 5. [CryptoPals Set 8 (unofficial extension - elliptic curves)](https://toadstyle.org/cryptopals/)
 6. [PicoCTF crypto challenges](https://picoctf.org/)
@@ -84,14 +82,14 @@ Cryptography as a standalone domain: symmetric/asymmetric primitives, hashing, M
 19. [step-ca / mkcert / Smallstep](https://smallstep.com/docs/step-ca)
 20. [HashiCorp Vault PKI](https://developer.hashicorp.com/vault/docs/secrets/pki)
 21. [Let's Encrypt / ACME clients (certbot, acme.sh)](https://letsencrypt.org/)
-22. [HSM / PKCS#11 (SoftHSMv2 for labs)](https://www.opendnssec.org/softhsm/)
+22. [HSM / PKCS#11 (SoftHSMv2 for labs)](https://github.com/softhsm/SoftHSMv2)
 
 ## Certifications
 Cryptography doesn't have a single dominant cert, but these are the most recognized:
 1. [EC-Council Certified Encryption Specialist (ECES)](https://www.eccouncil.org/programs/certified-encryption-specialist-eces/)
 2. [(ISC)2 SSCP / CISSP / CCSP (cryptography domains are significant)](https://www.isc2.org/)
 3. [SANS GIAC GCPN / GCWN (cryptography-adjacent)](https://www.giac.org/)
-4. [CompTIA Security+ / CASP+ (cover fundamentals)](https://www.comptia.org/)
+4. [CompTIA Security+ / SecurityX (cover fundamentals)](https://www.comptia.org/)
 5. Academic cryptography tracks (MSc/PhD) are the main path for research-level crypto careers.
 
 ## Blogs/Articles

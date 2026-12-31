@@ -14,20 +14,19 @@ Cyber Threat Intelligence covers strategic, operational, tactical, and technical
 ## Books
 1. [Intelligence-Driven Incident Response, 2nd Ed by Scott J. Roberts, Rebekah Brown (O'Reilly, 2023)](https://www.oreilly.com/library/view/intelligence-driven-incident-response/9781098120672/) - Canonical CTI + IR integration book.
 2. [Practical Threat Intelligence and Data-Driven Threat Hunting by Valentina Costa-Gazcon (Packt)](https://www.packtpub.com/product/practical-threat-intelligence-and-data-driven-threat-hunting/9781838556372)
-3. [Psychology of Intelligence Analysis by Richards J. Heuer Jr. (CIA, free)](https://www.cia.gov/static/9a5f1162fd0932c29bfed1c030edf4ae/Pyschology-of-Intelligence-Analysis.pdf) - Required reading; covers cognitive biases.
+3. [Psychology of Intelligence Analysis by Richards J. Heuer Jr. (CIA, free)](https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/) - Required reading; covers cognitive biases.
 4. [Structured Analytic Techniques for Intelligence Analysis by Heuer, Pherson](https://sk.sagepub.com/books/structured-analytic-techniques-for-intelligence-analysis-3e) - Practical analytic method reference.
-5. [The Threat Intelligence Handbook by Recorded Future (free)](https://www.recordedfuture.com/resources/the-threat-intelligence-handbook)
-6. [Visual Threat Intelligence by Thomas Roccia (free)](https://www.securitybreak.io/visual-threat-intelligence)
-7. [Operator Handbook: Red Team + OSINT + Blue Team Reference by Joshua Picolet](https://www.amazon.com/Operator-Handbook-Red-OSINT-Reference/dp/B08RRDTNDV)
-8. [The Cuckoo's Egg by Clifford Stoll](https://www.amazon.com/Cuckoos-Egg-Tracking-Computer-Espionage/dp/1416507787) - Classic CTI origin story.
-9. [Countdown to Zero Day by Kim Zetter](https://www.amazon.com/Countdown-Zero-Day-Stuxnet-Digital/dp/0770436196) - Stuxnet deep-dive, still highly relevant.
+5. [Visual Threat Intelligence by Thomas Roccia](https://securitybreak.io/)
+6. [Operator Handbook: Red Team + OSINT + Blue Team Reference by Joshua Picolet](https://www.amazon.com/Operator-Handbook-Red-OSINT-Reference/dp/B08RRDTNDV)
+7. [The Cuckoo's Egg by Clifford Stoll](https://www.amazon.com/Cuckoos-Egg-Tracking-Computer-Espionage/dp/1416507787) - Classic CTI origin story.
+8. [Countdown to Zero Day by Kim Zetter](https://www.amazon.com/Countdown-Zero-Day-Stuxnet-Digital/dp/0770436196) - Stuxnet deep-dive, still highly relevant.
 
 ## Videos
 1. [SANS CTI Summit archives](https://www.sans.org/cyber-security-summit/archives/cyber-threat-intelligence/)
 2. [MITRE ATT&CKcon conference talks](https://www.mitre.org/news-insights/events/attackcon)
 3. [Katie Nickels talks on threat intelligence](https://www.youtube.com/results?search_query=katie+nickels+threat+intelligence)
 4. [Sergio Caltagirone - Diamond Model talks](https://www.youtube.com/results?search_query=sergio+caltagirone+diamond+model)
-5. [Mandiant / Google Cloud CTI webinars](https://www.youtube.com/@MandiantInc)
+5. [Mandiant / Google Cloud CTI webinars](https://www.youtube.com/@Mandiant)
 6. [Recorded Future videos](https://www.youtube.com/@RecordedFuture)
 7. [The Cyberwire / Hacking Humans podcasts (video versions)](https://thecyberwire.com/)
 
@@ -38,23 +37,24 @@ Cyber Threat Intelligence covers strategic, operational, tactical, and technical
 3. [AttackIQ Academy - CTI and detection courses (free)](https://www.academy.attackiq.com/)
 4. [Google Cybersecurity Certificate - covers CTI basics](https://www.coursera.org/professional-certificates/google-cybersecurity)
 5. [TryHackMe - Cyber Defense / Threat Intelligence paths](https://tryhackme.com/paths)
-6. [OpenCTI documentation & tutorials](https://docs.opencti.io/latest/)
-7. [MISP training materials (free)](https://www.misp-project.org/training/)
+6. [OpenCTI documentation & tutorials](https://filigran.io/docs/opencti/)
+7. [MISP training materials (free)](https://github.com/MISP/misp-training)
 8. [CTI Academy](https://ctiacademy.io/)
+9. [FIRST CTI SIG curriculum (free)](https://www.first.org/global/sigs/cti/curriculum/) - Community-written introduction to CTI as a discipline.
 
 ### Paid
-8. [SANS FOR578: Cyber Threat Intelligence (GCTI)](https://www.sans.org/cyber-security-courses/cyber-threat-intelligence/) - Industry standard course.
-9. [SANS FOR589: Cybercrime Intelligence](https://www.sans.org/cyber-security-courses/cybercrime-intelligence/)
-10. [EC-Council CTIA - Certified Threat Intelligence Analyst](https://www.eccouncil.org/train-certify/certified-threat-intelligence-analyst-ctia/)
-11. [Mandiant Academy courses](https://www.mandiant.com/academy)
-12. [Recorded Future University](https://university.recordedfuture.com/)
-13. [Treadstone 71 CTI training](https://www.treadstone71.com/)
-14. [ZeroFox CTI education](https://www.zerofox.com/)
+10. [SANS FOR578: Cyber Threat Intelligence (GCTI)](https://www.sans.org/cyber-security-courses/cyber-threat-intelligence/) - Industry standard course.
+11. [SANS FOR589: Cybercrime Investigations](https://www.sans.org/cyber-security-courses/cybercrime-investigations)
+12. [EC-Council CTIA - Certified Threat Intelligence Analyst](https://www.eccouncil.org/train-certify/certified-threat-intelligence-analyst-ctia/)
+13. [Mandiant Academy courses](https://www.mandiant.com/academy)
+14. [Recorded Future University](https://university.recordedfuture.com/)
+15. [Treadstone 71 CTI training](https://www.treadstone71.com/)
+16. [ZeroFox CTI education](https://www.zerofox.com/)
 
 ## Free/Paid Labs
 1. [TryHackMe - Threat Intelligence Tools, MISP, OpenCTI rooms](https://tryhackme.com/)
 2. [CyberDefenders - CTI-adjacent challenges](https://cyberdefenders.org/)
-3. [MISP Training VM](https://www.misp-project.org/training/) - Hands-on MISP.
+3. [MISP Training VM](https://github.com/MISP/misp-training) - Hands-on MISP.
 4. [Mordor / Security-Datasets for TTP practice](https://github.com/OTRF/Security-Datasets)
 5. [DetectionLab + Atomic Red Team for TTP emulation](https://github.com/clong/DetectionLab)
 6. [Pyramid of Pain practical exercises (TryHackMe)](https://tryhackme.com/room/pyramidofpainax)
@@ -87,7 +87,7 @@ Cyber Threat Intelligence covers strategic, operational, tactical, and technical
 19. [MITRE ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/)
 20. [Diamond Model references](https://www.threatintel.academy/diamond/)
 21. [F3EAD cycle](https://publicintelligence.net/f3ead/)
-22. [Caldera by MITRE](https://github.com/mitre/caldera) - Adversary emulation.
+22. [Caldera by MITRE](https://github.com/apache/caldera) - Adversary emulation.
 23. [Atomic Red Team by Red Canary](https://atomicredteam.io/)
 24. [VECTR by SRA](https://vectr.io/) - Purple-team campaign tracking.
 
@@ -101,7 +101,7 @@ Cyber Threat Intelligence covers strategic, operational, tactical, and technical
 ## Certifications
 1. [GCTI - GIAC Cyber Threat Intelligence (SANS FOR578)](https://www.giac.org/certifications/cyber-threat-intelligence-gcti/) - The industry benchmark.
 2. [CTIA - Certified Threat Intelligence Analyst (EC-Council)](https://www.eccouncil.org/train-certify/certified-threat-intelligence-analyst-ctia/)
-3. [CREST Certified Threat Intelligence Manager (CCTIM) and Analyst (CCTIA)](https://www.crest-approved.org/skills-certifications-careers/ccti/)
+3. [CREST Certified Threat Intelligence Manager (CCTIM) and Analyst (CCTIA)](https://www.crest-approved.org/skills-certifications-careers/crest-certifications/)
 4. [Mandiant Certified Threat Intelligence Analyst](https://www.mandiant.com/academy)
 5. [Treadstone 71 Certified Cyber Intelligence Analyst](https://www.treadstone71.com/)
 6. [arcX CTI certifications](https://arcx.io/)

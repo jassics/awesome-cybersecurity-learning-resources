@@ -25,21 +25,17 @@ Red teaming is goal-oriented, adversary-simulation offensive security: stealthie
 ## Videos
 1. [SpecterOps webinars and talks](https://www.youtube.com/@SpecterOps)
 2. [Black Hat / DEF CON Red Team tracks](https://www.youtube.com/@BlackHatOfficialYT)
-3. [Sektor7 videos](https://www.youtube.com/@SEKTOR7net)
-4. [Raphael Mudge - original Cobalt Strike / Aggressor talks](https://www.youtube.com/@rsmudge)
-5. [ippsec - AD-heavy HackTheBox walkthroughs](https://www.youtube.com/@ippsec)
-6. [BC Security channel - Empire / Starkiller](https://www.youtube.com/@bcsecurity1011)
-7. [x33fcon talks](https://www.youtube.com/@x33fcon)
-8. [OffensiveCon](https://www.youtube.com/@offensivecon)
-9. [The Many Hats Club](https://www.youtube.com/@themanyhatsclub)
-10. [TrustedSec webinars](https://www.youtube.com/@trustedsec)
+3. [ippsec - AD-heavy HackTheBox walkthroughs](https://www.youtube.com/@ippsec)
+4. [x33fcon talks](https://www.youtube.com/@x33fcon)
+5. [OffensiveCon](https://www.youtube.com/@offensivecon)
+6. [TrustedSec webinars](https://www.youtube.com/@TrustedSecTV)
 
 ## Free/Paid Courses
 ### Free
 1. [HackTheBox Academy - Active Directory Enumeration & Attacks module](https://academy.hackthebox.com/module/details/143)
 2. [TryHackMe - Red Teaming, Attacking and Defending AD paths](https://tryhackme.com/paths)
 3. [PayloadsAllTheThings - AD section](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Methodology%20and%20Resources)
-4. [HackTricks - AD methodology](https://book.hacktricks.xyz/windows-hardening/active-directory-methodology)
+4. [HackTricks - AD methodology](https://hacktricks.wiki/windows-hardening/active-directory-methodology/)
 5. [Sektor7 free mini-courses](https://institute.sektor7.net/) (many paid, some free intros)
 6. [ired.team wiki by Mantvydas Baranauskas](https://www.ired.team/) - Extensive free offensive tradecraft notes.
 7. [ADsecurity.org by Sean Metcalf](https://adsecurity.org/) - Foundational AD attack/defense reference.
@@ -53,8 +49,8 @@ Red teaming is goal-oriented, adversary-simulation offensive security: stealthie
 13. [MalDev Academy](https://maldevacademy.com/) - Modern Windows malware development.
 14. [OffSec PEN-300 (OSEP)](https://www.offsec.com/courses/pen-300/) - Evasion-focused.
 15. [OffSec PEN-200 (OSCP)](https://www.offsec.com/courses/pen-200/) - Includes significant AD content since 2023.
-16. [SANS SEC565: Red Team Operations and Adversary Emulation](https://www.sans.org/cyber-security-courses/red-team-operations-and-adversary-emulation/)
-17. [SANS SEC699: Purple Team Tactics & Kill Chain Defenses](https://www.sans.org/cyber-security-courses/purple-team-tactics-kill-chain-defenses-adversary-emulation/)
+16. [SANS SEC565: Red Team Operations and Adversary Emulation](https://www.sans.org/cyber-security-courses/red-team-operations-adversary-emulation/)
+17. [SANS SEC699: Advanced Purple Teaming - Adversary Emulation & Detection Engineering](https://www.sans.org/cyber-security-courses/purple-team-tactics-adversary-emulation)
 18. [TCM Security - Practical Ethical Hacking & Windows Privilege Escalation](https://academy.tcm-sec.com/)
 19. [Rasta Mouse's Labs](https://rastamouse.me/) - Rastalabs / Offshore / Dante style.
 
@@ -66,7 +62,7 @@ Red teaming is goal-oriented, adversary-simulation offensive security: stealthie
 5. [BadBlood](https://github.com/davidprowe/BadBlood) - Populate a lab AD with realistic data.
 6. [DetectionLab](https://github.com/clong/DetectionLab) (archived but forked) - AD + ELK + Velociraptor.
 7. [AD Attack Defense repository (infosecn1nja)](https://github.com/infosecn1nja/AD-Attack-Defense)
-8. [HackTheBox Academy AD pathway](https://academy.hackthebox.com/path/preview/active-directory-mastery)
+8. [HackTheBox Academy - Active Directory Penetration Tester path](https://academy.hackthebox.com/path/preview/active-directory-penetration-tester)
 9. [PurpleCloud by Jason Ostrom](https://github.com/iknowjason/PurpleCloud) - Azure AD / hybrid attack lab.
 10. [BadZure](https://github.com/mvelazc0/BadZure) - Misconfigured Entra ID tenant generator.
 
@@ -75,54 +71,55 @@ Red teaming is goal-oriented, adversary-simulation offensive security: stealthie
 1. [Cobalt Strike (commercial)](https://www.cobaltstrike.com/) - De-facto commercial C2.
 2. [Sliver by Bishop Fox (open source)](https://github.com/BishopFox/sliver) - Modern Go C2; very popular.
 3. [Mythic](https://github.com/its-a-feature/Mythic) - Multi-agent C2 with rich tradecraft agents.
-4. [Havoc](https://github.com/HavocFramework/Havoc)
-5. [Empire / Starkiller (BC Security fork)](https://github.com/BC-SECURITY/Empire) - PowerShell-era C2, still maintained.
-6. [Metasploit Framework](https://www.metasploit.com/)
-7. [PoshC2](https://github.com/nettitude/PoshC2)
-8. [Nighthawk by MDSec (commercial, restricted)](https://www.mdsec.co.uk/nighthawk/)
-9. [Brute Ratel (commercial, restricted)](https://bruteratel.com/)
+4. [AdaptixC2](https://github.com/Adaptix-Framework/AdaptixC2) - Modular, actively developed open-source C2.
+5. [Havoc](https://github.com/HavocFramework/Havoc) (archived)
+6. [Empire / Starkiller (BC Security fork)](https://github.com/BC-SECURITY/Empire) - PowerShell-era C2, still maintained.
+7. [Metasploit Framework](https://www.metasploit.com/)
+8. [PoshC2](https://github.com/nettitude/PoshC2)
+9. [Nighthawk by MDSec (commercial, restricted)](https://www.mdsec.co.uk/nighthawk/)
+10. [Brute Ratel (commercial, restricted)](https://bruteratel.com/)
 
 ### AD enumeration / attack
-10. [BloodHound / BloodHound CE by SpecterOps](https://github.com/SpecterOps/BloodHound) - AD attack path visualization; indispensable.
-11. [SharpHound](https://github.com/BloodHoundAD/SharpHound) / [AzureHound](https://github.com/BloodHoundAD/AzureHound)
-12. [ADExplorer / ADExplorerSnapshot.py](https://github.com/c3c/ADExplorerSnapshot.py) - Silent AD snapshot alternative.
-13. [PowerView / PowerSploit](https://github.com/PowerShellMafia/PowerSploit)
-14. [Rubeus](https://github.com/GhostPack/Rubeus) - Kerberos abuse (Kerberoast, AS-REP, S4U).
-15. [Certify / Certipy](https://github.com/ly4k/Certipy) - AD CS (ADCS) abuse (ESC1-ESC15).
-16. [Impacket by Fortra](https://github.com/fortra/impacket) - Core Windows protocol toolkit.
-17. [NetExec (maintained fork of CrackMapExec)](https://github.com/Pennyw0rth/NetExec)
-18. [Responder / MultiRelay](https://github.com/lgandx/Responder)
-19. [ntlmrelayx](https://github.com/fortra/impacket/blob/master/examples/ntlmrelayx.py) - NTLM relaying.
-20. [Coercer](https://github.com/p0dalirius/Coercer) - Force authentication coercion (PrinterBug, PetitPotam, DFSCoerce).
-21. [Mimikatz by Benjamin Delpy](https://github.com/gentilkiwi/mimikatz) - The legendary credential tool.
-22. [Nanodump / pypykatz / DonPAPI](https://github.com/login-securite/DonPAPI) - LSASS and DPAPI tooling.
-23. [ADRecon](https://github.com/adrecon/ADRecon) - Reporting-style enumeration.
-24. [ADModule / ActiveDirectoryRights / PurpleKnight by Semperis (free)](https://www.semperis.com/purple-knight/)
+11. [BloodHound / BloodHound CE by SpecterOps](https://github.com/SpecterOps/BloodHound) - AD attack path visualization; indispensable.
+12. [SharpHound](https://github.com/SpecterOps/SharpHound) / [AzureHound](https://github.com/SpecterOps/AzureHound)
+13. [ADExplorer / ADExplorerSnapshot.py](https://github.com/c3c/ADExplorerSnapshot.py) - Silent AD snapshot alternative.
+14. [PowerView / PowerSploit](https://github.com/PowerShellMafia/PowerSploit) (archived)
+15. [Rubeus](https://github.com/GhostPack/Rubeus) - Kerberos abuse (Kerberoast, AS-REP, S4U).
+16. [Certify / Certipy](https://github.com/ly4k/Certipy) - AD CS (ADCS) abuse (ESC1-ESC15).
+17. [Impacket by Fortra](https://github.com/fortra/impacket) - Core Windows protocol toolkit.
+18. [NetExec (maintained fork of CrackMapExec)](https://github.com/Pennyw0rth/NetExec)
+19. [Responder / MultiRelay](https://github.com/lgandx/Responder)
+20. [ntlmrelayx](https://github.com/fortra/impacket/blob/master/examples/ntlmrelayx.py) - NTLM relaying.
+21. [Coercer](https://github.com/p0dalirius/Coercer) - Force authentication coercion (PrinterBug, PetitPotam, DFSCoerce).
+22. [Mimikatz by Benjamin Delpy](https://github.com/gentilkiwi/mimikatz) - The legendary credential tool.
+23. [Nanodump / pypykatz / DonPAPI](https://github.com/login-securite/DonPAPI) - LSASS and DPAPI tooling.
+24. [ADRecon](https://github.com/adrecon/ADRecon) - Reporting-style enumeration.
+25. [ADModule / ActiveDirectoryRights / PurpleKnight by Semperis (free)](https://www.semperis.com/purple-knight/)
 
 ### Entra ID / Azure
-25. [ROADtools by Dirk-jan Mollema](https://github.com/dirkjanm/ROADtools)
-26. [AADInternals](https://aadinternals.com/) - The Entra ID research toolkit by Dr. Nestori Syynimaa.
-27. [MicroBurst by NetSPI](https://github.com/NetSPI/MicroBurst)
-28. [TeamFiltration](https://github.com/Flangvik/TeamFiltration) - Enumerate/spray/backdoor Entra ID.
-29. [GraphRunner](https://github.com/dafthack/GraphRunner) by Beau Bullock.
-30. [Stormspotter (archived)](https://github.com/Azure/Stormspotter)
+26. [ROADtools by Dirk-jan Mollema](https://github.com/dirkjanm/ROADtools)
+27. [AADInternals](https://aadinternals.com/) - The Entra ID research toolkit by Dr. Nestori Syynimaa.
+28. [MicroBurst by NetSPI](https://github.com/NetSPI/MicroBurst)
+29. [TeamFiltration](https://github.com/Flangvik/TeamFiltration) - Enumerate/spray/backdoor Entra ID.
+30. [GraphRunner](https://github.com/dafthack/GraphRunner) by Beau Bullock.
+31. [Stormspotter (archived)](https://github.com/Azure/Stormspotter)
 
 ### Evasion / payload / recon
-31. [ScareCrow](https://github.com/optiv/ScareCrow) - Loader generator.
-32. [Donut](https://github.com/TheWover/donut) - Shellcode generator from PE/DLL/.NET.
-33. [Freeze.rs](https://github.com/optiv/Freeze.rs), [Inceptor](https://github.com/klezVirus/inceptor)
-34. [Havoc / Mythic profiles](https://github.com/MythicAgents) - Agent ecosystem.
-35. [Sysinternals Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) - Useful to understand defender telemetry.
-36. [SharpCollection](https://github.com/Flangvik/SharpCollection) - Compiled .NET offensive tools.
-37. [Seatbelt](https://github.com/GhostPack/Seatbelt) - Situational awareness.
-38. [SharpWMI / SharpUp / Watson / Winpeas / Linpeas](https://github.com/peass-ng/PEASS-ng)
+32. [ScareCrow](https://github.com/optiv/ScareCrow) - Loader generator (archived).
+33. [Donut](https://github.com/TheWover/donut) - Shellcode generator from PE/DLL/.NET.
+34. [Inceptor](https://github.com/klezVirus/inceptor)
+35. [Havoc / Mythic profiles](https://github.com/MythicAgents) - Agent ecosystem.
+36. [Sysinternals Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) - Useful to understand defender telemetry.
+37. [SharpCollection](https://github.com/Flangvik/SharpCollection) - Compiled .NET offensive tools.
+38. [Seatbelt](https://github.com/GhostPack/Seatbelt) - Situational awareness.
+39. [SharpWMI / SharpUp / Watson / Winpeas / Linpeas](https://github.com/peass-ng/PEASS-ng)
 
 ### Adversary emulation / purple team
-39. [Atomic Red Team by Red Canary](https://github.com/redcanaryco/atomic-red-team)
-40. [MITRE Caldera](https://github.com/mitre/caldera)
-41. [VECTR by SRA](https://vectr.io/) - Campaign tracking and purple metrics.
-42. [APTSimulator by Nextron](https://github.com/NextronSystems/APTSimulator)
-43. [SCYTHE (commercial)](https://www.scythe.io/)
+40. [Atomic Red Team by Red Canary](https://github.com/redcanaryco/atomic-red-team)
+41. [MITRE Caldera](https://github.com/apache/caldera)
+42. [VECTR by SRA](https://vectr.io/) - Campaign tracking and purple metrics.
+43. [APTSimulator by Nextron](https://github.com/NextronSystems/APTSimulator)
+44. [SCYTHE (commercial)](https://www.scythe.io/)
 
 ## Certifications
 1. [OSCP / OSEP / OSCE3 (OSEP + OSWE + OSED) by OffSec](https://www.offsec.com/)
@@ -139,7 +136,7 @@ Red teaming is goal-oriented, adversary-simulation offensive security: stealthie
 2. [harmj0y blog (Will Schroeder)](https://blog.harmj0y.net/)
 3. [dirkjanm.io (Dirk-jan Mollema) - Azure AD / ADCS research](https://dirkjanm.io/)
 4. [ired.team wiki](https://www.ired.team/)
-5. [HackTricks Windows / AD sections](https://book.hacktricks.xyz/)
+5. [HackTricks Windows / AD sections](https://hacktricks.wiki/)
 6. [ADsecurity by Sean Metcalf](https://adsecurity.org/)
 7. [MDSec research](https://www.mdsec.co.uk/research/)
 8. [TrustedSec blog](https://www.trustedsec.com/blog/)
@@ -151,4 +148,4 @@ Red teaming is goal-oriented, adversary-simulation offensive security: stealthie
 14. [Awesome Red Team GitHub](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming)
 15. [Awesome Active Directory Attacks](https://github.com/infosecn1nja/AD-Attack-Defense)
 16. [MITRE ATT&CK - Enterprise tactics](https://attack.mitre.org/matrices/enterprise/)
-17. [Raphael Mudge's "Advanced Threat Tactics" course (free VOD)](https://www.youtube.com/playlist?list=PL9HO6M_MU2nesxSmhJjEvwLhUoHPHmXvz)
+17. [Raphael Mudge - Tradecraft: Red Team Operations (free course, 2013)](https://www.youtube.com/playlist?list=PL9HO6M_MU2nesxSmhJjEvwLhUoHPHmXvz) - Dated tooling, useful concepts.

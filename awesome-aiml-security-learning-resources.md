@@ -41,6 +41,7 @@ AI/ML security is a fast-moving domain. It spans classical ML security (adversar
 10. [DeepLearning.AI - Quality and Safety for LLM Applications (free)](https://www.deeplearning.ai/short-courses/quality-safety-llm-applications/)
 11. [Microsoft AI Red Team training (free)](https://learn.microsoft.com/en-us/security/ai-red-team/training) - Case studies and tooling for red teaming generative AI.
 12. [SANS SEC545: GenAI and LLM Application Security](https://www.sans.org/cyber-security-courses/genai-llm-application-security/) - Paid.
+13. [8kSec - AI Security Roadmap (free)](https://www.8ksec.io/roadmaps/ai-security/)
 
 ## Free/Paid Labs
 1. [Gandalf by Lakera](https://gandalf.lakera.ai/) - Classic prompt-injection CTF.

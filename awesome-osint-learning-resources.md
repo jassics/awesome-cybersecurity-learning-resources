@@ -102,15 +102,14 @@ OSINT is the practice of collecting and analyzing publicly-available information
 36. [ExifTool](https://exiftool.org/) - Image metadata.
 37. [InVID / WeVerify plugin](https://www.invid-project.eu/) - Video / image verification.
 38. [FotoForensics](https://fotoforensics.com/) - Image forensics.
-39. [Metadata Remover Viewer](https://metadataremover.ai/metadata-viewer) - Browser-local EXIF, GPS, XMP, and IPTC inspection; files stay in the browser. Metadata can be missing, stripped, edited, or forged; corroborate it with other evidence.
 
 ### Dark-web / underground (use caution, legality varies)
-40. [Ahmia (Tor search)](https://ahmia.fi/)
-41. [Intelligence X](https://intelx.io/)
+39. [Ahmia (Tor search)](https://ahmia.fi/)
+40. [Intelligence X](https://intelx.io/)
 
 ### Automation / OPSEC
-42. [Sock-puppet management: MullvadBrowser, Whoogle, Firefox containers](https://mullvad.net/en/browser)
-43. [Tails OS, Whonix, Qubes OS](https://tails.net/)
+41. [Sock-puppet management: MullvadBrowser, Whoogle, Firefox containers](https://mullvad.net/en/browser)
+42. [Tails OS, Whonix, Qubes OS](https://tails.net/)
 
 ## Certifications
 1. [GOSI - GIAC Open Source Intelligence (GIAC)](https://www.giac.org/certifications/open-source-intelligence-gosi/)

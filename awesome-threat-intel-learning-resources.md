@@ -39,7 +39,7 @@ Cyber Threat Intelligence covers strategic, operational, tactical, and technical
 5. [TryHackMe - Cyber Defense / Threat Intelligence paths](https://tryhackme.com/paths)
 6. [OpenCTI documentation & tutorials](https://filigran.io/docs/opencti/)
 7. [MISP training materials (free)](https://github.com/MISP/misp-training)
-8. [CTI Academy](https://ctiacademy.io/)
+8. [CTI Academy](https://ctiacademy.io/) - Paid; free trial.
 9. [FIRST CTI SIG curriculum (free)](https://www.first.org/global/sigs/cti/curriculum/) - Community-written introduction to CTI as a discipline.
 
 ### Paid

@@ -14,11 +14,11 @@ Security architecture decides where trust boundaries sit, which controls protect
 
 ## Books
 1. [Threat Modeling: Designing for Security in an AI World, 2nd Ed by Adam Shostack](https://shostack.org/books/threat-modeling-book) - The standard text.
-2. [Threat Modeling: A Practical Guide for Development Teams by Izar Tarandach, Matthew Coles](https://amzn.to/3YLHwXh)
+2. [Threat Modeling: A Practical Guide for Development Teams by Izar Tarandach, Matthew Coles](https://www.amazon.in/Threat-Modeling-Practical-Development-Grayscale/dp/9385889575)
 3. [Secure by Design by Dan Bergh Johnsson et al. (Manning)](https://www.manning.com/books/secure-by-design) - Security through good software design.
 4. [Designing Secure Software by Loren Kohnfelder (No Starch)](https://nostarch.com/designing-secure-software)
 5. [Building Secure and Reliable Systems by Google (free)](https://sre.google/books/)
-6. [Security Engineering, 3rd Ed by Ross Anderson](https://amzn.to/3ZRHnUv)
+6. [Security Engineering, 3rd Ed by Ross Anderson](https://www.amazon.in/Security-Engineering-Building-Dependable-Distributed/dp/1119642787)
 
 ## Threat modeling
 1. [Threat Modeling Manifesto](https://www.threatmodelingmanifesto.org/) and [Capabilities](https://www.threatmodelingmanifesto.org/capabilities/) - What good practice looks like.

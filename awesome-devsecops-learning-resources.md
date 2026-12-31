@@ -13,11 +13,11 @@
 ## Books
 Here are some DevSecOps learning resources to help you become a skilled DevSecOps engineer. They will boost your confidence in this domain, and you will be ready to explore further.
 
-1. [The Phoenix Project by Gene Kim](https://amzn.to/4gJRYqr) — A novel that illustrates how DevOps principles can transform IT operations and business performance. I would highly recommend this book to every IT professional specially Developers, QA, Infra engineers, DevOps, and security folks. 
-2. [Learning DevSecOps](https://amzn.to/4eq4dHs) — A practical guide to integrating security into DevOps pipelines to deliver secure software faster. Quite a new release (published in May 2024)
-3. [Securing DevOps: Securing in the cloud](https://amzn.to/3Y0IIqN) - It explores modern DevOps security techniques and tools to secure cloud environments. It is one of the books that I have read in the past. 
-4. [Security in DevOps by PackT](https://amzn.to/4ehvc7Q) — Comprehensive strategies for embedding security into DevOps workflows. 
-5. [Agile Application Security](https://amzn.to/3ZLzRui) — A guide to building secure applications with agile methodologies. Being a DevSecOps engineer, you should have a fair idea of AppSec.
+1. [The Phoenix Project by Gene Kim](https://www.amazon.in/Phoenix-Project-Helping-Business-Grayscale/dp/9355428588) — A novel that illustrates how DevOps principles can transform IT operations and business performance. I would highly recommend this book to every IT professional specially Developers, QA, Infra engineers, DevOps, and security folks.
+2. [Learning DevSecOps](https://www.amazon.in/Learning-DevSecOps-Practical-Processes-Grayscale/dp/9355428383) — A practical guide to integrating security into DevOps pipelines to deliver secure software faster. Quite a new release (published in May 2024)
+3. [Securing DevOps: Securing in the cloud](https://www.amazon.in/Securing-DevOps-Safe-services-Julien-Vehent/dp/1617294136) - It explores modern DevOps security techniques and tools to secure cloud environments. It is one of the books that I have read in the past.
+4. [Security in DevOps by PackT](https://www.amazon.in/Hands-Security-DevOps-continuous-deployment/dp/1788995503) — Comprehensive strategies for embedding security into DevOps workflows.
+5. [Agile Application Security](https://www.amazon.in/Agile-Application-Security-Enabling-Continuous/dp/9352136292) — A guide to building secure applications with agile methodologies. Being a DevSecOps engineer, you should have a fair idea of AppSec.
 
 ## Videos
 1. [What is DevSecOps? Explained in 8 minutes - TechWorld with Nana](https://www.youtube.com/watch?v=nrhxNNH5lt0)
@@ -27,8 +27,8 @@ Here are some DevSecOps learning resources to help you become a skilled DevSecOp
 5. [DevSecOps at scale - Netflix / Shopify / GitHub engineering talks](https://www.youtube.com/results?search_query=devsecops+engineering+scale)
 
 ## Free/Paid Courses
-1. [DevSecOps Fundamentals on Udemy](https://www.udemy.com/course/devsecops-fundamentals/) -  A beginner’s course on understanding and implementing DevSecOps practices in software development. 
-2. [DevSecOps for Absolute Beginners](https://www.udemy.com/course/devsecops-essentials-beginner-to-advanced-hands-on-demos/) - An introductory course for those new to DevSecOps, covering key concepts and tools. 
+1. [DevSecOps Fundamentals on Udemy](https://www.udemy.com/course/devsecops-fundamentals/) -  A beginner’s course on understanding and implementing DevSecOps practices in software development.
+2. [DevSecOps for Absolute Beginners](https://www.udemy.com/course/devsecops-essentials-beginner-to-advanced-hands-on-demos/) - An introductory course for those new to DevSecOps, covering key concepts and tools.
 3. [DevSecOps by KodeKloud](https://kodekloud.com/courses/devsecops) - A practical course on mastering DevSecOps tools and methodologies with hands-on labs. You should try it.
 
 ## Free/Paid DevSecOps Labs

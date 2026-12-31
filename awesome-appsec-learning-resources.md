@@ -14,15 +14,15 @@ Attacking an app can fall under [web or app pentest](awesome-pentest-learning-re
 7. [Blogs/Articles](#blogsarticles)
 
 ## Books
-1. [Agile Application Security - Highly Recommended](https://amzn.to/3YKVjxr)
-2. [The Web Application Hacker's Handbook](https://amzn.to/3YddCfR)
-3. [Threat Modeling: Designing for Security](https://amzn.to/4fKtZX9)
-4. [Threat Modeling: A practical guide for development teams](https://amzn.to/3YLHwXh)
-5. [The Tangled Web](https://amzn.to/48Sobso)
-6. [Web Security for Developers: Real Threats, Practical Defense](https://amzn.to/3UHkMqb)
-7. [Web Application Security: Exploitation and Countermeasures for Modern Web Applications](https://amzn.to/4eyv9Ec)
-8. [Application Security Program Handbook: A Guide for Software Engineers and Team Leaders](https://amzn.to/3AOBbCu)
-9. [Enterprise Security Architecture](https://amzn.to/4hUxlZw)
+1. [Agile Application Security - Highly Recommended](https://www.amazon.in/Agile-Application-Security-Enabling-Continuous/dp/9352136292)
+2. [The Web Application Hacker's Handbook](https://www.amazon.in/Web-Application-Hackers-Handbook-Exploiting-ebook/dp/B005LVQA9S)
+3. [Threat Modeling: Designing for Security](https://www.amazon.in/Threat-Modeling-Designing-Adam-Shostack/dp/1118809998)
+4. [Threat Modeling: A practical guide for development teams](https://www.amazon.in/Threat-Modeling-Practical-Development-Grayscale/dp/9385889575)
+5. [The Tangled Web](https://www.amazon.in/Tangled-Web-Securing-Modern-Applications/dp/1593273886)
+6. [Web Security for Developers: Real Threats, Practical Defense](https://www.amazon.in/Web-Security-Developers-Malcolm-McDonald/dp/1593279949)
+7. [Web Application Security: Exploitation and Countermeasures for Modern Web Applications](https://www.amazon.in/Web-Application-Security-Exploitation-Countermeasures/dp/9355426712)
+8. [Application Security Program Handbook: A Guide for Software Engineers and Team Leaders](https://www.amazon.in/Application-Security-Program-Handbook-engineers/dp/163343981X)
+9. [Enterprise Security Architecture](https://www.amazon.in/Enterprise-Security-Architecture-Business-Driven-Approach/dp/157820318X)
 
 ## Videos
 1. [Youtube video on semgrep's taint mode](https://www.youtube.com/watch?v=6MxMhFPkZlU)

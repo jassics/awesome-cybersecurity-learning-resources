@@ -108,12 +108,12 @@ Older courses and blog posts may not reflect these. Checked in December 2026.
 ## Books
 Books that are useful whatever domain you choose.
 
-1. [Secure By Design](https://amzn.to/47Ow952) - Highly recommended.
-2. [Security Engineering 3rd Edition](https://amzn.to/3ZRHnUv)
-3. [The Web Application Hacker's Handbook](https://amzn.to/3YddCfR) - This was my first book when I started working as a penetration tester in 2014.
-4. [Thinking Security](https://amzn.to/3BCptLg)
-5. [Schneier on Security](https://amzn.to/4eOuKxS) - A little old now, but still useful for an overall idea of security. I enjoyed reading it!
-6. [The Phoenix Project](https://amzn.to/3zJPmZ6)
+1. [Secure By Design](https://www.amazon.in/Secure-Design_p1-Dan-Bergh-Johnsson/dp/1617294357) - Highly recommended.
+2. [Security Engineering 3rd Edition](https://www.amazon.in/Security-Engineering-Building-Dependable-Distributed/dp/1119642787)
+3. [The Web Application Hacker's Handbook](https://www.amazon.in/Web-Application-Hackers-Handbook-Exploiting-ebook/dp/B005LVQA9S) - This was my first book when I started working as a penetration tester in 2014.
+4. [Thinking Security](https://www.amazon.in/Thinking-Security-Addison-Wesley-Professional-Computing-ebook/dp/B018WFEESS)
+5. [Schneier on Security](https://www.amazon.in/Schneier-Security-Bruce/dp/0470395354) - A little old now, but still useful for an overall idea of security. I enjoyed reading it!
+6. [The Phoenix Project](https://www.amazon.in/Phoenix-Project-Helping-Business-Grayscale/dp/9355428588)
 
 ## Videos
 1. [How to build a career in Cybersecurity](https://www.youtube.com/watch?v=TPoI1vwcdxo)
@@ -131,14 +131,12 @@ Books that are useful whatever domain you choose.
 4. [CS50's Introduction to Cybersecurity (Harvard, free)](https://cs50.harvard.edu/cybersecurity/)
 5. [Microsoft SC-900 Fundamentals](https://learn.microsoft.com/en-us/certifications/security-compliance-and-identity-fundamentals/)
 6. [Cisco Networking Academy - free cybersecurity courses](https://www.netacad.com/cybersecurity)
-7. [SecuSpark - Gamified practice for CompTIA Security+, CySA+, PenTest+, SecAI+](https://www.secuspark.com/) - 7,500+ human-written practice questions with mock exams and spaced-repetition flashcards. Free tier.
-8. [CrushCert - Adaptive practice for CompTIA Security+, CySA+, SecurityX (CASP+)](https://crushcert.com/security-plus-practice-test) - Adaptive practice questions, hands-on labs and mock exams for Security+, CySA+ and SecurityX (CASP+); free 7-day trial.
 
 ## Free/Paid Labs
 Practice only on systems you own or are explicitly allowed to test.
 
 **General and offensive**
-1. [Hack The Box](https://referral.hackthebox.com/mzAlUIY) - Recommended.
+1. [Hack The Box](https://www.hackthebox.com/) - Recommended.
 2. [TryHackMe](https://tryhackme.com/) - Guided; the easiest start.
 3. [PortSwigger Web Security Academy](https://portswigger.net/web-security/all-labs) - Free. Must go through.
 4. [VulnHub](https://www.vulnhub.com/) - Downloadable vulnerable VMs.
@@ -147,7 +145,7 @@ Practice only on systems you own or are explicitly allowed to test.
 7. [Hacker101 by HackerOne](https://www.hacker101.com/)
 8. [Parrot CTF](https://parrot-ctfs.com/)
 9. [CTFtime](https://ctftime.org/) - Calendar of CTF events.
-10. [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI pentest platform, self-hosted, to train safely on legal labs (OWASP Juice Shop, DVWA, kubernetes-goat, Hack The Box); covers web, API, Active Directory and Kubernetes.
+10. [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) - Open-source (AGPL-3.0), self-hosted AI penetration testing tool. Run it only against labs or systems you may test.
 
 **Defensive**
 
@@ -155,11 +153,6 @@ Practice only on systems you own or are explicitly allowed to test.
 12. [CyberDefenders](https://cyberdefenders.org/) - Blue-team and DFIR challenges.
 13. [KC7 (free)](https://kc7cyber.com/) - Story-driven threat hunting with KQL.
 14. [RangeForce](https://www.rangeforce.com/) - Blue-team labs.
-
-**Awareness and mixed**
-
-15. [RansomLeak](https://ransomleak.com/learning/) - Free browser-based labs: security awareness, OWASP Web and API Top 10, cloud, Git, and AI security.
-16. [Courseiva Phishing Simulator](https://courseiva.com/labs/phishing-simulator) - Free browser-based phishing-spotting exercise with realistic sample emails and explanations of each red flag. No sign-up.
 
 ## Certifications
 Certifications help with HR filters and structure your study. Skills, write-ups and references get you hired. Each domain guide lists its own; use the [Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/) to compare them all.
@@ -216,11 +209,10 @@ Pick two or three. You will not read them all.
 13. [Zero Day by Kim Zetter](https://www.zetter-zeroday.com/)
 14. [CSO Online](https://www.csoonline.com/newsletters/signup/)
 15. [OpenSSF blog](https://openssf.org/blog/) - Open-source supply chain.
-16. [defend.network](https://defend.network) - Free daily cyber threat briefings and weekly vulnerability reports, with every CVE verified against NVD and the CISA KEV catalog (RSS at defend.network/feed.xml).
-17. [Security Magazine](https://www.securitymagazine.com/)
-18. [Cyber Magazine](https://cybermagazine.com/)
-19. [Darknet Diaries](https://darknetdiaries.com/) - Podcast; true stories, good for beginners.
-20. [CyberWire Daily](https://thecyberwire.com/podcasts/daily-podcast) - Short daily news podcast.
+16. [Security Magazine](https://www.securitymagazine.com/)
+17. [Cyber Magazine](https://cybermagazine.com/)
+18. [Darknet Diaries](https://darknetdiaries.com/) - Podcast; true stories, good for beginners.
+19. [CyberWire Daily](https://thecyberwire.com/podcasts/daily-podcast) - Short daily news podcast.
 
 ## Articles and communities
 1. [Reddit: How to get started in Cybersecurity](https://www.reddit.com/r/cybersecurity/comments/ti6a1n/how_to_get_started_into_cybersecurity/)
@@ -263,4 +255,4 @@ Attend, volunteer or present. Look for local chapters near you, such as BSides B
 Corrections and additions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first, then open a pull request or contact **Sanjeev** on [LinkedIn](https://www.linkedin.com/in/jassics/).
 
 > [!NOTE]
-> Some Amazon and Hack The Box links are the maintainer's referral links. A listing is not an endorsement, and prices, exam versions and free tiers change, so check the provider's page before you pay.
+> This list does not accept affiliate, referral or sponsored links; please report any you find. A listing is not an endorsement, and prices, exam versions and free tiers change, so check the provider's page before you pay.

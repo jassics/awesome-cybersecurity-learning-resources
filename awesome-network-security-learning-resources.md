@@ -11,8 +11,8 @@
 7. [Blogs/Articles](#blogsarticles)
 
 ## Books
-1. [Cryptography and Network Security by Forouzan](https://amzn.to/3Y999KS)
-2. [Real World Cryptography by David Wong (Manning)](https://amzn.to/3TStBNO)
+1. [Cryptography and Network Security by Forouzan](https://www.amazon.in/Cryptography-Network-Security-Behrouz-Forouzan/dp/B09VDNRC5L)
+2. [Real World Cryptography by David Wong (Manning)](https://www.amazon.in/Real-World-Cryptography-David-Wong/dp/1617296716)
 3. [Network Security Assessment by Chris McNab (O'Reilly, 3rd ed)](https://www.oreilly.com/library/view/network-security-assessment/9781491910955/)
 4. [TCP/IP Illustrated, Vol 1 by W. Richard Stevens](https://www.informit.com/store/tcp-ip-illustrated-volume-1-the-protocols-9780321336316)
 5. [Practical Packet Analysis by Chris Sanders (No Starch)](https://nostarch.com/packetanalysis3)

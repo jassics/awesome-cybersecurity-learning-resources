@@ -9,7 +9,8 @@ Thank you for helping keep this list useful. The goal is a short path to good ma
 
 ## What we usually decline
 - Products with a thin free tier, and pages that mostly collect sign-ups.
-- Links with tracking or referral parameters.
+- Affiliate, referral, sponsored or tracking links, including the maintainer's own.
+- Pages whose main purpose is to sell something, even if part of the page is free.
 - Exam dumps, or anything that shares real exam questions.
 - New practice-question sites for exams the list already covers, unless they are clearly better.
 - Tools that send user data somewhere without saying so.

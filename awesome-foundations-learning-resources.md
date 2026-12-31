@@ -27,7 +27,7 @@ Start here if you are new to security. Most security work rests on five skills: 
 2. [Linux Basics for Hackers, 2nd Ed by OccupyTheWeb (No Starch)](https://nostarch.com/linux-basics-hackers-2nd-edition)
 3. [Automate the Boring Stuff with Python by Al Sweigart (free online)](https://automatetheboringstuff.com/)
 4. [Practical Packet Analysis by Chris Sanders (No Starch)](https://nostarch.com/packetanalysis3)
-5. [Security Engineering, 3rd Ed by Ross Anderson](https://amzn.to/3ZRHnUv) - A deep reference; read chapters as you need them.
+5. [Security Engineering, 3rd Ed by Ross Anderson](https://www.amazon.in/Security-Engineering-Building-Dependable-Distributed/dp/1119642787) - A deep reference; read chapters as you need them.
 
 ## Videos
 1. [Professor Messer](https://www.youtube.com/@professormesser) - Free A+, Network+ and Security+ courses.

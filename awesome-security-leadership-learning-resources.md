@@ -15,8 +15,8 @@ For senior engineers, team leads, managers and CISOs. The work shifts from solvi
 ## Books
 1. [How to Measure Anything in Cybersecurity Risk by Douglas Hubbard, Richard Seiersen](https://www.wiley.com/en-us/How+to+Measure+Anything+in+Cybersecurity+Risk%2C+2nd+Edition-p-9781119892304) - Replace heat maps with estimates you can test.
 2. [CISO Desk Reference Guide](https://www.amazon.com/CISO-Desk-Reference-Guide-Practical/dp/0997744111)
-3. [The Phoenix Project](https://amzn.to/3zJPmZ6) - Why security fails when it works against delivery.
-4. [Agile Application Security](https://amzn.to/3YKVjxr) - Working with engineering teams rather than around them.
+3. [The Phoenix Project](https://www.amazon.in/Phoenix-Project-Helping-Business-Grayscale/dp/9355428588) - Why security fails when it works against delivery.
+4. [Agile Application Security](https://www.amazon.in/Agile-Application-Security-Enabling-Continuous/dp/9352136292) - Working with engineering teams rather than around them.
 5. [Cybersecurity Canon](https://cybercanon.org/) - Practitioner-reviewed list of security books.
 
 ## Frameworks for running a program

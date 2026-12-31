@@ -131,6 +131,7 @@ Books that are useful whatever domain you choose.
 4. [CS50's Introduction to Cybersecurity (Harvard, free)](https://cs50.harvard.edu/cybersecurity/)
 5. [Microsoft SC-900 Fundamentals](https://learn.microsoft.com/en-us/certifications/security-compliance-and-identity-fundamentals/)
 6. [Cisco Networking Academy - free cybersecurity courses](https://www.netacad.com/cybersecurity)
+7. [CISA GRC Study Portal](https://cisa-grc-study-portal.nealfrazier.tech) - Free, no-signup browser-based CISA exam simulator using official ISACA 5-domain weights with flashcards, evidence mapper, GRC crosswalk, and risk register.
 
 ## Free/Paid Labs
 Practice only on systems you own or are explicitly allowed to test.
@@ -146,14 +147,17 @@ Practice only on systems you own or are explicitly allowed to test.
 8. [Parrot CTF](https://parrot-ctfs.com/)
 9. [CTFtime](https://ctftime.org/) - Calendar of CTF events.
 10. [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) - Open-source (AGPL-3.0), self-hosted AI penetration testing tool. Run it only against labs or systems you may test.
+11. [VibeHacking](https://github.com/lsszz2100/VibeHacking) - Free AI-era security curriculum (75 sections, 526 chapters) with a browser terminal wargame of 4,375 challenges.
+12. [Ratchet Station](https://ratchetstation.dev/) - Free, open-source vulnerable web app with a live target covering OWASP Top 10 (2025) categories; each captured flag is patched and the next version ships harder. Also runs locally with Docker.
+13. [HackLab Trainer](https://github.com/NullAITech/hacklab-trainer) - Open-source (MIT) local Python & pentest-scripting workbench with 32 modules, 95 checks, 37 live examples, and a built-in loopback practice lab (zero external CDNs).
 
 **Defensive**
 
-11. [LetsDefend](https://www.letsdefend.io/) - Guided SOC incidents.
-12. [CyberDefenders](https://cyberdefenders.org/) - Blue-team and DFIR challenges.
-13. [KC7 (free)](https://kc7cyber.com/) - Story-driven threat hunting with KQL.
-14. [RangeForce](https://www.rangeforce.com/) - Blue-team labs.
-15. [SOC Home Lab](https://github.com/szzxli/soc-home-lab) - Browser-based SOC home lab with CISA KEV hunt packs and detection demos, no install.
+14. [LetsDefend](https://www.letsdefend.io/) - Guided SOC incidents.
+15. [CyberDefenders](https://cyberdefenders.org/) - Blue-team and DFIR challenges.
+16. [KC7 (free)](https://kc7cyber.com/) - Story-driven threat hunting with KQL.
+17. [RangeForce](https://www.rangeforce.com/) - Blue-team labs.
+18. [SOC Home Lab](https://github.com/szzxli/soc-home-lab) - Browser-based SOC home lab with CISA KEV hunt packs and detection demos, no install.
 
 ## Certifications
 Certifications help with HR filters and structure your study. Skills, write-ups and references get you hired. Each domain guide lists its own; use the [Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/) to compare them all.
@@ -220,7 +224,8 @@ Pick two or three. You will not read them all.
 2. [Quora: How do I start a career in cybersecurity](https://www.quora.com/How-do-I-start-a-cybersecurity-career-from-scratch-with-zero-knowledge)
 3. [SANS posters and cheat sheets (free)](https://www.sans.org/posters/)
 4. [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) - Broad collection of tools and cheat sheets.
-5. [Awesome Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) - Index of other security lists.
+5. [Minimum Cybersecurity Stack for Small MSP Clients](https://izikipizi.github.io/nizlo-msp-operations-resources/minimum-cybersecurity-stack-small-msp.html) - Outcome-focused guide covering identity, endpoint, email, backup, logging, and incident-response baselines without prescribing specific vendors.
+6. [Awesome Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) - Index of other security lists.
 
 ## Events and conferences
 Attend, volunteer or present. Look for local chapters near you, such as BSides Bangalore, Null Hyderabad or Nullcon Goa.

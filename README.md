@@ -147,14 +147,15 @@ Practice only on systems you own or are explicitly allowed to test.
 8. [Parrot CTF](https://parrot-ctfs.com/)
 9. [CTFtime](https://ctftime.org/) - Calendar of CTF events.
 10. [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) - Open-source (AGPL-3.0), self-hosted AI penetration testing tool. Run it only against labs or systems you may test.
-11. [HackLab Trainer](https://github.com/NullAITech/hacklab-trainer) - Open-source (MIT) local Python & pentest-scripting workbench with 32 modules, 95 checks, 37 live examples, and a built-in loopback practice lab (zero external CDNs).
+11. [Ratchet Station](https://ratchetstation.dev/) - Free, open-source vulnerable web app with a live target covering OWASP Top 10 (2025) categories; each captured flag is patched and the next version ships harder. Also runs locally with Docker.
+12. [HackLab Trainer](https://github.com/NullAITech/hacklab-trainer) - Open-source (MIT) local Python & pentest-scripting workbench with 32 modules, 95 checks, 37 live examples, and a built-in loopback practice lab (zero external CDNs).
 
 **Defensive**
 
-12. [LetsDefend](https://www.letsdefend.io/) - Guided SOC incidents.
-13. [CyberDefenders](https://cyberdefenders.org/) - Blue-team and DFIR challenges.
-14. [KC7 (free)](https://kc7cyber.com/) - Story-driven threat hunting with KQL.
-15. [RangeForce](https://www.rangeforce.com/) - Blue-team labs.
+13. [LetsDefend](https://www.letsdefend.io/) - Guided SOC incidents.
+14. [CyberDefenders](https://cyberdefenders.org/) - Blue-team and DFIR challenges.
+15. [KC7 (free)](https://kc7cyber.com/) - Story-driven threat hunting with KQL.
+16. [RangeForce](https://www.rangeforce.com/) - Blue-team labs.
 
 ## Certifications
 Certifications help with HR filters and structure your study. Skills, write-ups and references get you hired. Each domain guide lists its own; use the [Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/) to compare them all.

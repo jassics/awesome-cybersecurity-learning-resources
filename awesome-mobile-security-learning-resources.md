@@ -38,6 +38,7 @@ Mobile security is an intersection of AppSec, reverse engineering, platform-spec
 5. [SANS SEC575: iOS and Android Application Security](https://www.sans.org/cyber-security-courses/ios-android-application-security-analysis-penetration-testing/) - Paid, industry standard.
 6. [INE - eMAPT mobile penetration testing](https://ine.com/security/certifications/emapt-certification)
 7. [TCM Security - Mobile Application Penetration Testing](https://academy.tcm-sec.com/p/mobile-application-penetration-testing)
+8. [8kSec - Mobile Security Roadmap (free)](https://www.8ksec.io/roadmaps/mobile-security/) - Android/iOS learning path, from app pentesting and Frida to kernel exploitation.
 
 ## Free/Paid Labs
 1. [OWASP MASTG Crackmes / UnCrackable apps](https://mas.owasp.org/crackmes/) - Free Android/iOS crackmes aligned to MASTG.

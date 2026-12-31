@@ -157,6 +157,7 @@ Practice only on systems you own or are explicitly allowed to test.
 15. [CyberDefenders](https://cyberdefenders.org/) - Blue-team and DFIR challenges.
 16. [KC7 (free)](https://kc7cyber.com/) - Story-driven threat hunting with KQL.
 17. [RangeForce](https://www.rangeforce.com/) - Blue-team labs.
+18. [SOC Home Lab](https://github.com/szzxli/soc-home-lab) - Browser-based SOC home lab with CISA KEV hunt packs and detection demos, no install.
 
 ## Certifications
 Certifications help with HR filters and structure your study. Skills, write-ups and references get you hired. Each domain guide lists its own; use the [Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/) to compare them all.

@@ -131,7 +131,6 @@ Books that are useful whatever domain you choose.
 4. [CS50's Introduction to Cybersecurity (Harvard, free)](https://cs50.harvard.edu/cybersecurity/)
 5. [Microsoft SC-900 Fundamentals](https://learn.microsoft.com/en-us/certifications/security-compliance-and-identity-fundamentals/)
 6. [Cisco Networking Academy - free cybersecurity courses](https://www.netacad.com/cybersecurity)
-7. [CISA GRC Study Portal](https://cisa-grc-study-portal.nealfrazier.tech) - Free, no-signup browser-based CISA exam simulator using official ISACA 5-domain weights with flashcards, evidence mapper, GRC crosswalk, and risk register.
 
 ## Free/Paid Labs
 Practice only on systems you own or are explicitly allowed to test.

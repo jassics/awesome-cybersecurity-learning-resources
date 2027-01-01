@@ -127,6 +127,7 @@ Cloud security spans IAM, network security, workload security, data security, po
 8. [GCSA / GCLD / GPCS by SANS GIAC](https://www.giac.org/certifications/?focus-areas=cloud-security)
 9. [CCNSE - Certified Cloud-Native Security Expert (Practical DevSecOps)](https://www.practical-devsecops.com/certified-cloud-native-security-expert/)
 10. [CARTP / CARTE / AWS Red Team by Altered Security](https://www.alteredsecurity.com/) - offensive Azure / Entra ID / hybrid AD and AWS.
+11. [ACRTP / MCRTP / GCRTP by Pwned Labs](https://pwnedlabs.io/bootcamps/cloud-penetration-testing-certification) - Hands-on exams in attacking AWS, Azure and Microsoft 365, and Google Cloud and Google Workspace. Paid.
 
 ## Blogs/Articles
 1. [AWS Security Blog](https://aws.amazon.com/blogs/security/)

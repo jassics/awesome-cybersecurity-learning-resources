@@ -225,6 +225,7 @@ Pick two or three. You will not read them all.
 4. [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) - Broad collection of tools and cheat sheets.
 5. [Minimum Cybersecurity Stack for Small MSP Clients](https://izikipizi.github.io/nizlo-msp-operations-resources/minimum-cybersecurity-stack-small-msp.html) - Outcome-focused guide covering identity, endpoint, email, backup, logging, and incident-response baselines without prescribing specific vendors.
 6. [Awesome Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) - Index of other security lists.
+7. [XecureKing Free Adaptive CAT Diagnostics & Cheat Sheets](https://xecureking.com/resources) - Free adaptive CAT practice exams and 1-day exam cheat sheets for CISSP, CCSP, and ISC2 AI Security (no login required). 
 
 ## Events and conferences
 Attend, volunteer or present. Look for local chapters near you, such as BSides Bangalore, Null Hyderabad or Nullcon Goa.
